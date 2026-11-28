@@ -488,3 +488,5 @@ time,package,event,version,previous,run
 2026-11-28T11:50:45Z,memos-bin,updated,26.11.3,26.11.2,46141332762
 2026-11-28T11:50:45Z,neovim-nightly-bin,updated,0.13.0+dev+2217+gcb48904c49,0.13.0+dev+2211+g8cf55994e9,46141332762
 2026-11-28T11:50:45Z,rutorrent-theme-dracula,updated,0.4.1,0.3.4,46141332762
+2026-11-28T20:08:36Z,opencrabs,updated,0.6.1,0.6.0,46184297387
+2026-11-28T20:08:36Z,opencrabs-bin,updated,0.6.1,0.6.0,46184297387
