@@ -490,3 +490,6 @@ time,package,event,version,previous,run
 2026-11-28T11:50:45Z,rutorrent-theme-dracula,updated,0.4.1,0.3.4,46141332762
 2026-11-28T20:08:36Z,opencrabs,updated,0.6.1,0.6.0,46184297387
 2026-11-28T20:08:36Z,opencrabs-bin,updated,0.6.1,0.6.0,46184297387
+2026-11-29T01:21:34Z,deja-vu,updated,0.25.2,0.25.1,46210380213
+2026-11-29T01:21:34Z,deja-vu-bin,updated,0.25.2,0.25.1,46210380213
+2026-11-29T01:21:34Z,mesheryctl-bin,updated,1.0.84,1.0.83,46210380213
