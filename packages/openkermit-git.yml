@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: OpenKermit/ckermit
-last_updated: "2026-11-23"
-current: r807.77ebfe4
+last_updated: "2026-11-30"
+current: r813.a22907e
