@@ -3,3 +3,5 @@ strategy: github-release
 upstream:
   project: vitessio/vitess
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
+last_updated: "2026-11-30"
+current: 24.0.5

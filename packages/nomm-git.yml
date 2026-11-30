@@ -4,3 +4,5 @@ upstream:
   type: github
   project: NOMM-Team/nomm-app
 python: none
+current: r1284.03009a8
+last_updated: "2026-11-30"

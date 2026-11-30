@@ -3,3 +3,5 @@ strategy: gitea-tag
 upstream:
   host: git.deuxfleurs.fr
   project: Deuxfleurs/garage-webadmin
+last_updated: "2026-11-30"
+current: 0.2.3

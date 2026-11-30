@@ -2,3 +2,5 @@ name: fleet-cli-bin
 strategy: github-release
 upstream:
   project: rancher/fleet
+last_updated: "2026-11-30"
+current: 0.17.0
