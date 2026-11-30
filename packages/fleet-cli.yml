@@ -1,0 +1,4 @@
+name: fleet-cli
+strategy: github-release
+upstream:
+  project: rancher/fleet

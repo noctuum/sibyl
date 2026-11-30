@@ -1,0 +1,5 @@
+name: fleet-cli-git
+strategy: git-latest
+upstream:
+  type: github
+  project: rancher/fleet
