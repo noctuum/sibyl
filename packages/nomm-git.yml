@@ -1,0 +1,5 @@
+name: nomm-git
+strategy: git-latest
+upstream:
+  type: github
+  project: NOMM-Team/nomm-app
