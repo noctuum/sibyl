@@ -1,0 +1,4 @@
+name: yutu
+strategy: github-release
+upstream:
+  project: eat-pray-ai/yutu

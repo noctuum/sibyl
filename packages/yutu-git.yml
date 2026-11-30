@@ -1,0 +1,5 @@
+name: yutu-git
+strategy: git-latest
+upstream:
+  type: github
+  project: eat-pray-ai/yutu
