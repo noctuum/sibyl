@@ -1,0 +1,4 @@
+name: 2ms
+strategy: github-release
+upstream:
+  project: checkmarx/2ms
