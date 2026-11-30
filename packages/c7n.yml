@@ -1,0 +1,6 @@
+name: c7n
+strategy: github-release
+upstream:
+  project: cloud-custodian/cloud-custodian
+python:
+  pyproject: pyproject.toml
