@@ -2,3 +2,5 @@ name: nomm
 strategy: github-release
 upstream:
   project: NOMM-Team/nomm-app
+python:
+  pyproject: pyproject.toml
