@@ -1,0 +1,5 @@
+name: garage-webadmin
+strategy: gitea-tag
+upstream:
+  host: git.deuxfleurs.fr
+  project: Deuxfleurs/garage-webadmin

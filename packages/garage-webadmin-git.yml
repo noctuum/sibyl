@@ -1,0 +1,5 @@
+name: garage-webadmin-git
+strategy: git-latest
+upstream:
+  type: git
+  url: https://git.deuxfleurs.fr/Deuxfleurs/garage-webadmin.git
