@@ -4,3 +4,5 @@ upstream:
   project: cloud-custodian/cloud-custodian
 python:
   pyproject: pyproject.toml
+  skip:
+    - tools
