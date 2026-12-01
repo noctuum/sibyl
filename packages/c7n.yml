@@ -6,3 +6,5 @@ python:
   pyproject: pyproject.toml
   skip:
     - tools
+last_updated: "2026-12-01"
+current: 0.9.53.0
