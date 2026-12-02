@@ -2,5 +2,5 @@ name: lovable-oj-bin
 strategy: github-release
 upstream:
   project: lovablelabs/oj
-last_updated: "2026-12-01"
-current: 0.5.2
+last_updated: "2026-12-02"
+current: 0.5.3

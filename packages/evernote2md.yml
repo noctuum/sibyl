@@ -2,4 +2,5 @@ name: evernote2md
 strategy: github-release
 upstream:
   project: wormi4ok/evernote2md
-current: 0.23.0
+current: 0.23.1
+last_updated: "2026-12-02"
