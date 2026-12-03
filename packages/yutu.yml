@@ -4,3 +4,5 @@ upstream:
   project: eat-pray-ai/yutu
 last_updated: "2026-11-30"
 current: 0.11.1
+current_source:
+  commit: 59095f7c7bda23f6e85998a9a16ce91a4c1c3c4f

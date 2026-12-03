@@ -4,3 +4,6 @@ upstream:
   project: versity/versitygw
 current: 1.11.0
 last_updated: "2026-11-06"
+current_source:
+  commit: e42ae7ab8107201e64e52ee024824e8cab3683b3
+  assets: b4160fcb5779b485dba290bcf5992a88d948ff9683e1816cb95f465496dd999a

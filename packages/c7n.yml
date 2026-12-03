@@ -8,3 +8,5 @@ python:
     - tools
 last_updated: "2026-12-01"
 current: 0.9.53.0
+current_source:
+  commit: ec8d701b0cebc234d5e196a61afb2dae5bf1f860

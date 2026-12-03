@@ -5,3 +5,5 @@ upstream:
   tag_version_regex: '^wal2json_([0-9]+)_([0-9]+)$'
   tag_version_replace: '\1.\2'
 current: "2.7"
+current_source:
+  commit: 1fd8720d0145fba505822727c30cf0c5cc96f66f

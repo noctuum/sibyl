@@ -2,7 +2,7 @@ name: rbitcoin
 strategy: github-release
 upstream:
   project: rbitcoin-org/rbitcoin
-last_updated: "2026-11-30"
-current: 0.10.0
+last_updated: "2026-12-03"
+current: 0.10.1
 current_source:
-  commit: c04e9fc7c213e6549691252d53086ecce8fa8265
+  commit: 221e8d2039bae2e9058591754f0d1e5129978978

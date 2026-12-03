@@ -4,3 +4,5 @@ upstream:
   project: getarcaneapp/arcane
 last_updated: "2026-11-30"
 current: 3.2.1
+current_source:
+  commit: e48ad82dc0ff0531e909bf86006a251b4112b416

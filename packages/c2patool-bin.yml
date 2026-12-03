@@ -4,3 +4,6 @@ upstream:
   project: contentauth/c2patool
 current: 0.29.0
 last_updated: "2026-11-13"
+current_source:
+  commit: 487e5428429f7637af95b93829bd483e9a8e3e59
+  assets: 2d824bb8933578ab123bdaf4fe1585d364fb08277f50cf5d0b661d446ddd7219

@@ -2,5 +2,8 @@ name: fallow-bin
 strategy: github-release
 upstream:
   project: fallow-rs/fallow
-current: 3.52.0
-last_updated: "2026-12-01"
+current: 3.53.0
+last_updated: "2026-12-03"
+current_source:
+  commit: b4b9ebb937498e1b0505466fb99ddb388750915b
+  assets: a6be85331c2d0eb28139ffeb3f54fed380889db0ddf2f53af0df2d15971fc9bc

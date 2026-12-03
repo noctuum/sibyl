@@ -5,3 +5,6 @@ upstream:
   tag_version_regex: '(.+)-stable'
 current: 0.1.13
 last_updated: "2026-10-26"
+current_source:
+  commit: 68d709a737d2274611b752584ea210ea29a9feb1
+  assets: 9256690a4ce7d3d7f5b44857b769f85e6820402a8b7bfe87a3275a8f72988006

@@ -4,3 +4,6 @@ upstream:
   project: Twigpine/zero
 current: 0.14.0
 last_updated: "2026-11-17"
+current_source:
+  commit: 8d23195faae77e3caf925965a68c5d5b962c81a9
+  assets: 99d60807ac0bbda98f8f10ac30e1501884af65c3bd79e66825f2eea24a6e38be
