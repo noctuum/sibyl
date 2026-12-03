@@ -13,3 +13,6 @@ alerts:
 current: 2.5.0rc2
 current_asset: 2.5.0-debian-forky-ocaml5.5.2-1
 last_updated: "2026-11-15"
+current_source:
+  commit: 645223a6e2bf080da083c485980620c4f12bab11
+  assets: 7b2f830d35bccf8ca1a3032c07d1327688379407956f11619bb6ba3e29d4c22d

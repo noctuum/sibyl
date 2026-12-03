@@ -10,3 +10,5 @@ alerts:
     note: New minor version; check the OCaml version, the opam dependencies and the bindings in src/modules/synced
 last_updated: "2026-11-22"
 current: 2.5.0rc2
+current_source:
+  commit: 645223a6e2bf080da083c485980620c4f12bab11

@@ -4,3 +4,6 @@ upstream:
   project: google/keep-sorted
 current: 0.11.0
 last_updated: "2026-11-14"
+current_source:
+  commit: 167f8ca836e2a3639087849ce0a2f702f8835f88
+  assets: 03bc12d7757af402af37f88d5dca834e88dda7a1303114843a12a6f77dca544a

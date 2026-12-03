@@ -3,3 +3,6 @@ strategy: github-release
 upstream:
   project: sunny0826/kubecm
 current: 0.36.0
+current_source:
+  commit: 3e967a2ab78521d3c396dcf5732cbe52390bf1d5
+  assets: b27f63c7e55702206c5099a809ec956cdbbc42d466e16ffa786165708a6a4f5e

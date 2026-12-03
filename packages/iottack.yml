@@ -4,3 +4,5 @@ upstream:
   project: inradii/iottack
 last_updated: "2026-11-24"
 current: 0.4.0
+current_source:
+  commit: 3d46c0b6ba30551d709755c600d7708744c811e3

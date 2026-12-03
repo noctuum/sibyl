@@ -6,3 +6,5 @@ python:
   pypi: KubeDiagrams
 last_updated: "2026-11-16"
 current: 0.9.0
+current_source:
+  commit: 6e6539f8da86938a9aabe820ae56291c79a01465

@@ -3,3 +3,6 @@ strategy: github-release
 upstream:
   project: noctuum/kqalc
 current: 0.2.3
+current_source:
+  commit: 1176a78c14050b1416f55842b3169c10b2c73804
+  assets: 0237e9571408da25ba0875295fa780f920afc7d548bfff2c4e1bfa77fbf0d5a3

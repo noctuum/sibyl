@@ -4,3 +4,6 @@ upstream:
   project: microsoft/kiota
 current: 1.39.0
 last_updated: "2026-11-20"
+current_source:
+  commit: ba380a30ec1388a4f48111a7dff36a05d821de5e
+  assets: 5bb0034cb2069dd54989a83e4749c89e007ea7f40bbefee81f40bdc4b8cce4bc

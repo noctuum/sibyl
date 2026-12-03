@@ -4,5 +4,7 @@ upstream:
   project: NOMM-Team/nomm-app
 python:
   pyproject: pyproject.toml
-accept_moved:
+current: 0.16.0
+current_source:
   commit: 03009a88dd1a8dc55604bc82506e16f8032d01a8
+last_updated: "2026-12-03"
