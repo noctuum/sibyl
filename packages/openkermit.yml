@@ -4,3 +4,5 @@ upstream:
   project: OpenKermit/ckermit
 last_updated: "2026-11-22"
 current: 11.1.520
+current_source:
+  commit: cd417ed76eb619ebccb36677ea9c5bbe7404413e

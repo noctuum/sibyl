@@ -7,3 +7,5 @@ alerts:
     hold: true
     note: Upstream moved from MIT to Apache-2.0 after v0.3.0; check LICENSE at the tag and update license
 current: 0.3.0
+current_source:
+  commit: 3b14019cad4957d3d44f80814c7209161b68afc4

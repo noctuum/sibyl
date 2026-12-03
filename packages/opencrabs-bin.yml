@@ -5,3 +5,6 @@ upstream:
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
 current: 0.6.1
 last_updated: "2026-11-28"
+current_source:
+  commit: 216e7f92bd87e25893926a0cb5bb847b9bb71349
+  assets: 77d1fdc4b871e183b2c9302fb5196352e74cf6ff0edb4b3c30480ab89ee4863c

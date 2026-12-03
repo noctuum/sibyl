@@ -2,5 +2,8 @@ name: all-smi-bin
 strategy: github-release
 upstream:
   project: lablup/all-smi
-current: 0.29.1
-last_updated: "2026-11-23"
+current: 0.30.0
+last_updated: "2026-12-03"
+current_source:
+  commit: f8c7174366b498b23b238d55f3626a06fff6207c
+  assets: 49ff5cf128384a6d5fb89ac8058f820972a6b829553398a785c9c4aa97c80ac3

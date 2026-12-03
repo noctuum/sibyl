@@ -3,3 +3,6 @@ strategy: github-release
 upstream:
   project: int08h/roughenough
 current: 2.2.0
+current_source:
+  commit: 16012fc1fd3d70ccdffeb8f00794bc124ca9e3d1
+  assets: 33e8bd55bd2562932df77ba461ce4f3ec784136f0e2eda31508a0885ee6dddd7

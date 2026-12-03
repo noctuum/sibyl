@@ -3,3 +3,5 @@ strategy: github-release
 upstream:
   project: theseus-rs/rsql
 current: 0.21.0
+current_source:
+  commit: 1e0b4307feb1a3d0471246bb98cb2da19e08af25

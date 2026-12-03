@@ -6,3 +6,6 @@ upstream:
   asset_var: _bin
 current: 4.0.1
 current_asset: pocket-tts-3.3.0
+current_source:
+  commit: a922b912dfa366975294afb568d815b305acde5d
+  assets: c88f360361075fa55c7c5e7a7ba2ef8333e3443a65d5dcd8ea91e70475941fae

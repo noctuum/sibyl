@@ -4,3 +4,6 @@ upstream:
   project: Altumptic/paranoia
 last_updated: "2026-11-16"
 current: 0.9.0
+current_source:
+  commit: b382a370cbf4004d8573fc9ecb32334eb80dc771
+  assets: 33396b290a59b46609a5b23fd15cf8c4da2eed4cb4df531b15d2ec0e7adf0de2

@@ -4,3 +4,5 @@ upstream:
   project: xataio/pgstream
 current: 1.6.0
 last_updated: "2026-11-08"
+current_source:
+  commit: 97d7ab464f0accf6cf1373b3c3f7b328debae4b9

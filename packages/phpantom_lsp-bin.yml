@@ -4,3 +4,6 @@ upstream:
   project: PHPantom-dev/phpantom_lsp
 current: 1.1.0
 last_updated: "2026-11-24"
+current_source:
+  commit: 3d1fbc9e46702d5fa586ca89df2fa1e514b2023f
+  assets: af6fefc8cc4270f971c56372b8730d77e636c262037692634fc2156f8b05f7ef

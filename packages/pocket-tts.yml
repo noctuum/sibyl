@@ -3,3 +3,5 @@ strategy: github-release
 upstream:
   project: kyutai-labs/pocket-tts
 current: 4.0.1
+current_source:
+  commit: a922b912dfa366975294afb568d815b305acde5d

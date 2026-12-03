@@ -4,3 +4,5 @@ upstream:
   project: rbitcoin-org/rbitcoin
 last_updated: "2026-11-30"
 current: 0.10.0
+current_source:
+  commit: c04e9fc7c213e6549691252d53086ecce8fa8265

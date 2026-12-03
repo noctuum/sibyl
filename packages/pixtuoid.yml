@@ -4,3 +4,5 @@ upstream:
   project: pixtuoid/pixtuoid
 current: 0.23.0
 last_updated: "2026-11-13"
+current_source:
+  commit: a89eebac5e4078847f64046d3697b5d74381e47d

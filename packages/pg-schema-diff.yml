@@ -3,3 +3,5 @@ strategy: github-release
 upstream:
   project: stripe/pg-schema-diff
 current: 1.0.9
+current_source:
+  commit: 9ada4710c28718312557c84cca1be4b2557eed54
