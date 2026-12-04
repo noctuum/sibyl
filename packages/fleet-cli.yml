@@ -4,3 +4,5 @@ upstream:
   project: rancher/fleet
 last_updated: "2026-11-30"
 current: 0.17.0
+current_source:
+  commit: 816ee3f7f31269bfb120f8cd130b6c3bbad66106

@@ -8,3 +8,6 @@ pkgver_dash: '.'
 current: 2026.11.30
 current_asset: otp-29.1
 last_updated: "2026-11-30"
+current_source:
+  commit: 6399010a0a40c62962828bb5d2c683c09dafc985
+  assets: aad36e4958548404d8e7e08b3a5cb717778194b076bae4c12fb3646cfdf613ee

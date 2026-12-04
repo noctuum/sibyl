@@ -4,3 +4,6 @@ upstream:
   project: open-policy-agent/gatekeeper
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
 current: 3.23.1
+current_source:
+  commit: 2d0b6ad97cf3a8b8436a00a1f4b07b3a56b92ca0
+  assets: 0118d022f79c6163ad84e521e6b013190b322e8bd9093349e0696d9ede92e0e5

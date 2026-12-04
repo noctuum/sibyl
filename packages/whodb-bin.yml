@@ -4,9 +4,9 @@ upstream:
   project: clidey/whodb
   asset_regex: '^(whodb-[0-9.]+)-linux-amd64$'
   asset_var: _bin
-current: 0.141.0
-current_asset: whodb-0.141.0
-last_updated: "2026-12-01"
+current: 0.142.0
+current_asset: whodb-0.142.0
+last_updated: "2026-12-04"
 current_source:
-  commit: 5f143f1a50b4b4ab81af84e26d796c32b9eea850
-  assets: 02ce0632a96b648090e9ff0fdd9906872accdfc3219732ecf4094b03ae0a5255
+  commit: 0a2be1ac2aed332cc63d791cc328afaaf15401b8
+  assets: bb4592e29f4757d63cf8ce5b4fd62e0c21ae0b0794f4d8b95cc6f73f9acf5a7b

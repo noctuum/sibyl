@@ -4,3 +4,6 @@ upstream:
   project: wormi4ok/evernote2md
 current: 0.23.1
 last_updated: "2026-12-02"
+current_source:
+  commit: cbe60569697680683a4eabcb78a511b29a93f6c1
+  assets: b323998d5ae80cd625b75570c3f89cd8766b183d6529820553d1547df52d5f29

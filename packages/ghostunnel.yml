@@ -3,3 +3,5 @@ strategy: github-release
 upstream:
   project: ghostunnel/ghostunnel
 current: 1.11.5
+current_source:
+  commit: ab198e2d4b63e20c95e974f92d6d3386554a2eba

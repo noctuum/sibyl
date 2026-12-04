@@ -4,3 +4,6 @@ upstream:
   project: foxcpp/maddy
 current: 0.9.8
 last_updated: "2026-11-19"
+current_source:
+  commit: 7dce54f161a6048c53399dc34cc1825242ef58b3
+  assets: 75a36bac90cf9da8e0b488d2aa8b9945544f5ad75de84cf66f45f7c2527eccfa

@@ -4,3 +4,6 @@ upstream:
   project: marp-team/marp-cli
 current: 4.5.1
 last_updated: "2026-09-06"
+current_source:
+  commit: 7c07e0584ba8a92bf55c869cef4dabfbac00197c
+  assets: 9d555df83a7d2fe45cf63c6d2198d34479f0d7937b1ede3a04349353eb9eae7b

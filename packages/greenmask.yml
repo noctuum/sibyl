@@ -4,3 +4,5 @@ upstream:
   project: GreenmaskIO/greenmask
 current: 0.2.27
 last_updated: "2026-11-12"
+current_source:
+  commit: 6ff02b442668aa708ca35aeb70e83048713f32a9

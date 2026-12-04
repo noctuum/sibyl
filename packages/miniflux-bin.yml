@@ -4,3 +4,6 @@ upstream:
   project: miniflux/v2
 current: 2.3.6
 last_updated: "2026-11-30"
+current_source:
+  commit: a5ff7e7430ac37b1586fc1497ce640cf74ac258c
+  assets: 8d860d126e430b17bd5fa8520562c2e526ef27dcd7c45cf384fe0f3c164b35d1

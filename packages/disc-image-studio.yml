@@ -4,3 +4,5 @@ upstream:
   project: JiaFeiMiao-K-Cat/DiscImageStudio
 current: 1.8.0
 last_updated: "2026-12-02"
+current_source:
+  commit: f3cb750fa13a34bb6e1a5ef20fb363593abcba76

@@ -4,3 +4,5 @@ upstream:
   project: ossf/scorecard
 last_updated: "2026-11-19"
 current: 5.7.0
+current_source:
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554

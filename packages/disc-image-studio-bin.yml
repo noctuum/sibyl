@@ -7,3 +7,6 @@ upstream:
 current: 1.8.0
 current_asset: DiscImageStudio-CLI
 last_updated: "2026-12-02"
+current_source:
+  commit: f3cb750fa13a34bb6e1a5ef20fb363593abcba76
+  assets: 36659ab56fbf8f6ff1fa2ad8125c13ba8c1f49eb0dd51d7ca2dd391c7cab2cab
