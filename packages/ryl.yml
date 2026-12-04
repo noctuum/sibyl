@@ -4,3 +4,5 @@ upstream:
   project: owenlamont/ryl
 current: 0.30.0
 last_updated: "2026-11-17"
+current_source:
+  commit: 5bba9245abfa6e6db35d3c962ab3f165a003fce5

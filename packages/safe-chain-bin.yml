@@ -4,3 +4,6 @@ upstream:
   project: AikidoSec/safe-chain
 last_updated: "2026-11-26"
 current: 1.5.30
+current_source:
+  commit: 8dd7e8940c9a5fa94e93e5b4dc812218938232b2
+  assets: 8cfa00d2e9270e7558c16a4a5b6ea0b438bae7e1613dcf54cebab147cf846131

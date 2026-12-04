@@ -4,3 +4,5 @@ upstream:
   project: NicKoehler/mediafire_rs
 last_updated: "2026-11-24"
 current: 0.2.3
+current_source:
+  commit: 6e2973f4933c4823d310eeda5524bdc67f1734fa

@@ -4,5 +4,5 @@ upstream:
   type: gitlab
   host: invent.kde.org
   project: network/kio-s3
-current: r534.fa05891
-last_updated: "2026-11-27"
+current: r536.65c15cc
+last_updated: "2026-12-04"

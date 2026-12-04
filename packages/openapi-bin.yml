@@ -4,3 +4,6 @@ upstream:
   project: speakeasy-api/openapi
 current: 1.28.1
 last_updated: "2026-11-27"
+current_source:
+  commit: 038521073aee022d7ac5b9f1c7370cf448c93d9a
+  assets: dcb1680149cc33bfc29f2050f378108fd69e0833a22a52d2f7ee1b84a7dd838e

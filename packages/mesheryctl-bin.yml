@@ -4,3 +4,6 @@ upstream:
   project: meshery/meshery
 current: 1.0.85
 last_updated: "2026-11-30"
+current_source:
+  commit: f866a828070c53bbfaa65877c1598dab946d6d39
+  assets: 0f2375ebc6006e2e1790d960d7a0fd58af068e500ad04c2675fd8f33c6753248

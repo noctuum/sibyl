@@ -4,3 +4,6 @@ upstream:
   project: oasdiff/oasdiff
 current: 1.41.0
 last_updated: "2026-11-25"
+current_source:
+  commit: 33c3366e92be502a27bb412638dbbeab6db7ccf6
+  assets: fa81b22acfb5004e0f9383eb6caf393e6319e6eef92500d4802659d01b89af80

@@ -4,3 +4,5 @@ upstream:
   project: Eyevinn/mp4ff
 current: 0.64.0
 last_updated: "2026-11-24"
+current_source:
+  commit: 05e82ffeef9d83981103eece0b491a0e5706bab8

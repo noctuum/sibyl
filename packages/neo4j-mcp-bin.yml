@@ -4,3 +4,6 @@ upstream:
   project: neo4j/mcp
 current: 2.1.2
 last_updated: "2026-11-23"
+current_source:
+  commit: a139109448348241c531dfddd46d8592b9bfcbc1
+  assets: 12c2c2bb82ba811b6ff9705a3b37ebbbc1aea00094e6fcf1eb6dca69f7da2f4e

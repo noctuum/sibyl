@@ -4,3 +4,5 @@ upstream:
   project: usememos/memos
 current: 26.11.3
 last_updated: "2026-11-28"
+current_source:
+  commit: 09a874553a767d0b627c430b896809cf4cf8c3e6

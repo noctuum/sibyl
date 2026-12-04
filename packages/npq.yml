@@ -4,3 +4,5 @@ upstream:
   project: lirantal/npq
 last_updated: "2026-11-27"
 current: 3.27.7
+current_source:
+  commit: 22f8eb57ea10cd9db363cc5aea95cd0ac05f2374
