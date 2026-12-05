@@ -2,8 +2,8 @@ name: kirocrew-bin
 strategy: github-release
 upstream:
   project: kirodotdev/KiroCrew
-last_updated: "2026-12-03"
-current: 0.14.1
+last_updated: "2026-12-05"
+current: 0.14.2
 current_source:
-  commit: 1a3278d9045a19f6122caecc93103fae1cb0d5ec
-  assets: 3f8cc4c71d49064037c8320b5fdaefb1c30f356294d2afc2b40d12a284378cae
+  commit: 1fc2f30f01f18aaec3892dc0b6d1739c06620c9c
+  assets: 7729066d394847905b5f4c116919dc38befb62e881252bf62e0927995e804a3f

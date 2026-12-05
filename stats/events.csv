@@ -619,3 +619,7 @@ time,package,event,version,previous,run
 2026-12-05T01:05:18Z,mesheryctl-bin,updated,1.0.86,1.0.85,47458164157
 2026-12-05T01:05:18Z,oasdiff,updated,1.42.0,1.41.0,47458164157
 2026-12-05T01:05:18Z,oasdiff-bin,updated,1.42.0,1.41.0,47458164157
+2026-12-05T09:12:02Z,deja-vu,updated,0.25.4,0.25.3,47502380239
+2026-12-05T09:12:02Z,deja-vu-bin,updated,0.25.4,0.25.3,47502380239
+2026-12-05T09:12:02Z,kirocrew-bin,updated,0.14.2,0.14.1,47502380239
+2026-12-05T09:12:02Z,neovim-nightly-bin,updated,0.13.0+dev+2253+g9ac77ca701,0.13.0+dev+2250+g55fe5f0617,47502380239
