@@ -626,3 +626,4 @@ time,package,event,version,previous,run
 2026-12-05T14:21:56Z,greenmask,updated,0.3.0,0.2.27,47529403690
 2026-12-05T14:21:56Z,greenmask-bin,updated,0.3.0,0.2.27,47529403690
 2026-12-05T15:04:34Z,jdk-openjdk-ea,updated,29+1,28+26,47533454251
+2026-12-05T18:05:38Z,liblinear,check_failed,2.50,,47550992737
