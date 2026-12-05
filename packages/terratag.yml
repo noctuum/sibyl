@@ -3,3 +3,5 @@ strategy: github-release
 upstream:
   project: env0/terratag
 current: 0.8.3
+current_source:
+  commit: 210e93cfe120f28101eebb5b1de0372950fb1784

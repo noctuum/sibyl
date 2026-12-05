@@ -2,7 +2,7 @@ name: oasdiff
 strategy: github-release
 upstream:
   project: oasdiff/oasdiff
-current: 1.41.0
-last_updated: "2026-11-25"
+current: 1.42.0
+last_updated: "2026-12-05"
 current_source:
-  commit: 33c3366e92be502a27bb412638dbbeab6db7ccf6
+  commit: 4f4be2455f22b81560263486f1686ee7b0b0b620

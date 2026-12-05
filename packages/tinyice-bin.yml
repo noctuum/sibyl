@@ -3,3 +3,6 @@ strategy: github-release
 upstream:
   project: DatanoiseTV/tinyice
 current: 2.12.3
+current_source:
+  commit: 9bc4cad13dd36cdda27ef0869a52e66479b65d33
+  assets: 40030ecab59a089cf904de7c02e044c748cc7138a0d3f0991d4a5752c7b7b302
