@@ -11,3 +11,5 @@ alerts:
     note: Create the package for the old major
 current: 29+1
 last_updated: "2026-12-05"
+current_source:
+  commit: 817ba139a9a82ad6d3ea2164d4b2bb5a47ef4dc0
