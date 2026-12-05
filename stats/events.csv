@@ -623,3 +623,5 @@ time,package,event,version,previous,run
 2026-12-05T09:12:02Z,deja-vu-bin,updated,0.25.4,0.25.3,47502380239
 2026-12-05T09:12:02Z,kirocrew-bin,updated,0.14.2,0.14.1,47502380239
 2026-12-05T09:12:02Z,neovim-nightly-bin,updated,0.13.0+dev+2253+g9ac77ca701,0.13.0+dev+2250+g55fe5f0617,47502380239
+2026-12-05T14:21:56Z,greenmask,updated,0.3.0,0.2.27,47529403690
+2026-12-05T14:21:56Z,greenmask-bin,updated,0.3.0,0.2.27,47529403690
