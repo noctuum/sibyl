@@ -2,7 +2,7 @@ name: chainloop-cli
 strategy: github-release
 upstream:
   project: chainloop-dev/chainloop
-current: 1.141.1
+current: 1.141.2
 last_updated: "2026-12-06"
 current_source:
-  commit: 012af27da7374928bea5b940a78f0236e46754f8
+  commit: d40cccf12019bb4e87912eeb72d1bb7f9f702a11

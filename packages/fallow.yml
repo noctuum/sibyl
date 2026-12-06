@@ -2,7 +2,7 @@ name: fallow
 strategy: github-release
 upstream:
   project: fallow-rs/fallow
-current: 3.53.0
-last_updated: "2026-12-03"
+current: 3.54.0
+last_updated: "2026-12-06"
 current_source:
-  commit: b4b9ebb937498e1b0505466fb99ddb388750915b
+  commit: f682a1c0fcd9f1d30638998cbadbc3ab33d439e0

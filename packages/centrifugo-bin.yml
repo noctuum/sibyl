@@ -2,8 +2,8 @@ name: centrifugo-bin
 strategy: github-release
 upstream:
   project: centrifugal/centrifugo
-current: 6.10.4
-last_updated: "2026-11-30"
+current: 6.10.5
+last_updated: "2026-12-06"
 current_source:
-  commit: 92e02bd5ef29d2684f41c40e9e5bd8cac2865575
-  assets: 29e02c916dba4e8ecc85cbc360f0f1da1e9a0e563fbbe0890a6e3794ac390a1b
+  commit: 64a9a1ac44208b15f90a15194caef934d8f8817d
+  assets: a7cf9665521d6d23b6884f71746a35b700cc7c6ef27675f2a0b1ff49f7f5e196

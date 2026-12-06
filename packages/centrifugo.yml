@@ -2,7 +2,7 @@ name: centrifugo
 strategy: github-release
 upstream:
   project: centrifugal/centrifugo
-current: 6.10.4
-last_updated: "2026-11-30"
+current: 6.10.5
+last_updated: "2026-12-06"
 current_source:
-  commit: 92e02bd5ef29d2684f41c40e9e5bd8cac2865575
+  commit: 64a9a1ac44208b15f90a15194caef934d8f8817d
