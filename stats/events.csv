@@ -630,3 +630,7 @@ time,package,event,version,previous,run
 2026-12-06T00:13:15Z,chainloop-cli,updated,1.141.1,1.141.0,47585885247
 2026-12-06T00:13:15Z,chainloop-cli-bin,updated,1.141.1,1.141.0,47585885247
 2026-12-06T00:13:15Z,liblinear,up_to_date,2.50,,47585885247
+2026-12-06T07:41:40Z,jdk-temurin-ea-bin,update_failed,28+26,,47623447580
+2026-12-06T07:41:40Z,merman,updated,0.12.1,0.12.0,47623447580
+2026-12-06T07:41:40Z,merman-bin,updated,0.12.1,0.12.0,47623447580
+2026-12-06T07:41:40Z,openkermit,updated,11.1.521,11.1.520,47623447580
