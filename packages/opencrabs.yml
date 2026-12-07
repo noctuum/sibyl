@@ -7,3 +7,5 @@ current: 0.6.2
 last_updated: "2026-12-06"
 current_source:
   commit: 7e743441fe459fd4b4b4b989c33866c4744ab29d
+accept_moved:
+  commit: 87f84a3546c32efdbd2cdec0d76f41ed5e69e2f1
