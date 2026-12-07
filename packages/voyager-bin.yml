@@ -1,0 +1,4 @@
+name: voyager-bin
+strategy: github-release
+upstream:
+  project: aeharding/voyager
