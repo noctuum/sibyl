@@ -1,0 +1,4 @@
+name: mcp-inspector
+strategy: npm
+upstream:
+  registry: "@modelcontextprotocol/inspector"
