@@ -2,8 +2,8 @@ name: kubernetes-mcp-server-bin
 strategy: github-release
 upstream:
   project: containers/kubernetes-mcp-server
-current: 0.1.3
-last_updated: "2026-11-13"
+current: 0.2.0
+last_updated: "2026-12-07"
 current_source:
-  commit: fdf6a532f40556c5d14974950c4c90a1e565e7d5
-  assets: 74e2a4caa6d1998b13264787398ceffeeadb6062ff0b4ec144c24e6463a7c5ee
+  commit: 9d0816dbade31431162922a6513c78d78791b559
+  assets: 5453854144d5620a09b66a4098e1142ce634f9da824c30ffa0fda3810c2cb2fa

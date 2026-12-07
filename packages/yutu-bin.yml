@@ -2,8 +2,8 @@ name: yutu-bin
 strategy: github-release
 upstream:
   project: eat-pray-ai/yutu
-last_updated: "2026-11-30"
-current: 0.11.1
+last_updated: "2026-12-07"
+current: 0.11.2
 current_source:
-  commit: 59095f7c7bda23f6e85998a9a16ce91a4c1c3c4f
-  assets: 9ae27e98efdd8c04939d27b67be9fa0bbe34c416bf49ed50f4aed6df8df940fd
+  commit: b7f3a06e431c39a29dd0af357ba7184655f9d32b
+  assets: 59b008060ea8ba4b278838b17c5d8220fca6d3f3c649a2aaff92159fc436a7f2
