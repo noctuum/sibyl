@@ -2,8 +2,8 @@ name: mcp-grafana-bin
 strategy: github-release
 upstream:
   project: grafana/mcp-grafana
-current: 2.5.0
-last_updated: "2026-12-03"
+current: 2.6.0
+last_updated: "2026-12-08"
 current_source:
-  commit: 102adbb29e4bd8d57323d8df6f33aaa7d91b01bf
-  assets: c8de0593ed704ff9c4cdf8ad2720432e874a58c07536a1c2fa4e3c41f25628fc
+  commit: e30a4ab0f6f27a75e2aa67bb0d1851d975c837f2
+  assets: a069ea0d79994c3e74549eed2e80cbf66f474ae32448387fa59f8f01d2e7356c

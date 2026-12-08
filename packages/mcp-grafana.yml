@@ -2,7 +2,7 @@ name: mcp-grafana
 strategy: github-release
 upstream:
   project: grafana/mcp-grafana
-current: 2.5.0
-last_updated: "2026-12-03"
+current: 2.6.0
+last_updated: "2026-12-08"
 current_source:
-  commit: 102adbb29e4bd8d57323d8df6f33aaa7d91b01bf
+  commit: e30a4ab0f6f27a75e2aa67bb0d1851d975c837f2

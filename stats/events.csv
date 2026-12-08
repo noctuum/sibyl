@@ -679,3 +679,12 @@ time,package,event,version,previous,run
 2026-12-08T07:51:10Z,greenmask-bin,updated,0.3.1,0.3.0,48012983603
 2026-12-08T07:51:10Z,neovim-nightly-bin,updated,0.13.0+dev+2260+gae59d97d62,0.13.0+dev+2256+g3e038128f5,48012983603
 2026-12-08T07:51:10Z,pg-schema-diff,updated,1.0.10,1.0.9,48012983603
+2026-12-08T20:37:21Z,fallow,updated,3.55.0,3.54.0,48154045230
+2026-12-08T20:37:21Z,fallow-bin,updated,3.55.0,3.54.0,48154045230
+2026-12-08T20:37:21Z,lovable-oj-bin,updated,0.5.7,0.5.6,48154045230
+2026-12-08T20:37:21Z,mcp-grafana,updated,2.6.0,2.5.0,48154045230
+2026-12-08T20:37:21Z,mcp-grafana-bin,updated,2.6.0,2.5.0,48154045230
+2026-12-08T20:37:21Z,plasma-drop,updated,1.18.5,1.18.3,48154045230
+2026-12-08T20:37:21Z,python-zensical-ui,updated,0.0.45,0.0.44,48154045230
+2026-12-08T20:37:21Z,safe-chain,updated,1.5.31,1.5.30,48154045230
+2026-12-08T20:37:21Z,safe-chain-bin,updated,1.5.31,1.5.30,48154045230
