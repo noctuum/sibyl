@@ -2,8 +2,8 @@ name: greenmask-bin
 strategy: github-release
 upstream:
   project: GreenmaskIO/greenmask
-current: 0.3.0
-last_updated: "2026-12-05"
+current: 0.3.1
+last_updated: "2026-12-08"
 current_source:
-  commit: 352d9ba1e606a6fd18ffadcf6c062bef0df505db
-  assets: d4e685b72518e8bded76d68b81b63c5d4e3151d3c7d526fff3788d13bbae9890
+  commit: df3ca73477b4c79d0e00c9e02aefc265ef1e93ef
+  assets: dba83ea0bccf53fd50c07e3cab3a99937c223b2a89ff628251fd33b96b03bdbe

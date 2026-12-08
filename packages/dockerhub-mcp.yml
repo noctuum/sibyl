@@ -3,3 +3,7 @@ strategy: github-tag
 upstream:
   project: docker/hub-mcp
   tag_version_regex: '^dockerhub-mcp/v([0-9]+\.[0-9]+\.[0-9]+)$'
+last_updated: "2026-12-08"
+current: 0.19.0
+current_source:
+  commit: 68f4c79223f3ac2a5b6732de58ce7ba22aa8f1a8
