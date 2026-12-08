@@ -1,0 +1,5 @@
+name: dockerhub-mcp
+strategy: github-tag
+upstream:
+  project: docker/hub-mcp
+  tag_version_regex: '^dockerhub-mcp/v([0-9]+\.[0-9]+\.[0-9]+)$'
