@@ -2,3 +2,7 @@ name: voyager
 strategy: github-release
 upstream:
   project: aeharding/voyager
+last_updated: "2026-12-08"
+current: 2.49.1
+current_source:
+  commit: 05d74220b142f9409579ca52c72cb36edab7cbd9

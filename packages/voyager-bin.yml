@@ -2,3 +2,8 @@ name: voyager-bin
 strategy: github-release
 upstream:
   project: aeharding/voyager
+last_updated: "2026-12-08"
+current: 2.49.1
+current_source:
+  commit: 05d74220b142f9409579ca52c72cb36edab7cbd9
+  assets: b4dc6ba686b414e4c0d27e62ff967078ea8789285890ec677b8bb75b39a8b9e3

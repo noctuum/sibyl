@@ -2,8 +2,8 @@ name: lovable-oj-bin
 strategy: github-release
 upstream:
   project: lovablelabs/oj
-last_updated: "2026-12-07"
-current: 0.5.5
+last_updated: "2026-12-08"
+current: 0.5.6
 current_source:
-  commit: 2124384e2063eac56a3dd0f9fe447e68ddfd6279
-  assets: b2daa4d27f557e57f18aa72fcd1350a742fe9f711bb78815604afe6db674de7b
+  commit: 1f5c0d137eec0982898fcadc5308eedd35acf5c3
+  assets: deb57cf48593994981a8dedad451a94b2b00f30acf133ea33fd4d5ef713f7e07

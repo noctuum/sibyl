@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: AikidoSec/safe-chain
-last_updated: "2026-12-01"
-current: r1621.b851512
+last_updated: "2026-12-08"
+current: r1629.4352209
