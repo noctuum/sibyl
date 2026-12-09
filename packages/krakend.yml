@@ -2,7 +2,7 @@ name: krakend
 strategy: github-release
 upstream:
   project: krakend/krakend-ce
-current: 3.0.6
-last_updated: "2026-11-26"
+current: 3.0.7
+last_updated: "2026-12-09"
 current_source:
-  commit: b3e2f3e34e826e6e819147c08e13870891e9a28b
+  commit: d70c763fc9b722348fe943b88ccff94ddb0c42d2

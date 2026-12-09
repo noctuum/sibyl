@@ -3,8 +3,8 @@ strategy: github-release
 upstream:
   project: k2-fsa/sherpa-onnx
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
-current: "2.0.3"
-last_updated: "2026-11-22"
+current: "2.0.4"
+last_updated: "2026-12-09"
 current_source:
-  commit: 38016c6e0622e90bf417c35e8b47e0eb805af417
-  assets: 0c939c6ff0c68fc92ebc82f08f957eb557d795e4c69d3d3d005068fe62d038f4
+  commit: 4d40f91e0ddedf4bc7937aee5a2ca5862785a745
+  assets: 7fd7f2bfc98f2d5dbcba4f22993cef57fca439e153aa7bd5cd3f6e3a2a738d79
