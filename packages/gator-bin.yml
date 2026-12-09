@@ -3,7 +3,8 @@ strategy: github-release
 upstream:
   project: open-policy-agent/gatekeeper
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
-current: 3.23.1
+current: 3.24.0
 current_source:
-  commit: 2d0b6ad97cf3a8b8436a00a1f4b07b3a56b92ca0
-  assets: 0118d022f79c6163ad84e521e6b013190b322e8bd9093349e0696d9ede92e0e5
+  commit: bc757938903e3e17ec1f9a9b0d90515c8ea763f8
+  assets: 463d5ee15e3ce2a50e64c3658b2407b6e780f24c5df7be963ffb9fad49343d87
+last_updated: "2026-12-09"

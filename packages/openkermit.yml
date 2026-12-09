@@ -2,7 +2,7 @@ name: openkermit
 strategy: github-release
 upstream:
   project: OpenKermit/ckermit
-last_updated: "2026-12-06"
-current: 11.1.521
+last_updated: "2026-12-09"
+current: 11.1.522
 current_source:
-  commit: acaaa6e90b897046e3980b5ec278168e66d0a055
+  commit: 40bb7bdfe32df9eba031d2c8ef4ff3c699c328d2

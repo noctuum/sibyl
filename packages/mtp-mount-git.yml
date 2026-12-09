@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: vdavid/mtp-mount
-last_updated: "2026-12-02"
-current: r84.62a3662
+last_updated: "2026-12-09"
+current: r85.bd0d0dd
