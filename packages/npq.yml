@@ -2,7 +2,7 @@ name: npq
 strategy: github-release
 upstream:
   project: lirantal/npq
-last_updated: "2026-11-27"
-current: 3.27.7
+last_updated: "2026-12-10"
+current: 3.27.9
 current_source:
-  commit: 22f8eb57ea10cd9db363cc5aea95cd0ac05f2374
+  commit: 4d59c74523c1dd2f954d09df7b4bbabdd6ea2a47

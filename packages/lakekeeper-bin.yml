@@ -3,8 +3,8 @@ strategy: github-release
 upstream:
   project: lakekeeper/lakekeeper
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
-current: 0.15.1
-last_updated: "2026-11-15"
+current: 0.15.2
+last_updated: "2026-12-10"
 current_source:
-  commit: 10c251cb42f17cd378d86c0d7c54b40fde21c1fc
-  assets: 9c45616c159c0aeff2a67db8f86f4f4f172d130bb6f6c02b15d6c6ba25b5887f
+  commit: 922d3c428628ca8ae9b21d0f1d5d2dfda7f47406
+  assets: 5ada6ca282ae26a13bb1a03c87e4d73c4bdb2218225063e1ff81937c730e1451
