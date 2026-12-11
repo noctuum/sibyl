@@ -2,8 +2,8 @@ name: mp4ff-bin
 strategy: github-release
 upstream:
   project: Eyevinn/mp4ff
-current: 0.64.0
-last_updated: "2026-11-24"
+current: 0.65.0
+last_updated: "2026-12-11"
 current_source:
-  commit: 05e82ffeef9d83981103eece0b491a0e5706bab8
-  assets: 19918382ad3ccd78277745620975b6ea6eee52c4afc98d01b0729a826373d4ea
+  commit: 9db69bacb92c8152aaa272c4896cb06f2f607916
+  assets: a50944a5e92aa84a6d7965d51e2fd4e07de41b999e93fc6f88a0d86d41d41d77

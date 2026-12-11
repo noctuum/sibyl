@@ -2,8 +2,8 @@ name: neo4j-mcp-bin
 strategy: github-release
 upstream:
   project: neo4j/mcp
-current: 2.1.2
-last_updated: "2026-11-23"
+current: 2.2.0
+last_updated: "2026-12-11"
 current_source:
-  commit: a139109448348241c531dfddd46d8592b9bfcbc1
-  assets: 12c2c2bb82ba811b6ff9705a3b37ebbbc1aea00094e6fcf1eb6dca69f7da2f4e
+  commit: 308d856940dc3f017da52de0a8fa47f6ad0e8c4f
+  assets: e26517adfc072d7d32b41e235834ea7ca3be171a0f7cbc6b356db75e674c4c12

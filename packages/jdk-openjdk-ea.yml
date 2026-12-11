@@ -9,7 +9,7 @@ alerts:
     note: Raise makedepends java-environment to the lowest DEFAULT_ACCEPTABLE_BOOT_VERSIONS of the new tag
   - when: major
     note: Create the package for the old major
-current: 29+1
-last_updated: "2026-12-05"
+current: 29+2
+last_updated: "2026-12-11"
 current_source:
-  commit: 817ba139a9a82ad6d3ea2164d4b2bb5a47ef4dc0
+  commit: 2359686efa884fe20e1d0414d442252c1158811f

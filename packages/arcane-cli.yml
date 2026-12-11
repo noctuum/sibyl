@@ -2,7 +2,7 @@ name: arcane-cli
 strategy: github-release
 upstream:
   project: getarcaneapp/arcane
-last_updated: "2026-12-10"
-current: 3.3.0
+last_updated: "2026-12-11"
+current: 3.3.1
 current_source:
-  commit: c919fc96a6469818ce25987684f612fa9f91da5e
+  commit: 75f9fbc1c1deecaf6a2039f627e808471c3d6273

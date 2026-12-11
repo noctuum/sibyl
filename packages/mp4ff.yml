@@ -2,7 +2,7 @@ name: mp4ff
 strategy: github-release
 upstream:
   project: Eyevinn/mp4ff
-current: 0.64.0
-last_updated: "2026-11-24"
+current: 0.65.0
+last_updated: "2026-12-11"
 current_source:
-  commit: 05e82ffeef9d83981103eece0b491a0e5706bab8
+  commit: 9db69bacb92c8152aaa272c4896cb06f2f607916
