@@ -103,6 +103,7 @@ jobs:
           # Runs the prepare of every package in mode $1, SLOTS at once
           many() {
             local running=0 i=0 p
+            mkdir -p "$T/$1"
             for p in "${PKGS[@]}"; do
               i=$((i + 1))
               if ((running == SLOTS)); then
@@ -302,11 +303,28 @@ jobs:
 
           echo "::group::Memory"
           mkdisk "$T/m1" 2147483648
-          docker run --rm "${HARD[@]}" --memory 512m --memory-swap 512m -v "$T/m1:/work" probe-prep bash -c \
-            'head -c 1G /dev/zero >/work/big; echo "1 GiB file under 512 MiB of memory: rc=$?"
-            head -c 300M /dev/zero >/tmp/big; echo "300 MiB into /tmp of 256 MiB: rc=$?"
-            echo "memory.peak $(</sys/fs/cgroup/memory.peak)"'
+          sudo install -d -o 2000 -g 2000 -m 0700 "$T/m2"
+          # Runs container $1 with the flags and the command that follow, then prints its exit code and OOMKilled
+          mem_case() {
+            local name=$1 rc=0
+            shift
+            docker run --name "$name" "${HARD[@]}" --memory 512m --memory-swap 512m "$@" || rc=$?
+            echo "$name: rc=$rc, $(docker inspect -f 'exit {{.State.ExitCode}}, OOMKilled {{.State.OOMKilled}}' "$name")"
+            docker rm "$name" >/dev/null
+          }
+          # shellcheck disable=SC2016 # the container expands these
+          write='head -c 1G /dev/zero >/work/big; echo "write rc=$?"; echo "memory.peak $(</sys/fs/cgroup/memory.peak)"
+            grep -E "^(max|oom|oom_kill) " /sys/fs/cgroup/memory.events'
+          echo "1 GiB into /work on its own file system, under 512 MiB of memory:"
+          mem_case probe-mem-loop -v "$T/m1:/work" probe-prep bash -c "$write"
+          echo "1 GiB into /work in a directory on the disk of the runner, under 512 MiB of memory:"
+          mem_case probe-mem-dir -v "$T/m2:/work" probe-prep bash -c "$write"
+          echo "300 MiB into /tmp of 256 MiB, under 512 MiB of memory:"
+          mem_case probe-mem-tmp probe-prep bash -c 'head -c 300M /dev/zero >/tmp/big; echo "write rc=$?"; echo "memory.peak $(</sys/fs/cgroup/memory.peak)"'
+          echo "kernel lines about OOM:"
+          sudo dmesg | grep -iE 'oom|killed process' | tail -n 20
           rmdisk "$T/m1"
+          sudo rm -rf "$T/m2"
           docker run --name probe-oom "${HARD[@]}" --memory 256m --memory-swap 256m probe-prep bash -c \
             'x=$(head -c 400M /dev/zero | tr "\0" a); echo "the greedy one holds ${#x} bytes"' &
           docker run --rm "${HARD[@]}" --memory 256m --memory-swap 256m probe-prep bash -c \
@@ -410,6 +428,7 @@ jobs:
       - name: Compare
         if: always()
         run: |
+          set +e
           source "$RUNNER_TEMP/probe/lib.sh"
           # The table and the logs hold text of the packages, so the runner ignores workflow commands until the token
           token=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')
@@ -417,6 +436,10 @@ jobs:
           # Prints the steps of update-pkg.sh that log $1 shows
           path() {
             local out=""
+            if [[ ! -f "$1" ]]; then
+              printf 'no-log'
+              return
+            fi
             grep -qF 'VCS package, skipping checksums' "$1" && out+=V
             grep -qF 'Updating checksums' "$1" && out+=U
             grep -qF 'signatures of validpgpkeys' "$1" && out+=G
@@ -429,26 +452,34 @@ jobs:
             printf '%s' "${out:--}"
           }
           trouble='Read-only file system|Permission denied|No space left|Operation not permitted|Cannot allocate|Resource temporarily unavailable'
-          same=0 differ=() flagged=()
-          printf 'package\th rc\tp rc\th s\tp s\th disk MiB\tsame\tsteps\th status\n' >"$T/compare.tsv"
+          same=0 differ=() flagged=() unprepared=()
+          printf 'package\th rc\tp rc\th s\tp s\th disk MiB\tsame\th steps\tp steps\th status\tp status\n' >"$T/compare.tsv"
           while IFS=$'\t' read -r _ p hrc hs hdisk hsum hstatus; do
             prc=- ps=- psum=- pstatus=-
             IFS=$'\t' read -r _ _ prc ps _ psum pstatus < <(awk -F'\t' -v p="$p" '$1 == "p" && $2 == p' "$T/runs.tsv") || true
-            if [[ "$hrc" == "$prc" && "$hsum" == "$psum" && "$hstatus" == "$pstatus" ]]; then
+            hsteps=$(path "$T/log/h-$p.log")
+            psteps=$(path "$T/log/p-$p.log")
+            [[ "$psteps" == *P* ]] || unprepared+=("$p")
+            if [[ "$hrc" == "$prc" && "$hsum" == "$psum" && "$hstatus" == "$pstatus" && "$hsteps" == "$psteps" ]]; then
               same=$((same + 1))
               eq=yes
             else
               differ+=("$p")
               eq=no
             fi
-            ! grep -qE "$trouble" "$T/log/h-$p.log" || flagged+=("$p")
-            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$p" "$hrc" "${prc:--}" "$hs" "${ps:--}" "$hdisk" "$eq" "$(path "$T/log/h-$p.log")" "$hstatus" >>"$T/compare.tsv"
+            ! grep -qsE "$trouble" "$T/log/h-$p.log" || flagged+=("$p")
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$p" "$hrc" "${prc:--}" "$hs" "${ps:--}" "$hdisk" "$eq" "$hsteps" "$psteps" "$hstatus" "${pstatus:--}" >>"$T/compare.tsv"
           done < <(awk -F'\t' '$1 == "h"' "$T/runs.tsv" | sort -t$'\t' -k2,2)
           column -t -s$'\t' "$T/compare.tsv"
           echo "same result with every flag and in a plain container: $same of $(($(wc -l <"$T/compare.tsv") - 1))"
-          echo "steps reached, with every flag:"
+          echo "steps reached with every flag:"
           tail -n +2 "$T/compare.tsv" | cut -f8 | sort | uniq -c
+          echo "steps reached in a plain container:"
+          tail -n +2 "$T/compare.tsv" | cut -f9 | sort | uniq -c
+          echo "statuses by mode:"
+          awk -F'\t' '{ s = $7; sub(/:.*/, "", s); print $1, s }' "$T/runs.tsv" | sort | uniq -c
           echo "packages that differ: ${differ[*]:-none}"
+          echo "packages that a plain container did not prepare: ${unprepared[*]:-none}"
           echo "logs with every flag that name $trouble: ${flagged[*]:-none}"
           for mode in h p; do
             awk -F'\t' -v m="$mode" '$1 == m { n++; t += $4; if ($4 > x) x = $4 } END { printf "%s: %d runs, %.0f s in all, %.1f s at most\n", m, n, t, x }' "$T/runs.tsv"
@@ -459,12 +490,15 @@ jobs:
           done
           awk -F'\t' '$1 == "h" && $5 != "-" { t += $5; if ($5 > x) x = $5 } END { printf "disk written with every flag: %d MiB in all, %d MiB at most\n", t, x }' "$T/runs.tsv"
           shown=0
-          for p in "${differ[@]}" "${flagged[@]}"; do
+          declare -A seen=()
+          for p in "${unprepared[@]}" "${flagged[@]}" "${differ[@]}"; do
+            [[ -z "${seen[$p]:-}" ]] || continue
+            seen[$p]=1
             ((shown < 25)) || break
             shown=$((shown + 1))
-            echo "===== $p with every flag"
-            head -n 80 "$T/log/h-$p.log"
-            echo "===== $p in a plain container"
-            head -n 80 "$T/log/p-$p.log"
+            echo "===== $p with every flag, last lines"
+            tail -n 50 "$T/log/h-$p.log"
+            echo "===== $p in a plain container, last lines"
+            tail -n 50 "$T/log/p-$p.log"
           done
           echo "::$token::"
