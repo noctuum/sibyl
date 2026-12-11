@@ -1,0 +1,458 @@
+name: Container probe
+
+on:
+  push:
+    branches: [test/container-probe]
+
+permissions: {}
+
+concurrency:
+  group: container-probe
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  probe:
+    name: probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    env:
+      IMAGE: archlinux:base-devel-20261122.0.629543@sha256:949ecb1661609ab7e8f6854ba03efd62792e7a796313738e94b040c095c20d91
+      SLOTS: 4
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Checkout aurtomator
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: staticwire/aurtomator
+          ref: 4d4085bdd4486d8ea30581893dd89b0aad5f5d9a
+          path: aurtomator
+          persist-credentials: false
+
+      - name: Runner
+        run: |
+          T=$RUNNER_TEMP/probe
+          mkdir -p "$T/scripts" "$T/log"
+          cat >"$T/lib.sh" <<'EOF'
+          T=$RUNNER_TEMP/probe
+          # Flags of every hardened container; run_one adds the memory, the disk and the network of its package
+          HARD=(--user 2000:2000 --read-only --tmpfs "/tmp:rw,noexec,nosuid,nodev,size=256m" --cap-drop ALL
+            --security-opt no-new-privileges --init --pids-limit 1024 -e HOME=/work/home -e TMPDIR=/work/tmp)
+
+          # Prints the seconds since $1, a value of EPOCHREALTIME
+          since() { awk -v a="$1" -v b="$EPOCHREALTIME" 'BEGIN { printf "%.2f", b - a }'; }
+
+          # Makes an ext4 file system of $2 bytes in the sparse file $1.img and mounts it at $1 for uid 2000 alone
+          mkdisk() {
+            truncate -s "$2" "$1.img" &&
+              mkfs.ext4 -q -F -m 0 -E root_owner=2000:2000 "$1.img" &&
+              mkdir -p "$1" &&
+              sudo mount -o loop,nosuid,nodev "$1.img" "$1" &&
+              sudo chmod 0700 "$1"
+          }
+
+          # Unmounts the file system of mkdisk at $1 and removes its file
+          rmdisk() {
+            sudo umount "$1" && rm -f "$1.img" && rmdir "$1"
+          }
+
+          # Runs the prepare of package $2, number $3, in mode $1: h with every flag, p in a plain container
+          run_one() {
+            set +e
+            local mode=$1 p=$2 name="probe-$1-$3" dir="$T/$1/$2" s=$EPOCHREALTIME rc=0 used=- wall sum status
+            local common=(--name "$name" --user 2000:2000 -w /work -v "$dir:/work"
+              -v "$GITHUB_WORKSPACE/aurtomator:/opt/aurtomator:ro" -v "$T/mirror:/mirror:ro" -v "$T/scripts:/probe:ro"
+              -e GIT_CONFIG_GLOBAL=/probe/gitconfig -e GITHUB_REPOSITORY=noctuum/sibyl)
+            if [[ "$mode" == h ]]; then
+              mkdisk "$dir" "$DISK" || rc=200
+              docker network create "$name" >/dev/null || rc=201
+              common+=("${HARD[@]}" --network "$name" --memory "$MEM" --memory-swap "$MEM")
+            else
+              sudo install -d -o 2000 -g 2000 -m 0700 "$dir" || rc=200
+            fi
+            sudo cp -a "$T/in/$p/." "$dir/" && sudo install -d -m 0700 "$dir/home" "$dir/tmp" &&
+              sudo chown -R 2000:2000 "$dir" || rc=202
+            if ((rc == 0)); then
+              timeout 420 docker run --rm "${common[@]}" probe-prep bash /probe/prep.sh >"$T/log/$mode-$p.log" 2>&1 || rc=$?
+              ((rc != 124)) || docker rm -f "$name" >/dev/null 2>&1
+            fi
+            wall=$(since "$s")
+            status=$(sudo head -n 1 "$dir/.status/$p" 2>/dev/null | tr '\t' ' ')
+            sum=$(sudo bash -c 'cd "$1" 2>/dev/null && find . -type f -print0 | LC_ALL=C sort -z | xargs -0r sha256sum | sha256sum | cut -c1-12' _ \
+              "$dir/handoff/prepared/$p")
+            if [[ "$mode" == h ]]; then
+              docker network rm "$name" >/dev/null 2>&1
+              used=$(du -m "$dir.img" | cut -f1)
+              rmdisk "$dir"
+            else
+              sudo rm -rf "$dir"
+            fi
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$mode" "$p" "$rc" "$wall" "$used" "${sum:--}" "${status:--}" >>"$T/runs.tsv"
+          }
+
+          # Runs the prepare of every package in mode $1, SLOTS at once
+          many() {
+            local running=0 i=0 p
+            for p in "${PKGS[@]}"; do
+              i=$((i + 1))
+              if ((running == SLOTS)); then
+                wait -n || true
+                running=$((running - 1))
+              fi
+              run_one "$1" "$p" "$i" &
+              running=$((running + 1))
+            done
+            wait
+          }
+          EOF
+
+          cat >"$T/scripts/inside.sh" <<'EOF'
+          # Reports what a container sees and may do
+          echo "id: $(id)"
+          out=$(sudo -n true 2>&1)
+          echo "sudo -n true: rc=$? $out"
+          echo "variables: $(env | cut -d= -f1 | LC_ALL=C sort | paste -sd ' ')"
+          if [[ -e /var/run/docker.sock ]]; then echo "docker.sock: present"; else echo "docker.sock: absent"; fi
+          echo "mounts, point and options:"
+          awk '{ print "  " $5, $6 }' /proc/self/mountinfo
+          for dir in / /etc /home/builder /var/tmp /opt/aurtomator /tmp /work; do
+            if touch "$dir/.probe" 2>/dev/null; then echo "write $dir: yes"; else echo "write $dir: no"; fi
+          done
+          cp /usr/bin/true /tmp/true-copy && if /tmp/true-copy 2>/dev/null; then echo "exec in /tmp: yes"; else echo "exec in /tmp: no"; fi
+          cp /usr/bin/true /work/true-copy && if /work/true-copy 2>/dev/null; then echo "exec in /work: yes"; else echo "exec in /work: no"; fi
+          echo "processes seen: $(find /proc -maxdepth 1 -name '[0-9]*' | wc -l)"
+          grep -E '^(CapPrm|CapEff|CapBnd|CapAmb|NoNewPrivs)' /proc/self/status
+          echo "memory.max $(</sys/fs/cgroup/memory.max), pids.max $(</sys/fs/cgroup/pids.max)"
+          EOF
+
+          cat >"$T/scripts/burn.sh" <<'EOF'
+          # Keeps $1 processes busy for $2 seconds, then prints the CPU seconds of the container
+          end=$((${EPOCHREALTIME/./} + $2 * 1000000))
+          for ((i = 0; i < $1; i++)); do
+            (while ((${EPOCHREALTIME/./} < end)); do :; done) &
+          done
+          wait
+          awk '/^usage_usec/ { printf "%.1f", $2 / 1e6 }' /sys/fs/cgroup/cpu.stat
+          EOF
+
+          cat >"$T/scripts/prep.sh" <<'EOF'
+          # Runs check-all.sh --prepare as the prepare job does, then prints the peaks of the container
+          /opt/aurtomator/scripts/check-all.sh --prepare handoff
+          rc=$?
+          for f in memory.peak pids.peak; do
+            [[ ! -r "/sys/fs/cgroup/$f" ]] || echo "probe $f $(<"/sys/fs/cgroup/$f")"
+          done
+          awk '/^usage_usec/ { print "probe cpu_usec", $2 }' /sys/fs/cgroup/cpu.stat
+          exit "$rc"
+          EOF
+
+          # Runs as root in a container: clones the AUR repo of each package, moves its master to the newest
+          # commit at a pkgver other than current, and writes the inputs of a prepare of current from there
+          cat >"$T/scripts/setup.sh" <<'EOF'
+          cd /t || exit 1
+          mkdir -p mirror in
+          running=0
+          for yml in /pk/*.yml; do
+            p=${yml##*/}
+            p=${p%.yml}
+            if ((running == 4)); then
+              wait -n || true
+              running=$((running - 1))
+            fi
+            git clone -q --bare "https://aur.archlinux.org/$p.git" "mirror/$p.git" 2>"mirror/$p.err" &
+            running=$((running + 1))
+          done
+          wait
+          for yml in /pk/*.yml; do
+            p=${yml##*/}
+            p=${p%.yml}
+            m="mirror/$p.git"
+            new=$(yq '.current // ""' "$yml")
+            if [[ ! -d "$m" ]]; then
+              note="clone failed: $(head -c 200 "mirror/$p.err")"
+            elif [[ -z "$new" ]]; then
+              note="no current"
+            else
+              pgp=$(git -C "$m" show HEAD:.SRCINFO | grep -c 'validpgpkeys = ')
+              target="" prev=""
+              while read -r c; do
+                v=$(git -C "$m" show "$c:.SRCINFO" 2>/dev/null | sed -n 's/^\tpkgver = //p' | head -n 1)
+                if [[ -n "$v" && "$v" != "$new" ]]; then
+                  target=$c prev=$v
+                  break
+                fi
+              done < <(git -C "$m" rev-list HEAD -- .SRCINFO)
+              if [[ -z "$target" ]]; then
+                note="no other version"
+              else
+                git -C "$m" update-ref refs/heads/master "$target"
+                mkdir -p "in/$p/packages" "in/$p/.status"
+                PREV="$prev" yq '.current = strenv(PREV) | .allow_downgrade = true | .allow_version_jump = true' "$yml" >"in/$p/packages/$p.yml"
+                printf 'new_version: %s\n' "$new" >"in/$p/.status/$p"
+                if [[ -n "$(yq '.upstream.asset_regex // ""' "$yml")" ]]; then
+                  printf '%s\t%s\n' "$p" "$(yq '.current_asset // ""' "$yml")" >"in/$p/.status/_assets"
+                fi
+                note="ok $prev -> $new, validpgpkeys $pgp"
+              fi
+            fi
+            printf '%s\t%s\n' "$p" "$note" >>facts.tsv
+          done
+          chown -R 2000:2000 mirror
+          EOF
+
+          printf '[url "file:///mirror/"]\n\tinsteadOf = https://aur.archlinux.org/\n' >"$T/scripts/gitconfig"
+          chmod 0644 "$T/scripts/"*
+
+          avail=$(awk '/^MemAvailable:/ { print $2 * 1024 }' /proc/meminfo)
+          free=$(df -B1 --output=avail "$T" | tail -n 1)
+          {
+            echo "MEM=$(((avail - 2 * 1024 ** 3) / SLOTS))"
+            echo "DISK=$(((free - 8 * 1024 ** 3) / SLOTS))"
+          } >"$T/env.sh"
+          nproc
+          grep -E '^(MemTotal|MemAvailable)' /proc/meminfo
+          df -h "$T"
+          docker version --format 'docker {{.Server.Version}}'
+          command -v docker-init || echo "no docker-init"
+          cat "$T/env.sh"
+
+      - name: Image
+        run: |
+          printf '%s\n' "FROM $IMAGE" \
+            'RUN pacman-key --init && pacman -Sy --noconfirm --needed archlinux-keyring && pacman -Su --noconfirm --needed git openssh namcap jq go-yq pacman-contrib bats openbsd-netcat' \
+            'RUN groupadd -g 2000 builder && useradd -m -u 2000 -g 2000 builder' |
+            docker build -q -t probe-prep - >/dev/null
+
+      - name: Claims
+        if: always()
+        run: |
+          set +e
+          source "$RUNNER_TEMP/probe/lib.sh"
+          source "$T/env.sh"
+          scripts=(-v "$T/scripts:/probe:ro")
+
+          echo "::group::What the container sees, with every flag"
+          mkdisk "$T/c1" 1073741824
+          docker network create probe-c1 >/dev/null
+          docker run --rm "${HARD[@]}" "${scripts[@]}" --network probe-c1 --memory "$MEM" --memory-swap "$MEM" \
+            -v "$T/c1:/work" -v "$GITHUB_WORKSPACE/aurtomator:/opt/aurtomator:ro" probe-prep bash /probe/inside.sh
+          docker network rm probe-c1 >/dev/null
+          rmdisk "$T/c1"
+          echo "::endgroup::"
+
+          echo "::group::Processes of another container"
+          docker run -d --name probe-mark "${HARD[@]}" -e PROBE_MARK=probe-secret probe-prep sleep 30 >/dev/null
+          sleep 2
+          echo "the host finds the mark in $(sudo grep -l probe-secret /proc/[0-9]*/environ 2>/dev/null | wc -l) processes"
+          docker run --rm "${HARD[@]}" probe-prep bash -c \
+            'echo "the neighbor sees $(ls -d /proc/[0-9]* | wc -l) processes and finds the mark in $(grep -l probe-secret /proc/[0-9]*/environ 2>/dev/null | wc -l)"'
+          docker rm -f probe-mark >/dev/null
+          echo "::endgroup::"
+
+          echo "::group::Processes left when the main one ends"
+          s=$EPOCHREALTIME
+          docker run --rm "${HARD[@]}" probe-prep bash -c 'setsid sleep 300 & sleep 300 & echo "two sleeps started"'
+          echo "docker run returned after $(since "$s") s"
+          if pgrep -u 2000 -a sleep; then echo "processes of uid 2000 are left"; else echo "no process of uid 2000 is left"; fi
+          echo "::endgroup::"
+
+          echo "::group::Disk"
+          s=$EPOCHREALTIME
+          for i in 1 2 3 4; do mkdisk "$T/s$i" "$DISK"; done
+          echo "4 file systems of $DISK bytes made and mounted: $(since "$s") s"
+          du -m "$T"/s?.img
+          sleep 15
+          echo "after 15 s:"
+          du -m "$T"/s?.img
+          s=$EPOCHREALTIME
+          for i in 1 2 3 4; do rmdisk "$T/s$i"; done
+          echo "4 file systems unmounted and removed: $(since "$s") s"
+          mkdisk "$T/d1" 536870912
+          mkdisk "$T/d2" 536870912
+          before=$(df -B1M --output=avail "$T" | tail -n 1)
+          docker run --rm "${HARD[@]}" -v "$T/d1:/work" probe-prep bash -c \
+            'head -c 1G /dev/zero >/work/fill; echo "1 GiB into 512 MiB: rc=$?, $(du -m /work/fill | cut -f1) MiB written"' &
+          docker run --rm "${HARD[@]}" -v "$T/d2:/work" probe-prep bash -c \
+            'sleep 2; head -c 256M /dev/zero >/work/fill; echo "neighbor, 256 MiB: rc=$?"' &
+          wait
+          echo "free on the host: $before MiB before, $(df -B1M --output=avail "$T" | tail -n 1) MiB after"
+          rmdisk "$T/d1"
+          rmdisk "$T/d2"
+          echo "::endgroup::"
+
+          echo "::group::Memory"
+          mkdisk "$T/m1" 2147483648
+          docker run --rm "${HARD[@]}" --memory 512m --memory-swap 512m -v "$T/m1:/work" probe-prep bash -c \
+            'head -c 1G /dev/zero >/work/big; echo "1 GiB file under 512 MiB of memory: rc=$?"
+            head -c 300M /dev/zero >/tmp/big; echo "300 MiB into /tmp of 256 MiB: rc=$?"
+            echo "memory.peak $(</sys/fs/cgroup/memory.peak)"'
+          rmdisk "$T/m1"
+          docker run --name probe-oom "${HARD[@]}" --memory 256m --memory-swap 256m probe-prep bash -c \
+            'x=$(head -c 400M /dev/zero | tr "\0" a); echo "the greedy one holds ${#x} bytes"' &
+          docker run --rm "${HARD[@]}" --memory 256m --memory-swap 256m probe-prep bash -c \
+            'sleep 1; x=$(head -c 64M /dev/zero | tr "\0" a); echo "the neighbor holds ${#x} bytes"' &
+          wait
+          echo "the greedy one: $(docker inspect -f 'exit {{.State.ExitCode}}, OOMKilled {{.State.OOMKilled}}' probe-oom)"
+          docker rm probe-oom >/dev/null
+          echo "::endgroup::"
+
+          echo "::group::Processes"
+          id=$(docker run -d "${HARD[@]}" --pids-limit 64 probe-prep bash -c 'for i in $(seq 100); do sleep 60 & done; wait')
+          sleep 5
+          cg=$(find /sys/fs/cgroup -maxdepth 3 -type d -name "docker-$id.scope" | head -n 1)
+          echo "pids.max $(<"$cg/pids.max"), pids.current $(<"$cg/pids.current"), pids.events $(<"$cg/pids.events")"
+          docker rm -f "$id" >/dev/null
+          echo "::endgroup::"
+
+          echo "::group::CPU"
+          echo "one container, 4 busy processes, 6 s: $(docker run --rm "${HARD[@]}" "${scripts[@]}" probe-prep bash /probe/burn.sh 4 6) CPU s"
+          for name in a b c d; do
+            n=1
+            [[ "$name" != a ]] || n=8
+            docker run --rm "${HARD[@]}" "${scripts[@]}" probe-prep bash /probe/burn.sh "$n" 6 >"$T/burn-$name" &
+          done
+          wait
+          for name in a b c d; do
+            echo "4 containers at once, container $name: $(<"$T/burn-$name") CPU s"
+          done
+          echo "::endgroup::"
+
+          echo "::group::Network"
+          s=$EPOCHREALTIME
+          for i in $(seq 10); do docker network create "probe-n$i" >/dev/null; done
+          echo "10 networks made: $(since "$s") s"
+          s=$EPOCHREALTIME
+          for i in $(seq 10); do docker network rm "probe-n$i" >/dev/null; done
+          echo "10 networks removed: $(since "$s") s"
+          docker network create probe-x >/dev/null
+          docker network create probe-y >/dev/null
+          docker run -d --name probe-listen --network probe-x "${HARD[@]}" probe-prep nc -lk 27415 >/dev/null
+          sleep 2
+          ip=$(docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' probe-listen)
+          for net in probe-x probe-y bridge; do
+            s=$EPOCHREALTIME
+            rc=0
+            docker run --rm --network "$net" "${HARD[@]}" probe-prep timeout 5 bash -c "echo hi >/dev/tcp/$ip/27415" || rc=$?
+            echo "from $net to $ip:27415: rc=$rc after $(since "$s") s"
+          done
+          docker rm -f probe-listen >/dev/null
+          docker network rm probe-x probe-y >/dev/null
+          echo "::endgroup::"
+
+          echo "::group::Signature tests with every flag"
+          mkdisk "$T/b1" 2147483648
+          rc=0
+          docker run --rm "${HARD[@]}" --memory "$MEM" --memory-swap "$MEM" -v "$T/b1:/work" \
+            -v "$GITHUB_WORKSPACE/aurtomator:/opt/aurtomator:ro" -w /opt/aurtomator probe-prep \
+            bash -c 'mkdir -p /work/home /work/tmp && bats --tap tests/signatures.bats' >"$T/bats-h.log" 2>&1 || rc=$?
+          echo "rc=$rc, ok $(grep -c '^ok ' "$T/bats-h.log"), not ok $(grep -c '^not ok ' "$T/bats-h.log")"
+          grep -A12 '^not ok ' "$T/bats-h.log" | head -n 80 || true
+          rmdisk "$T/b1"
+          echo "::endgroup::"
+
+          echo "::group::Signature tests in a plain container"
+          rc=0
+          docker run --rm --user 2000:2000 -v "$GITHUB_WORKSPACE/aurtomator:/opt/aurtomator:ro" -w /opt/aurtomator probe-prep \
+            bats --tap tests/signatures.bats >"$T/bats-p.log" 2>&1 || rc=$?
+          echo "rc=$rc, ok $(grep -c '^ok ' "$T/bats-p.log"), not ok $(grep -c '^not ok ' "$T/bats-p.log")"
+          echo "::endgroup::"
+
+      - name: Mirrors
+        run: |
+          source "$RUNNER_TEMP/probe/lib.sh"
+          s=$EPOCHREALTIME
+          docker run --rm -v "$T:/t" -v "$GITHUB_WORKSPACE/packages:/pk:ro" -v "$T/scripts:/probe:ro" probe-prep bash /probe/setup.sh
+          echo "mirrors made: $(since "$s") s"
+          cut -f2 "$T/facts.tsv" | sed -E 's/^ok .*/ok/; s/^clone failed.*/clone failed/' | sort | uniq -c
+          echo "packages with validpgpkeys:"
+          awk -F'\t' '$2 ~ /validpgpkeys [1-9]/' "$T/facts.tsv"
+          awk -F'\t' '$2 !~ /^ok /' "$T/facts.tsv"
+
+      - name: Prepare with every flag
+        run: |
+          source "$RUNNER_TEMP/probe/lib.sh"
+          source "$T/env.sh"
+          mapfile -t PKGS < <(ls "$T/in")
+          s=$EPOCHREALTIME
+          many h
+          echo "${#PKGS[@]} packages: $(since "$s") s"
+
+      - name: Prepare in plain containers
+        if: always()
+        run: |
+          source "$RUNNER_TEMP/probe/lib.sh"
+          source "$T/env.sh"
+          mapfile -t PKGS < <(ls "$T/in")
+          s=$EPOCHREALTIME
+          many p
+          echo "${#PKGS[@]} packages: $(since "$s") s"
+
+      - name: Compare
+        if: always()
+        run: |
+          source "$RUNNER_TEMP/probe/lib.sh"
+          # Prints the steps of update-pkg.sh that log $1 shows
+          path() {
+            local out=""
+            grep -qF 'VCS package, skipping checksums' "$1" && out+=V
+            grep -qF 'Updating checksums' "$1" && out+=U
+            grep -qF 'signatures of validpgpkeys' "$1" && out+=G
+            grep -qF 'signed git tags' "$1" && out+=T
+            grep -qF 'Verifying checksums' "$1" && out+=K
+            grep -qF 'Running namcap lint' "$1" && out+=N
+            grep -qF "Generating '.SRCINFO'" "$1" && out+=S
+            grep -qF 'already at' "$1" && out+=A
+            grep -qF 'Prepared ' "$1" && out+=P
+            printf '%s' "${out:--}"
+          }
+          trouble='Read-only file system|Permission denied|No space left|Operation not permitted|Cannot allocate|Resource temporarily unavailable'
+          same=0 differ=() flagged=()
+          printf 'package\th rc\tp rc\th s\tp s\th disk MiB\tsame\tsteps\th status\n' >"$T/compare.tsv"
+          while IFS=$'\t' read -r _ p hrc hs hdisk hsum hstatus; do
+            prc=- ps=- psum=- pstatus=-
+            IFS=$'\t' read -r _ _ prc ps _ psum pstatus < <(awk -F'\t' -v p="$p" '$1 == "p" && $2 == p' "$T/runs.tsv") || true
+            if [[ "$hrc" == "$prc" && "$hsum" == "$psum" && "$hstatus" == "$pstatus" ]]; then
+              same=$((same + 1))
+              eq=yes
+            else
+              differ+=("$p")
+              eq=no
+            fi
+            ! grep -qE "$trouble" "$T/log/h-$p.log" || flagged+=("$p")
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$p" "$hrc" "${prc:--}" "$hs" "${ps:--}" "$hdisk" "$eq" "$(path "$T/log/h-$p.log")" "$hstatus" >>"$T/compare.tsv"
+          done < <(awk -F'\t' '$1 == "h"' "$T/runs.tsv" | sort -t$'\t' -k2,2)
+          column -t -s$'\t' "$T/compare.tsv"
+          echo "same result with every flag and in a plain container: $same of $(($(wc -l <"$T/compare.tsv") - 1))"
+          echo "steps reached, with every flag:"
+          tail -n +2 "$T/compare.tsv" | cut -f8 | sort | uniq -c
+          echo "packages that differ: ${differ[*]:-none}"
+          echo "logs with every flag that name $trouble: ${flagged[*]:-none}"
+          for mode in h p; do
+            awk -F'\t' -v m="$mode" '$1 == m { n++; t += $4; if ($4 > x) x = $4 } END { printf "%s: %d runs, %.0f s in all, %.1f s at most\n", m, n, t, x }' "$T/runs.tsv"
+          done
+          for f in memory.peak pids.peak cpu_usec; do
+            { grep -h "^probe $f " "$T"/log/h-*.log || true; } |
+              awk -v f="$f" '{ v = $3; if (v > x) x = v; t += v; n++ } END { if (n) printf "%s with every flag: largest %d, mean %d over %d runs\n", f, x, t / n, n }'
+          done
+          awk -F'\t' '$1 == "h" && $5 != "-" { t += $5; if ($5 > x) x = $5 } END { printf "disk written with every flag: %d MiB in all, %d MiB at most\n", t, x }' "$T/runs.tsv"
+          shown=0
+          for p in "${differ[@]}" "${flagged[@]}"; do
+            ((shown < 25)) || break
+            shown=$((shown + 1))
+            echo "::group::$p with every flag"
+            head -n 80 "$T/log/h-$p.log"
+            echo "::endgroup::"
+            echo "::group::$p in a plain container"
+            head -n 80 "$T/log/p-$p.log"
+            echo "::endgroup::"
+          done
