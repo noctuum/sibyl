@@ -87,9 +87,9 @@ jobs:
               ((rc != 124)) || docker rm -f "$name" >/dev/null 2>&1
             fi
             wall=$(since "$s")
-            status=$(sudo head -n 1 "$dir/.status/$p" 2>/dev/null | tr '\t' ' ')
-            sum=$(sudo bash -c 'cd "$1" 2>/dev/null && find . -type f -print0 | LC_ALL=C sort -z | xargs -0r sha256sum | sha256sum | cut -c1-12' _ \
-              "$dir/handoff/prepared/$p")
+            # Links that the package left lead into the image there, never to files of the runner
+            read -r sum status < <(docker run --rm --user 2000:2000 --network none -v "$dir:/w:ro" -v "$T/scripts:/probe:ro" \
+              probe-prep bash /probe/result.sh "$p")
             if [[ "$mode" == h ]]; then
               docker network rm "$name" >/dev/null 2>&1
               used=$(du -m "$dir.img" | cut -f1)
@@ -143,6 +143,16 @@ jobs:
           done
           wait
           awk '/^usage_usec/ { printf "%.1f", $2 / 1e6 }' /sys/fs/cgroup/cpu.stat
+          EOF
+
+          cat >"$T/scripts/result.sh" <<'EOF'
+          # Prints the hash of the prepared files of package $1 and the printable start of the first line of its status
+          sum=""
+          if cd "/w/handoff/prepared/$1" 2>/dev/null; then
+            sum=$(find . -type f -print0 | LC_ALL=C sort -z | xargs -0r sha256sum | sha256sum | cut -c1-12)
+          fi
+          status=$(head -n 1 "/w/.status/$1" 2>/dev/null | LC_ALL=C tr -cd '[:print:]' | cut -c1-200)
+          printf '%s %s\n' "${sum:--}" "${status:--}"
           EOF
 
           cat >"$T/scripts/prep.sh" <<'EOF'
@@ -401,6 +411,9 @@ jobs:
         if: always()
         run: |
           source "$RUNNER_TEMP/probe/lib.sh"
+          # The table and the logs hold text of the packages, so the runner ignores workflow commands until the token
+          token=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')
+          echo "::stop-commands::$token"
           # Prints the steps of update-pkg.sh that log $1 shows
           path() {
             local out=""
@@ -449,10 +462,9 @@ jobs:
           for p in "${differ[@]}" "${flagged[@]}"; do
             ((shown < 25)) || break
             shown=$((shown + 1))
-            echo "::group::$p with every flag"
+            echo "===== $p with every flag"
             head -n 80 "$T/log/h-$p.log"
-            echo "::endgroup::"
-            echo "::group::$p in a plain container"
+            echo "===== $p in a plain container"
             head -n 80 "$T/log/p-$p.log"
-            echo "::endgroup::"
           done
+          echo "::$token::"
