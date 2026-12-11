@@ -2,8 +2,8 @@ name: fleet-cli-bin
 strategy: github-release
 upstream:
   project: rancher/fleet
-last_updated: "2026-11-30"
-current: 0.17.0
+last_updated: "2026-12-11"
+current: 0.17.1
 current_source:
-  commit: 816ee3f7f31269bfb120f8cd130b6c3bbad66106
-  assets: 10f1ef123f8a0e6e89ac7dff1a220fefed11f4a1f0683ada64b0120d5c4dd61e
+  commit: d67bf8ae3d02d218ba2e425e53e32f1a7ec46285
+  assets: c43aa74e6b002e652f559ca1dd4380df5f0c5669b53670cbe8eece514dbc5c60

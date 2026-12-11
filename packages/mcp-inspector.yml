@@ -2,5 +2,5 @@ name: mcp-inspector
 strategy: npm
 upstream:
   registry: "@modelcontextprotocol/inspector"
-last_updated: "2026-12-08"
-current: 2.18.0
+last_updated: "2026-12-11"
+current: 2.19.0

@@ -2,8 +2,8 @@ name: pgstream-bin
 strategy: github-release
 upstream:
   project: xataio/pgstream
-current: 1.6.0
-last_updated: "2026-11-09"
+current: 1.7.0
+last_updated: "2026-12-11"
 current_source:
-  commit: 97d7ab464f0accf6cf1373b3c3f7b328debae4b9
-  assets: 1ecc3c744ef3648b834948a49cd91184ea18df705b81f4e2178cef708f9e7bd6
+  commit: de3ac178474705606740c79f79ae57fa23e437e8
+  assets: f514035e51fb19e8ec305068bfa141c4eafbf6fd9ebf42174c56fb9ee38e6d6d

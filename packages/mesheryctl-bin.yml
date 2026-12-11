@@ -2,8 +2,8 @@ name: mesheryctl-bin
 strategy: github-release
 upstream:
   project: meshery/meshery
-current: 1.0.86
-last_updated: "2026-12-05"
+current: 1.0.87
+last_updated: "2026-12-11"
 current_source:
-  commit: 1bf04ba181f772e73adf3faec93e85b95ccaccfd
-  assets: ccd5c32d0e4890f12767ab7eef0eb0db3ac09bbc3bd342337f6a11e65a4b9666
+  commit: 258414fafb9c55a4fc09b974be10a1a78a6cb58b
+  assets: 244091e6f496035345065f29407725af81d4ef9b0bb6bbcbc52f1ab5840269d5

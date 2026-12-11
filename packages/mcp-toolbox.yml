@@ -2,7 +2,7 @@ name: mcp-toolbox
 strategy: github-release
 upstream:
   project: googleapis/mcp-toolbox
-current: 1.19.0
-last_updated: "2026-12-04"
+current: 1.20.0
+last_updated: "2026-12-11"
 current_source:
-  commit: e396fc7d4787ac3aaa9b369764d91e4f9241ba9e
+  commit: a06773c5df4df550eec0bc52e43f3d336a70c5b5
