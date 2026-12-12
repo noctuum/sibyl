@@ -4,27 +4,27 @@
 <text x="54" y="35" font-size="18" font-weight="600" fill="#f0f6fc">sibyl</text>
 <text x="656" y="35" font-size="14" text-anchor="end" fill="#9198a1"><tspan font-weight="600" fill="#f0f6fc">172</tspan> packages · <tspan fill="#3fb950">0 failing</tspan></text>
 <text x="54" y="54" font-size="12" fill="#9198a1">AUR packages maintained with aurtomator</text>
-<text x="656" y="54" font-size="12" text-anchor="end" fill="#9198a1">updated Dec 11, 2026</text>
+<text x="656" y="54" font-size="12" text-anchor="end" fill="#9198a1">updated Dec 12, 2026</text>
 <text x="436" y="90" font-size="12" text-anchor="end" fill="#9198a1">7 days</text>
 <text x="546" y="90" font-size="12" text-anchor="end" fill="#9198a1">30 days</text>
 <text x="656" y="90" font-size="12" text-anchor="end" fill="#9198a1">since Nov 6</text>
 <text x="24" y="120" font-size="14" fill="#f0f6fc">Packages updated</text>
-<text x="436" y="120" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">89</text>
+<text x="436" y="120" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">91</text>
 <text x="546" y="120" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">124</text>
 <text x="656" y="120" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">124</text>
 <line x1="24" x2="656" y1="130" y2="130" stroke="#3d444d" stroke-width="0.5"/>
 <text x="24" y="148" font-size="14" fill="#f0f6fc">Pushes to AUR</text>
-<text x="436" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">134</text>
-<text x="546" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">440</text>
-<text x="656" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">468</text>
+<text x="436" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">130</text>
+<text x="546" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">435</text>
+<text x="656" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#f0f6fc">475</text>
 <line x1="24" x2="656" y1="158" y2="158" stroke="#3d444d" stroke-width="0.5"/>
 <text x="24" y="176" font-size="14" fill="#f0f6fc">New packages</text>
 <text x="436" y="176" font-size="16" font-weight="600" text-anchor="end" fill="#3fb950">4</text>
-<text x="546" y="176" font-size="16" font-weight="600" text-anchor="end" fill="#3fb950">74</text>
+<text x="546" y="176" font-size="16" font-weight="600" text-anchor="end" fill="#3fb950">55</text>
 <text x="656" y="176" font-size="16" font-weight="600" text-anchor="end" fill="#3fb950">92</text>
 <line x1="24" x2="656" y1="186" y2="186" stroke="#3d444d" stroke-width="0.5"/>
 <text x="24" y="204" font-size="14" fill="#f0f6fc">Failures</text>
-<text x="436" y="204" font-size="16" font-weight="600" text-anchor="end" fill="#f85149">2</text>
+<text x="436" y="204" font-size="16" font-weight="600" text-anchor="end" fill="#f85149">1</text>
 <text x="546" y="204" font-size="16" font-weight="600" text-anchor="end" fill="#f85149">12</text>
 <text x="656" y="204" font-size="16" font-weight="600" text-anchor="end" fill="#f85149">15</text>
 <line x1="24" x2="656" y1="214" y2="214" stroke="#3d444d" stroke-width="0.5"/>
@@ -391,22 +391,23 @@
 <rect x="610" y="310" width="9" height="9" rx="2"/>
 <rect x="621" y="244" width="9" height="9" rx="2"/>
 <rect x="621" y="277" width="9" height="9" rx="2"/>
-<rect x="621" y="310" width="9" height="9" rx="2"/>
 <rect x="632" y="288" width="9" height="9" rx="2"/>
+<rect x="632" y="310" width="9" height="9" rx="2"/>
 </g>
 <g fill="#145c86">
 <rect x="577" y="310" width="9" height="9" rx="2"/>
-<rect x="588" y="266" width="9" height="9" rx="2"/>
 <rect x="599" y="244" width="9" height="9" rx="2"/>
 <rect x="599" y="255" width="9" height="9" rx="2"/>
 <rect x="610" y="244" width="9" height="9" rx="2"/>
 <rect x="610" y="255" width="9" height="9" rx="2"/>
 <rect x="610" y="266" width="9" height="9" rx="2"/>
 <rect x="610" y="288" width="9" height="9" rx="2"/>
+<rect x="621" y="310" width="9" height="9" rx="2"/>
 <rect x="632" y="244" width="9" height="9" rx="2"/>
 </g>
 <g fill="#1793d1">
 <rect x="588" y="244" width="9" height="9" rx="2"/>
+<rect x="588" y="266" width="9" height="9" rx="2"/>
 <rect x="588" y="288" width="9" height="9" rx="2"/>
 <rect x="610" y="277" width="9" height="9" rx="2"/>
 <rect x="610" y="299" width="9" height="9" rx="2"/>
@@ -426,7 +427,7 @@
 <rect x="632" y="277" width="9" height="9" rx="2"/>
 <rect x="632" y="299" width="9" height="9" rx="2"/>
 </g>
-<text x="24" y="342" font-size="12" fill="#9198a1"><tspan font-weight="600" fill="#f0f6fc">468</tspan> pushes in the last year</text>
+<text x="24" y="342" font-size="12" fill="#9198a1"><tspan font-weight="600" fill="#f0f6fc">475</tspan> pushes in the last year</text>
 <text x="561" y="342" font-size="11" text-anchor="end" fill="#656c76">Less</text>
 <rect x="567" y="333" width="9" height="9" rx="2" fill="#151b23"/>
 <rect x="578" y="333" width="9" height="9" rx="2" fill="#0f3a52"/>

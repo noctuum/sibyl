@@ -2,8 +2,8 @@ name: deja-vu-bin
 strategy: github-release
 upstream:
   project: vshulcz/deja-vu
-current: 0.25.5
-last_updated: "2026-12-09"
+current: 0.25.6
+last_updated: "2026-12-12"
 current_source:
-  commit: d3d33af4d78e5852ed162a65cfec58c23dd59bf7
-  assets: 0d028102cd40712e0d440e006cb42cc3f2f5489b1ba93a932d0e53dc1d1f722f
+  commit: b66ddaae3d0a92fca7448749e39b2cc88e83d0a0
+  assets: af53498274435c0e4a3dbddbc8b12135ad1ab18923c311461c2b8c1e6330c8bf

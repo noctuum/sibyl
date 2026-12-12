@@ -2,7 +2,7 @@ name: c2patool
 strategy: github-release
 upstream:
   project: contentauth/c2patool
-current: 0.29.0
-last_updated: "2026-11-13"
+current: 0.29.1
+last_updated: "2026-12-12"
 current_source:
-  commit: 487e5428429f7637af95b93829bd483e9a8e3e59
+  commit: fdcfaf358f9fa72d01140645c91a674ae4bc865a

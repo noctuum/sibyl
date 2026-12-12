@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: usememos/memos
-current: r5047.a05e7cc
-last_updated: "2026-12-05"
+current: r5067.400303c
+last_updated: "2026-12-12"

@@ -2,7 +2,7 @@ name: deja-vu
 strategy: github-release
 upstream:
   project: vshulcz/deja-vu
-current: 0.25.5
-last_updated: "2026-12-09"
+current: 0.25.6
+last_updated: "2026-12-12"
 current_source:
-  commit: d3d33af4d78e5852ed162a65cfec58c23dd59bf7
+  commit: b66ddaae3d0a92fca7448749e39b2cc88e83d0a0
