@@ -16,9 +16,13 @@ defaults:
 
 jobs:
   probe:
-    name: probe
+    name: probe ${{ matrix.copy }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        copy: [1, 2, 3, 4]
     permissions:
       contents: read
     env:
@@ -26,12 +30,27 @@ jobs:
       SLOTS: 4
 
     steps:
+      # AWS runners have their root on /dev/mapper/cow-root, Azure runners on /dev/root
+      - name: Cloud
+        id: cloud
+        env:
+          COPY: ${{ matrix.copy }}
+        run: |
+          root=$(df --output=source / | tail -n 1)
+          echo "root device $root, kernel $(uname -r)"
+          if [[ "$root" == /dev/mapper/cow-root ]]; then
+            echo "::notice::probe $COPY: root on $root, an AWS runner, the probe stops here"
+            echo "skip=yes" >>"$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout
+        if: steps.cloud.outputs.skip != 'yes'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Checkout aurtomator
+        if: steps.cloud.outputs.skip != 'yes'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: staticwire/aurtomator
@@ -40,6 +59,7 @@ jobs:
           persist-credentials: false
 
       - name: Runner
+        if: steps.cloud.outputs.skip != 'yes'
         run: |
           T=$RUNNER_TEMP/probe
           mkdir -p "$T/scripts" "$T/log" "$T/res"
@@ -490,6 +510,7 @@ jobs:
           cat "$T/env.sh"
 
       - name: Image
+        if: steps.cloud.outputs.skip != 'yes'
         run: |
           printf '%s\n' "FROM $IMAGE" \
             'RUN pacman-key --init && pacman -Sy --noconfirm --needed archlinux-keyring && pacman -Su --noconfirm --needed git openssh namcap jq go-yq pacman-contrib python' \
@@ -498,6 +519,7 @@ jobs:
           docker run --rm probe-prep python --version
 
       - name: Mirrors
+        if: steps.cloud.outputs.skip != 'yes'
         run: |
           source "$RUNNER_TEMP/probe/lib.sh"
           s=$EPOCHREALTIME
@@ -511,7 +533,7 @@ jobs:
           awk -F'\t' '$2 !~ /^(ok|same) /' "$T/facts.tsv"
 
       - name: Writes under 512 MiB
-        if: always()
+        if: always() && steps.cloud.outputs.skip != 'yes'
         run: |
           set +e
           source "$RUNNER_TEMP/probe/lib.sh"
@@ -537,7 +559,7 @@ jobs:
           done
 
       - name: Greedy containers and the pool
-        if: always()
+        if: always() && steps.cloud.outputs.skip != 'yes'
         run: |
           set +e
           source "$RUNNER_TEMP/probe/lib.sh"
@@ -558,7 +580,7 @@ jobs:
           oomlines crowd
 
       - name: Writes under the real limit
-        if: always()
+        if: always() && steps.cloud.outputs.skip != 'yes'
         run: |
           set +e
           source "$RUNNER_TEMP/probe/lib.sh"
@@ -596,6 +618,7 @@ jobs:
           done
 
       - name: Prepare
+        if: steps.cloud.outputs.skip != 'yes'
         run: |
           set +e
           source "$RUNNER_TEMP/probe/lib.sh"
@@ -626,7 +649,7 @@ jobs:
           done
 
       - name: Summary
-        if: always()
+        if: always() && steps.cloud.outputs.skip != 'yes'
         run: |
           set +e
           source "$RUNNER_TEMP/probe/lib.sh"
