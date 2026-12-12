@@ -52,18 +52,23 @@ jobs:
           # Prints the seconds since $1, a value of EPOCHREALTIME
           since() { awk -v a="$1" -v b="$EPOCHREALTIME" 'BEGIN { printf "%.2f", b - a }'; }
 
-          # Makes an ext4 file system of $2 bytes in the sparse file $1.img and mounts it at $1 for uid 2000 alone
+          # Makes an ext4 file system of $2 bytes in the sparse file $1.img and mounts it at $1 for uid 2000 alone.
+          # Its loop device uses direct I/O on the file unless $3 is off.
           mkdisk() {
+            local dev
             truncate -s "$2" "$1.img" &&
               mkfs.ext4 -q -F -m 0 -E root_owner=2000:2000 "$1.img" &&
               mkdir -p "$1" &&
-              sudo mount -o loop,nosuid,nodev "$1.img" "$1" &&
+              dev=$(sudo losetup --find --show --direct-io="${3:-on}" "$1.img") &&
+              sudo mount -o nosuid,nodev "$dev" "$1" &&
               sudo chmod 0700 "$1"
           }
 
-          # Unmounts the file system of mkdisk at $1 and removes its file
+          # Unmounts the file system of mkdisk at $1, detaches its loop device and removes its file
           rmdisk() {
-            sudo umount "$1" && rm -f "$1.img" && rmdir "$1"
+            local dev
+            dev=$(findmnt -n -o SOURCE "$1") &&
+              sudo umount "$1" && sudo losetup -d "$dev" && rm -f "$1.img" && rmdir "$1"
           }
 
           # Runs the prepare of package $2, number $3, in mode $1: h with every flag, p in a plain container
@@ -281,6 +286,7 @@ jobs:
           s=$EPOCHREALTIME
           for i in 1 2 3 4; do mkdisk "$T/s$i" "$DISK"; done
           echo "4 file systems of $DISK bytes made and mounted: $(since "$s") s"
+          losetup -l -O NAME,DIO,LOG-SEC,BACK-FILE
           du -m "$T"/s?.img
           sleep 15
           echo "after 15 s:"
@@ -302,28 +308,37 @@ jobs:
           echo "::endgroup::"
 
           echo "::group::Memory"
+          mkdisk "$T/m0" 2147483648 off
           mkdisk "$T/m1" 2147483648
+          mkdisk "$T/m3" 3221225472
+          losetup -l -O NAME,DIO,BACK-FILE
           sudo install -d -o 2000 -g 2000 -m 0700 "$T/m2"
           # Runs container $1 with the flags and the command that follow, then prints its exit code and OOMKilled
           mem_case() {
-            local name=$1 rc=0
+            local name=$1 rc=0 s=$EPOCHREALTIME
             shift
             docker run --name "$name" "${HARD[@]}" --memory 512m --memory-swap 512m "$@" || rc=$?
-            echo "$name: rc=$rc, $(docker inspect -f 'exit {{.State.ExitCode}}, OOMKilled {{.State.OOMKilled}}' "$name")"
+            echo "$name: rc=$rc after $(since "$s") s, $(docker inspect -f 'exit {{.State.ExitCode}}, OOMKilled {{.State.OOMKilled}}' "$name")"
             docker rm "$name" >/dev/null
           }
           # shellcheck disable=SC2016 # the container expands these
           write='head -c 1G /dev/zero >/work/big; echo "write rc=$?"; echo "memory.peak $(</sys/fs/cgroup/memory.peak)"
             grep -E "^(max|oom|oom_kill) " /sys/fs/cgroup/memory.events'
-          echo "1 GiB into /work on its own file system, under 512 MiB of memory:"
+          echo "1 GiB into /work on its own file system without direct I/O, under 512 MiB of memory:"
+          mem_case probe-mem-buffered -v "$T/m0:/work" probe-prep bash -c "$write"
+          echo "1 GiB into /work on its own file system with direct I/O, under 512 MiB of memory:"
           mem_case probe-mem-loop -v "$T/m1:/work" probe-prep bash -c "$write"
+          echo "2 GiB into /work on its own file system with direct I/O, under 512 MiB of memory:"
+          mem_case probe-mem-loop-2g -v "$T/m3:/work" probe-prep bash -c "${write/1G/2G}"
           echo "1 GiB into /work in a directory on the disk of the runner, under 512 MiB of memory:"
           mem_case probe-mem-dir -v "$T/m2:/work" probe-prep bash -c "$write"
           echo "300 MiB into /tmp of 256 MiB, under 512 MiB of memory:"
           mem_case probe-mem-tmp probe-prep bash -c 'head -c 300M /dev/zero >/tmp/big; echo "write rc=$?"; echo "memory.peak $(</sys/fs/cgroup/memory.peak)"'
           echo "kernel lines about OOM:"
-          sudo dmesg | grep -iE 'oom|killed process' | tail -n 20
+          sudo dmesg | grep -iE 'oom|killed process' | tail -n 30
+          rmdisk "$T/m0"
           rmdisk "$T/m1"
+          rmdisk "$T/m3"
           sudo rm -rf "$T/m2"
           docker run --name probe-oom "${HARD[@]}" --memory 256m --memory-swap 256m probe-prep bash -c \
             'x=$(head -c 400M /dev/zero | tr "\0" a); echo "the greedy one holds ${#x} bytes"' &
