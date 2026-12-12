@@ -18,7 +18,7 @@ jobs:
   probe:
     name: probe
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     permissions:
       contents: read
     env:
@@ -45,6 +45,8 @@ jobs:
           mkdir -p "$T/scripts" "$T/log"
           cat >"$T/lib.sh" <<'EOF'
           T=$RUNNER_TEMP/probe
+          # Disks that the host hands over from sit where uid 2000 of the host can reach them
+          D=/srv/probe
           # Flags of every hardened container; run_one adds the memory, the disk and the network of its package
           HARD=(--user 2000:2000 --read-only --tmpfs "/tmp:rw,noexec,nosuid,nodev,size=256m" --cap-drop ALL
             --security-opt no-new-privileges --init --pids-limit 1024 -e HOME=/work/home -e TMPDIR=/work/tmp)
@@ -71,13 +73,25 @@ jobs:
               sudo umount "$1" && sudo losetup -d "$dev" && rm -f "$1.img" && rmdir "$1"
           }
 
-          # Runs the prepare of package $2, number $3, in mode $1: h with every flag, p in a plain container
+          # Prints the hash of the regular files under directory $1, or - without the directory
+          tree_sum() {
+            if [[ -d "$1" ]]; then
+              (cd "$1" && find . -type f -print0 | LC_ALL=C sort -z | xargs -0r sha256sum | sha256sum | cut -c1-12)
+            else
+              echo -
+            fi
+          }
+
+          # Runs the prepare of package $2, number $3, in mode $1: h with every flag and the hand over of the
+          # host after it, p in a plain container
           run_one() {
             set +e
-            local mode=$1 p=$2 name="probe-$1-$3" dir="$T/$1/$2" s=$EPOCHREALTIME rc=0 used=- wall sum status
+            local mode=$1 p=$2 name="probe-$1-$3" s=$EPOCHREALTIME rc=0 used=- wall sum sum2 status
+            local dir="$T/p/$p" ho="$T/ho/$p" horc=- hosum=- hostatus=-
+            [[ "$mode" == p ]] || dir="$D/h/$p"
             local common=(--name "$name" --user 2000:2000 -w /work -v "$dir:/work"
               -v "$GITHUB_WORKSPACE/aurtomator:/opt/aurtomator:ro" -v "$T/mirror:/mirror:ro" -v "$T/scripts:/probe:ro"
-              -e GIT_CONFIG_GLOBAL=/probe/gitconfig -e GITHUB_REPOSITORY=noctuum/sibyl)
+              -e GIT_CONFIG_GLOBAL=/probe/gitconfig -e GITHUB_REPOSITORY)
             if [[ "$mode" == h ]]; then
               mkdisk "$dir" "$DISK" || rc=200
               docker network create "$name" >/dev/null || rc=201
@@ -91,10 +105,21 @@ jobs:
               timeout 420 docker run --rm "${common[@]}" probe-prep bash /probe/prep.sh >"$T/log/$mode-$p.log" 2>&1 || rc=$?
               ((rc != 124)) || docker rm -f "$name" >/dev/null 2>&1
             fi
-            wall=$(since "$s")
             # Links that the package left lead into the image there, never to files of the runner
-            read -r sum status < <(docker run --rm --user 2000:2000 --network none -v "$dir:/w:ro" -v "$T/scripts:/probe:ro" \
+            read -r sum sum2 status < <(docker run --rm --user 2000:2000 --network none -v "$dir:/w:ro" -v "$T/scripts:/probe:ro" \
               probe-prep bash /probe/result.sh "$p")
+            if [[ "$mode" == h ]]; then
+              # The Hand over step of check-updates.yml, as root on the host once the container is gone
+              mkdir -p "$ho/data"
+              horc=0
+              # shellcheck disable=SC2024 # the log belongs to the runner user
+              sudo env DATA="$ho/data" WORK="$dir" RESULTS="$ho/results" PACKAGE="$p" \
+                bash --noprofile --norc -eo pipefail "$T/handover.sh" >"$T/log/ho-$p.log" 2>&1 || horc=$?
+              sudo chown -R "$(id -u):$(id -g)" "$ho"
+              hosum=$(tree_sum "$ho/data/upload/prepared/$p")
+              hostatus=$(head -n 1 "$ho/data/statuses/$p" 2>/dev/null | LC_ALL=C tr -cd '[:print:]' | cut -c1-200)
+            fi
+            wall=$(since "$s")
             if [[ "$mode" == h ]]; then
               docker network rm "$name" >/dev/null 2>&1
               used=$(du -m "$dir.img" | cut -f1)
@@ -102,13 +127,14 @@ jobs:
             else
               sudo rm -rf "$dir"
             fi
-            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$mode" "$p" "$rc" "$wall" "$used" "${sum:--}" "${status:--}" >>"$T/runs.tsv"
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$mode" "$p" "$rc" "$wall" "$used" "${sum:--}" "${status:--}" \
+              "${sum2:--}" "$horc" "$hosum" "${hostatus:--}" >>"$T/runs.tsv"
           }
 
           # Runs the prepare of every package in mode $1, SLOTS at once
           many() {
             local running=0 i=0 p
-            mkdir -p "$T/$1"
+            mkdir -p "$T/$1" "$D/$1"
             for p in "${PKGS[@]}"; do
               i=$((i + 1))
               if ((running == SLOTS)); then
@@ -128,6 +154,7 @@ jobs:
           out=$(sudo -n true 2>&1)
           echo "sudo -n true: rc=$? $out"
           echo "variables: $(env | cut -d= -f1 | LC_ALL=C sort | paste -sd ' ')"
+          echo "GITHUB_REPOSITORY=${GITHUB_REPOSITORY-unset}, PROBE_UNSET=${PROBE_UNSET-unset}"
           if [[ -e /var/run/docker.sock ]]; then echo "docker.sock: present"; else echo "docker.sock: absent"; fi
           echo "mounts, point and options:"
           awk '{ print "  " $5, $6 }' /proc/self/mountinfo
@@ -152,13 +179,16 @@ jobs:
           EOF
 
           cat >"$T/scripts/result.sh" <<'EOF'
-          # Prints the hash of the prepared files of package $1 and the printable start of the first line of its status
-          sum=""
+          # Prints the hash of the prepared files of package $1, the hash of the files that Hand over takes of
+          # them, and the printable start of the first line of its status
+          sum="" sum2=""
           if cd "/w/handoff/prepared/$1" 2>/dev/null; then
             sum=$(find . -type f -print0 | LC_ALL=C sort -z | xargs -0r sha256sum | sha256sum | cut -c1-12)
+            sum2=$(find . -type f -print0 | LC_ALL=C sort -z | grep -zE '^\./(PKGBUILD|\.SRCINFO|base|keys/pgp/[0-9A-F]{40}\.asc)$' |
+              xargs -0r sha256sum | sha256sum | cut -c1-12)
           fi
           status=$(head -n 1 "/w/.status/$1" 2>/dev/null | LC_ALL=C tr -cd '[:print:]' | cut -c1-200)
-          printf '%s %s\n' "${sum:--}" "${status:--}"
+          printf '%s %s %s\n' "${sum:--}" "${sum2:--}" "${status:--}"
           EOF
 
           cat >"$T/scripts/prep.sh" <<'EOF'
@@ -172,23 +202,27 @@ jobs:
           exit "$rc"
           EOF
 
-          # Runs as root in a container: clones the AUR repo of each package, moves its master to the newest
-          # commit at a pkgver other than current, and writes the inputs of a prepare of current from there
+          # Runs as root in a container: clones the AUR repo of each package one at a time, moves its master to
+          # the newest commit at a pkgver other than current, and writes the inputs of a prepare of current
+          # from there. Packages with one version on the AUR keep it, and cooldown_days 0 lets every one through.
           cat >"$T/scripts/setup.sh" <<'EOF'
           cd /t || exit 1
           mkdir -p mirror in
-          running=0
           for yml in /pk/*.yml; do
             p=${yml##*/}
             p=${p%.yml}
-            if ((running == 4)); then
-              wait -n || true
-              running=$((running - 1))
-            fi
-            git clone -q --bare "https://aur.archlinux.org/$p.git" "mirror/$p.git" 2>"mirror/$p.err" &
-            running=$((running + 1))
+            s=$EPOCHREALTIME
+            for attempt in 1 2 3; do
+              if git clone -q --bare "https://aur.archlinux.org/$p.git" "mirror/$p.git" 2>"mirror/$p.err"; then
+                break
+              fi
+              rm -rf "mirror/$p.git"
+              sleep 5
+            done
+            result=failed
+            [[ ! -d "mirror/$p.git" ]] || result=ok
+            printf '%s\t%s\t%s\t%s\n' "$p" "$attempt" "$result" "$(awk -v a="$s" -v b="$EPOCHREALTIME" 'BEGIN { printf "%.1f", b - a }')" >>clones.tsv
           done
-          wait
           for yml in /pk/*.yml; do
             p=${yml##*/}
             p=${p%.yml}
@@ -200,6 +234,7 @@ jobs:
               note="no current"
             else
               pgp=$(git -C "$m" show HEAD:.SRCINFO | grep -c 'validpgpkeys = ')
+              signed=$(git -C "$m" show HEAD:.SRCINFO | grep -E '^\s*source(_[a-z0-9_]+)? = ' | grep -c '?signed')
               target="" prev=""
               while read -r c; do
                 v=$(git -C "$m" show "$c:.SRCINFO" 2>/dev/null | sed -n 's/^\tpkgver = //p' | head -n 1)
@@ -208,17 +243,20 @@ jobs:
                   break
                 fi
               done < <(git -C "$m" rev-list HEAD -- .SRCINFO)
-              if [[ -z "$target" ]]; then
-                note="no other version"
-              else
+              if [[ -n "$target" ]]; then
                 git -C "$m" update-ref refs/heads/master "$target"
-                mkdir -p "in/$p/packages" "in/$p/.status"
-                PREV="$prev" yq '.current = strenv(PREV) | .allow_downgrade = true | .allow_version_jump = true' "$yml" >"in/$p/packages/$p.yml"
-                printf 'new_version: %s\n' "$new" >"in/$p/.status/$p"
-                if [[ -n "$(yq '.upstream.asset_regex // ""' "$yml")" ]]; then
-                  printf '%s\t%s\n' "$p" "$(yq '.current_asset // ""' "$yml")" >"in/$p/.status/_assets"
-                fi
-                note="ok $prev -> $new, validpgpkeys $pgp"
+                note="ok $prev -> $new"
+              else
+                prev=$new
+                note="same $new"
+              fi
+              note+=", validpgpkeys $pgp, signed $signed"
+              mkdir -p "in/$p/packages" "in/$p/.status"
+              PREV="$prev" yq '.current = strenv(PREV) | .allow_downgrade = true | .allow_version_jump = true | .cooldown_days = 0' \
+                "$yml" >"in/$p/packages/$p.yml"
+              printf 'new_version: %s\n' "$new" >"in/$p/.status/$p"
+              if [[ -n "$(yq '.upstream.asset_regex // ""' "$yml")" ]]; then
+                printf '%s\t%s\n' "$p" "$(yq '.current_asset // ""' "$yml")" >"in/$p/.status/_assets"
               fi
             fi
             printf '%s\t%s\n' "$p" "$note" >>facts.tsv
@@ -229,17 +267,24 @@ jobs:
           printf '[url "file:///mirror/"]\n\tinsteadOf = https://aur.archlinux.org/\n' >"$T/scripts/gitconfig"
           chmod 0644 "$T/scripts/"*
 
+          sudo install -d -o "$(id -u)" -g "$(id -g)" -m 0711 /srv/probe
+          getent passwd 2000 || echo "uid 2000 is free on the host"
+          sudo useradd -M -U -u 2000 -s /usr/sbin/nologin builder
+          id builder
+          namei -l /srv/probe
+          namei -l "$RUNNER_TEMP"
+
           avail=$(awk '/^MemAvailable:/ { print $2 * 1024 }' /proc/meminfo)
-          free=$(df -B1 --output=avail "$T" | tail -n 1)
+          free=$(df -B1 --output=avail /srv/probe | tail -n 1)
           {
             echo "MEM=$(((avail - 2 * 1024 ** 3) / SLOTS))"
             echo "DISK=$(((free - 8 * 1024 ** 3) / SLOTS))"
           } >"$T/env.sh"
           nproc
           grep -E '^(MemTotal|MemAvailable)' /proc/meminfo
-          df -h "$T"
+          df -h "$T" /srv/probe
           docker version --format 'docker {{.Server.Version}}'
-          command -v docker-init || echo "no docker-init"
+          losetup --version
           cat "$T/env.sh"
 
       - name: Image
@@ -248,6 +293,10 @@ jobs:
             'RUN pacman-key --init && pacman -Sy --noconfirm --needed archlinux-keyring && pacman -Su --noconfirm --needed git openssh namcap jq go-yq pacman-contrib bats openbsd-netcat' \
             'RUN groupadd -g 2000 builder && useradd -m -u 2000 -g 2000 builder' |
             docker build -q -t probe-prep - >/dev/null
+          docker run --rm -v "$GITHUB_WORKSPACE/aurtomator:/a:ro" probe-prep \
+            yq 'explode(.) | .jobs.prepare.steps[] | select(.name == "Hand over") | .run' /a/.github/workflows/check-updates.yml \
+            >"$RUNNER_TEMP/probe/handover.sh"
+          echo "Hand over of check-updates.yml: $(wc -l <"$RUNNER_TEMP/probe/handover.sh") lines"
 
       - name: Claims
         if: always()
@@ -261,7 +310,8 @@ jobs:
           mkdisk "$T/c1" 1073741824
           docker network create probe-c1 >/dev/null
           docker run --rm "${HARD[@]}" "${scripts[@]}" --network probe-c1 --memory "$MEM" --memory-swap "$MEM" \
-            -v "$T/c1:/work" -v "$GITHUB_WORKSPACE/aurtomator:/opt/aurtomator:ro" probe-prep bash /probe/inside.sh
+            -e GITHUB_REPOSITORY -e PROBE_UNSET -v "$T/c1:/work" -v "$GITHUB_WORKSPACE/aurtomator:/opt/aurtomator:ro" \
+            probe-prep bash /probe/inside.sh
           docker network rm probe-c1 >/dev/null
           rmdisk "$T/c1"
           echo "::endgroup::"
@@ -280,6 +330,42 @@ jobs:
           docker run --rm "${HARD[@]}" probe-prep bash -c 'setsid sleep 300 & sleep 300 & echo "two sleeps started"'
           echo "docker run returned after $(since "$s") s"
           if pgrep -u 2000 -a sleep; then echo "processes of uid 2000 are left"; else echo "no process of uid 2000 is left"; fi
+          echo "::endgroup::"
+
+          echo "::group::A container past its time"
+          mkdisk "$D/t1" 1073741824
+          s=$EPOCHREALTIME
+          rc=0
+          timeout 5 docker run --name probe-hang "${HARD[@]}" -v "$D/t1:/work" probe-prep bash -c 'cd /work && sleep 300 & cd /work && sleep 300' || rc=$?
+          echo "timeout 5 docker run: rc=$rc after $(since "$s") s, the container is $(docker inspect -f '{{.State.Status}}' probe-hang 2>&1)"
+          s=$EPOCHREALTIME
+          docker rm -f probe-hang >/dev/null
+          echo "docker rm -f: $(since "$s") s"
+          if pgrep -u 2000 -a sleep; then echo "processes of uid 2000 are left"; else echo "no process of uid 2000 is left"; fi
+          if rmdisk "$D/t1"; then echo "the disk unmounts"; else echo "the disk does not unmount"; fi
+          echo "::endgroup::"
+
+          echo "::group::Hand over of files that a package plants"
+          mkdisk "$D/e1" 1073741824
+          docker run --rm "${HARD[@]}" -v "$D/e1:/work" probe-prep bash -c '
+            cd /work && mkdir -p handoff/prepared/evil/keys handoff/prepared/big handoff/status .status packages
+            ln -s /etc/hostname handoff/prepared/evil/PKGBUILD
+            echo "pkgbase = evil" >handoff/prepared/evil/.SRCINFO
+            head -c 100 /dev/zero >handoff/prepared/evil/base
+            ln -s /etc handoff/prepared/evil/keys/pgp
+            ln -s /etc handoff/prepared/evil2
+            head -c 2M /dev/zero >handoff/prepared/big/PKGBUILD
+            ln -s /etc/shadow handoff/status/evil
+            ln -s /etc/hostname .status/evil
+            ln -s /etc/passwd packages/evil.yml
+            echo "files planted"'
+          sudo mkdir -p "$T/e/data"
+          rc=0
+          sudo env DATA="$T/e/data" WORK="$D/e1" RESULTS="$T/e/results" bash --noprofile --norc -eo pipefail "$T/handover.sh" || rc=$?
+          echo "Hand over: rc=$rc, what it took:"
+          sudo find "$T/e" -mindepth 1 -printf '%y %s %P\n' | LC_ALL=C sort
+          rmdisk "$D/e1"
+          sudo rm -rf "$T/e"
           echo "::endgroup::"
 
           echo "::group::Disk"
@@ -335,7 +421,7 @@ jobs:
           echo "300 MiB into /tmp of 256 MiB, under 512 MiB of memory:"
           mem_case probe-mem-tmp probe-prep bash -c 'head -c 300M /dev/zero >/tmp/big; echo "write rc=$?"; echo "memory.peak $(</sys/fs/cgroup/memory.peak)"'
           echo "kernel lines about OOM:"
-          sudo dmesg | grep -iE 'oom|killed process' | tail -n 30
+          sudo dmesg | grep -iE 'invoked oom-killer|killed process' | tail -n 10
           rmdisk "$T/m0"
           rmdisk "$T/m1"
           rmdisk "$T/m3"
@@ -416,10 +502,14 @@ jobs:
           s=$EPOCHREALTIME
           docker run --rm -v "$T:/t" -v "$GITHUB_WORKSPACE/packages:/pk:ro" -v "$T/scripts:/probe:ro" probe-prep bash /probe/setup.sh
           echo "mirrors made: $(since "$s") s"
-          cut -f2 "$T/facts.tsv" | sed -E 's/^ok .*/ok/; s/^clone failed.*/clone failed/' | sort | uniq -c
-          echo "packages with validpgpkeys:"
-          awk -F'\t' '$2 ~ /validpgpkeys [1-9]/' "$T/facts.tsv"
-          awk -F'\t' '$2 !~ /^ok /' "$T/facts.tsv"
+          echo "clones by attempt and result:"
+          cut -f2,3 "$T/clones.tsv" | sort | uniq -c
+          awk -F'\t' '{ t += $4; if ($4 > x) x = $4 } END { printf "clone time: %.0f s in all, %.1f s at most\n", t, x }' "$T/clones.tsv"
+          echo "inputs:"
+          cut -f2 "$T/facts.tsv" | sed -E 's/^(ok|same|no current|clone failed).*/\1/' | sort | uniq -c
+          echo "packages with validpgpkeys or signed sources:"
+          awk -F'\t' '$2 ~ /validpgpkeys [1-9]|signed [1-9]/' "$T/facts.tsv"
+          awk -F'\t' '$2 !~ /^(ok|same) /' "$T/facts.tsv"
 
       - name: Prepare with every flag
         run: |
@@ -429,6 +519,20 @@ jobs:
           s=$EPOCHREALTIME
           many h
           echo "${#PKGS[@]} packages: $(since "$s") s"
+          mkdir -p "$T/upload-all"
+          for d in "$T"/ho/*/data/upload; do
+            [[ ! -d "$d" ]] || cp -a "$d/." "$T/upload-all/"
+          done
+          echo "files handed over: $(find "$T/upload-all" -type f | wc -l)"
+
+      - name: Upload handoff
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: probe-handoff
+          path: ${{ runner.temp }}/probe/upload-all/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 1
 
       - name: Prepare in plain containers
         if: always()
@@ -467,11 +571,11 @@ jobs:
             printf '%s' "${out:--}"
           }
           trouble='Read-only file system|Permission denied|No space left|Operation not permitted|Cannot allocate|Resource temporarily unavailable'
-          same=0 differ=() flagged=() unprepared=()
-          printf 'package\th rc\tp rc\th s\tp s\th disk MiB\tsame\th steps\tp steps\th status\tp status\n' >"$T/compare.tsv"
-          while IFS=$'\t' read -r _ p hrc hs hdisk hsum hstatus; do
+          same=0 handed=0 differ=() flagged=() unprepared=() unhanded=()
+          printf 'package\th rc\tp rc\th s\tp s\th disk MiB\tsame\thand over\th steps\tp steps\th status\tp status\n' >"$T/compare.tsv"
+          while IFS=$'\t' read -r _ p hrc hs hdisk hsum hstatus hsum2 horc hosum hostatus; do
             prc=- ps=- psum=- pstatus=-
-            IFS=$'\t' read -r _ _ prc ps _ psum pstatus < <(awk -F'\t' -v p="$p" '$1 == "p" && $2 == p' "$T/runs.tsv") || true
+            IFS=$'\t' read -r _ _ prc ps _ psum pstatus _ < <(awk -F'\t' -v p="$p" '$1 == "p" && $2 == p' "$T/runs.tsv") || true
             hsteps=$(path "$T/log/h-$p.log")
             psteps=$(path "$T/log/p-$p.log")
             [[ "$psteps" == *P* ]] || unprepared+=("$p")
@@ -482,20 +586,32 @@ jobs:
               differ+=("$p")
               eq=no
             fi
+            if [[ "$horc" == 0 && "$hosum" == "$hsum2" && "$hostatus" == "$hstatus" ]]; then
+              handed=$((handed + 1))
+              ho=yes
+            else
+              unhanded+=("$p")
+              ho="no:$horc"
+            fi
             ! grep -qsE "$trouble" "$T/log/h-$p.log" || flagged+=("$p")
-            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$p" "$hrc" "${prc:--}" "$hs" "${ps:--}" "$hdisk" "$eq" "$hsteps" "$psteps" "$hstatus" "${pstatus:--}" >>"$T/compare.tsv"
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$p" "$hrc" "${prc:--}" "$hs" "${ps:--}" "$hdisk" "$eq" "$ho" \
+              "$hsteps" "$psteps" "$hstatus" "${pstatus:--}" >>"$T/compare.tsv"
           done < <(awk -F'\t' '$1 == "h"' "$T/runs.tsv" | sort -t$'\t' -k2,2)
           column -t -s$'\t' "$T/compare.tsv"
-          echo "same result with every flag and in a plain container: $same of $(($(wc -l <"$T/compare.tsv") - 1))"
+          total=$(($(wc -l <"$T/compare.tsv") - 1))
+          echo "same result with every flag and in a plain container: $same of $total"
+          echo "Hand over on the host took the prepared files and the status of $handed of $total"
           echo "steps reached with every flag:"
-          tail -n +2 "$T/compare.tsv" | cut -f8 | sort | uniq -c
-          echo "steps reached in a plain container:"
           tail -n +2 "$T/compare.tsv" | cut -f9 | sort | uniq -c
+          echo "steps reached in a plain container:"
+          tail -n +2 "$T/compare.tsv" | cut -f10 | sort | uniq -c
           echo "statuses by mode:"
           awk -F'\t' '{ s = $7; sub(/:.*/, "", s); print $1, s }' "$T/runs.tsv" | sort | uniq -c
           echo "packages that differ: ${differ[*]:-none}"
+          echo "packages that Hand over did not match: ${unhanded[*]:-none}"
           echo "packages that a plain container did not prepare: ${unprepared[*]:-none}"
           echo "logs with every flag that name $trouble: ${flagged[*]:-none}"
+          echo "warnings of Hand over: $(cat "$T"/log/ho-*.log 2>/dev/null | grep -c '::warning::')"
           for mode in h p; do
             awk -F'\t' -v m="$mode" '$1 == m { n++; t += $4; if ($4 > x) x = $4 } END { printf "%s: %d runs, %.0f s in all, %.1f s at most\n", m, n, t, x }' "$T/runs.tsv"
           done
@@ -506,14 +622,16 @@ jobs:
           awk -F'\t' '$1 == "h" && $5 != "-" { t += $5; if ($5 > x) x = $5 } END { printf "disk written with every flag: %d MiB in all, %d MiB at most\n", t, x }' "$T/runs.tsv"
           shown=0
           declare -A seen=()
-          for p in "${unprepared[@]}" "${flagged[@]}" "${differ[@]}"; do
+          for p in "${unhanded[@]}" "${flagged[@]}" "${differ[@]}" "${unprepared[@]}"; do
             [[ -z "${seen[$p]:-}" ]] || continue
             seen[$p]=1
-            ((shown < 25)) || break
+            ((shown < 30)) || break
             shown=$((shown + 1))
             echo "===== $p with every flag, last lines"
-            tail -n 50 "$T/log/h-$p.log"
+            tail -n 40 "$T/log/h-$p.log"
+            echo "===== $p, Hand over"
+            tail -n 10 "$T/log/ho-$p.log"
             echo "===== $p in a plain container, last lines"
-            tail -n 50 "$T/log/p-$p.log"
+            tail -n 40 "$T/log/p-$p.log"
           done
           echo "::$token::"
