@@ -16,31 +16,42 @@ defaults:
 
 jobs:
   probe:
-    name: probe ${{ matrix.copy }}
+    name: ${{ matrix.variant }} ${{ matrix.copy }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        copy: [1, 2, 3, 4]
+        variant: [dio, high75, high50, dirty, pool]
+        copy: [1, 2, 3]
     permissions:
       contents: read
     env:
       IMAGE: archlinux:base-devel-20261122.0.629543@sha256:949ecb1661609ab7e8f6854ba03efd62792e7a796313738e94b040c095c20d91
       SLOTS: 4
+      VARIANT: ${{ matrix.variant }}
 
     steps:
+      # AWS runners have their root on /dev/mapper/cow-root, Azure runners on /dev/root
       - name: Cloud
+        id: cloud
         run: |
-          echo "root device $(df --output=source / | tail -n 1), kernel $(uname -r)"
+          root=$(df --output=source / | tail -n 1)
+          echo "root device $root, kernel $(uname -r)"
           swapon --show
+          if [[ "$root" == /dev/mapper/cow-root ]]; then
+            echo "::notice::$VARIANT: root on $root, an AWS runner, the probe stops here"
+            echo "skip=yes" >>"$GITHUB_OUTPUT"
+          fi
 
       - name: Checkout
+        if: steps.cloud.outputs.skip != 'yes'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Checkout aurtomator
+        if: steps.cloud.outputs.skip != 'yes'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: staticwire/aurtomator
@@ -49,6 +60,7 @@ jobs:
           persist-credentials: false
 
       - name: Runner
+        if: steps.cloud.outputs.skip != 'yes'
         run: |
           T=$RUNNER_TEMP/probe
           mkdir -p "$T/scripts" "$T/log"
@@ -297,6 +309,7 @@ jobs:
           cat "$T/env.sh"
 
       - name: Image
+        if: steps.cloud.outputs.skip != 'yes'
         run: |
           printf '%s\n' "FROM $IMAGE" \
             'RUN pacman-key --init && pacman -Sy --noconfirm --needed archlinux-keyring && pacman -Su --noconfirm --needed git openssh namcap jq go-yq pacman-contrib bats openbsd-netcat' \
@@ -307,8 +320,26 @@ jobs:
             >"$RUNNER_TEMP/probe/handover.sh"
           echo "Hand over of check-updates.yml: $(wc -l <"$RUNNER_TEMP/probe/handover.sh") lines"
 
+      # Parent slices for the last write: memory.high at 3/4 or 1/2 of 512 MiB, or one pool of 4 slots
+      - name: Parents
+        if: steps.cloud.outputs.skip != 'yes'
+        run: |
+          mkslice() {
+            printf '[Slice]\nMemoryAccounting=yes\nMemoryHigh=%s\nMemoryMax=%s\nMemorySwapMax=0\n' "$2" "$3" |
+              sudo tee "/etc/systemd/system/$1.slice" >/dev/null
+            sudo systemctl daemon-reload
+            sudo systemctl start "$1.slice"
+            echo "$1: memory.high $(</sys/fs/cgroup/"$1".slice/memory.high)," \
+              "memory.max $(</sys/fs/cgroup/"$1".slice/memory.max)," \
+              "memory.swap.max $(</sys/fs/cgroup/"$1".slice/memory.swap.max)"
+          }
+          echo "cgroup driver $(docker info -f '{{.CgroupDriver}}')"
+          mkslice pkhigh75 402653184 536870912
+          mkslice pkhigh50 268435456 536870912
+          mkslice pkpool infinity 2147483648
+
       - name: Claims
-        if: always()
+        if: always() && steps.cloud.outputs.skip != 'yes'
         run: |
           set +e
           source "$RUNNER_TEMP/probe/lib.sh"
@@ -423,8 +454,34 @@ jobs:
           mem_case probe-mem-buffered -v "$T/m0:/work" probe-prep bash -c "$write"
           echo "1 GiB into /work on its own file system with direct I/O, under 512 MiB of memory:"
           mem_case probe-mem-loop -v "$T/m1:/work" probe-prep bash -c "$write"
-          echo "2 GiB into /work on its own file system with direct I/O, under 512 MiB of memory:"
-          mem_case probe-mem-loop-2g -v "$T/m3:/work" probe-prep bash -c "${write/1G/2G}"
+          # Runs the 2 GiB write with the memory limit of $VARIANT, then prints its exit code and the OOM kills in its cgroup
+          vcase() {
+            local name=probe-mem-loop-2g rc s=$EPOCHREALTIME id pid saved="" r br
+            local -a mf=(--memory 512m --memory-swap 512m)
+            case "$VARIANT" in
+              high75 | high50 | pool) mf=(--cgroup-parent "pk$VARIANT.slice") ;;
+              dirty)
+                saved="$(sysctl -n vm.dirty_ratio) $(sysctl -n vm.dirty_background_ratio)"
+                sudo sysctl -q -w vm.dirty_background_bytes=33554432 vm.dirty_bytes=134217728
+                sysctl vm.dirty_bytes vm.dirty_background_bytes
+                ;;
+            esac
+            id=$(docker run -d --name "$name" "${HARD[@]}" "${mf[@]}" -v "$T/m3:/work" probe-prep bash -c "${write/1G/2G}")
+            pid=$(docker inspect -f '{{.State.Pid}}' "$id")
+            echo "cgroup of the writer: $(cat "/proc/$pid/cgroup" 2>&1)"
+            rc=$(timeout 300 docker wait "$id") || rc="timeout"
+            if [[ -n "$saved" ]]; then
+              read -r r br <<<"$saved"
+              sudo sysctl -q -w vm.dirty_ratio="$r" vm.dirty_background_ratio="$br"
+            fi
+            docker logs "$id"
+            echo "$name with $VARIANT: rc=$rc after $(since "$s") s," \
+              "$(docker inspect -f 'OOMKilled {{.State.OOMKilled}}' "$id")," \
+              "kernel OOM kills in its cgroup: $(sudo dmesg | grep -c "oom-kill:.*task_memcg=[^,]*docker-$id")"
+            docker rm -f "$id" >/dev/null
+          }
+          echo "2 GiB into /work on its own file system with direct I/O, variant $VARIANT:"
+          vcase
           echo "1 GiB into /work in a directory on the disk of the runner, under 512 MiB of memory:"
           mem_case probe-mem-dir -v "$T/m2:/work" probe-prep bash -c "$write"
           echo "300 MiB into /tmp of 256 MiB, under 512 MiB of memory:"
@@ -443,36 +500,3 @@ jobs:
           echo "the greedy one: $(docker inspect -f 'exit {{.State.ExitCode}}, OOMKilled {{.State.OOMKilled}}' probe-oom)"
           docker rm probe-oom >/dev/null
           echo "::endgroup::"
-
-      - name: Memory again
-        if: always()
-        run: |
-          set +e
-          source "$RUNNER_TEMP/probe/lib.sh"
-          # Runs container $1 with the flags and the command that follow, then prints its exit code and OOMKilled
-          mem_case() {
-            local name=$1 rc=0 s=$EPOCHREALTIME
-            shift
-            docker run --name "$name" "${HARD[@]}" --memory 512m --memory-swap 512m "$@" || rc=$?
-            echo "$name: rc=$rc after $(since "$s") s, $(docker inspect -f 'exit {{.State.ExitCode}}, OOMKilled {{.State.OOMKilled}}' "$name")"
-            docker rm "$name" >/dev/null
-          }
-          # shellcheck disable=SC2016 # the container expands these
-          write='head -c 1G /dev/zero >/work/big; echo "write rc=$?"; echo "memory.peak $(</sys/fs/cgroup/memory.peak)"
-            grep -E "^(max|oom|oom_kill) " /sys/fs/cgroup/memory.events'
-          for round in 2 3 4 5; do
-            echo "::group::round $round of the memory sequence"
-            sudo dmesg -C
-            mkdisk "$T/m0" 2147483648 off
-            mkdisk "$T/m1" 2147483648
-            mkdisk "$T/m3" 3221225472
-            mem_case "probe-mem-buffered-$round" -v "$T/m0:/work" probe-prep bash -c "$write"
-            mem_case "probe-mem-loop-$round" -v "$T/m1:/work" probe-prep bash -c "$write"
-            mem_case "probe-mem-loop-2g-$round" -v "$T/m3:/work" probe-prep bash -c "${write/1G/2G}"
-            echo "kernel lines about OOM:"
-            sudo dmesg | grep -iE 'invoked oom-killer|oom-kill:|killed process'
-            rmdisk "$T/m0"
-            rmdisk "$T/m1"
-            rmdisk "$T/m3"
-            echo "::endgroup::"
-          done
