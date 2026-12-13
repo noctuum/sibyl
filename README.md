@@ -60,9 +60,9 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/ghostunnel-bin">ghostunnel-bin</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/ghostunnel">ghostunnel</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/graphviz2drawio">graphviz2drawio</a></td><td>1.2.0</td><td nowrap>pypi</td><td nowrap>2026-11-16</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask-bin">greenmask-bin</a></td><td>0.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.3.2</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask-bin">greenmask-bin</a></td><td>0.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask-git">greenmask-git</a></td><td>r655.df3ca73</td><td nowrap>git-latest</td><td nowrap>2026-12-11</td><td nowrap>💤 next update 2026-12-18</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask">greenmask</a></td><td>0.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.3.2</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask">greenmask</a></td><td>0.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/helix-db-bin">helix-db-bin</a></td><td>3.10.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/helix-db">helix-db</a></td><td>3.10.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/hindsight-cli-bin">hindsight-cli-bin</a></td><td>1.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
@@ -120,7 +120,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mtp-mount">mtp-mount</a></td><td>0.6.0</td><td nowrap>github-tag</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/neo4j-mcp-bin">neo4j-mcp-bin</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/neo4j-mcp">neo4j-mcp</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/neovim-nightly-bin">neovim-nightly-bin</a></td><td>0.14.0+dev+19+gadd9e7ef4c</td><td nowrap>github-nightly</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.14.0+dev+19+gadd9e7ef4c</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/neovim-nightly-bin">neovim-nightly-bin</a></td><td>0.14.0+dev+19+gadd9e7ef4c</td><td nowrap>github-nightly</td><td nowrap>2026-12-13</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/nomm-git">nomm-git</a></td><td>r1284.03009a8</td><td nowrap>git-latest</td><td nowrap>2026-11-30</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/nomm">nomm</a></td><td>0.16.0</td><td nowrap>github-release</td><td nowrap>2026-12-03</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/npq">npq</a></td><td>3.27.9</td><td nowrap>github-release</td><td nowrap>2026-12-10</td><td nowrap>✅ up to date</td></tr>
@@ -154,8 +154,8 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rsql">rsql</a></td><td>0.21.0</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/ruby-simplecov-cobertura">ruby-simplecov-cobertura</a></td><td>4.0.0</td><td nowrap>rubygems</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rutorrent-theme-dracula">rutorrent-theme-dracula</a></td><td>0.4.2</td><td nowrap>github-release</td><td nowrap>2026-12-04</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl-bin">ryl-bin</a></td><td>0.30.0</td><td nowrap>github-release</td><td nowrap>2026-11-17</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl">ryl</a></td><td>0.30.0</td><td nowrap>github-release</td><td nowrap>2026-11-17</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl-bin">ryl-bin</a></td><td>0.30.1</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.30.1</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl">ryl</a></td><td>0.30.1</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.30.1</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/safe-chain-bin">safe-chain-bin</a></td><td>1.5.31</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/safe-chain-git">safe-chain-git</a></td><td>r1629.4352209</td><td nowrap>git-latest</td><td nowrap>2026-12-08</td><td nowrap>💤 next update 2026-12-15</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/safe-chain">safe-chain</a></td><td>1.5.31</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
@@ -176,7 +176,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/vitess">vitess</a></td><td>24.0.6</td><td nowrap>github-release</td><td nowrap>2026-12-03</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/voyager-bin">voyager-bin</a></td><td>2.49.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/voyager">voyager</a></td><td>2.49.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/wakapi-bin">wakapi-bin</a></td><td>2.19.1</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 2.19.1</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/wakapi-bin">wakapi-bin</a></td><td>2.19.1</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/wal2json">wal2json</a></td><td>2.7</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav-bin">webdav-bin</a></td><td>6.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav-git">webdav-git</a></td><td>r371.5d3fccf</td><td nowrap>git-latest</td><td nowrap>2026-12-09</td><td nowrap>💤 next update 2026-12-16</td></tr>

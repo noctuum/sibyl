@@ -778,3 +778,5 @@ time,package,event,version,previous,run
 2026-12-13T14:55:08Z,greenmask-bin,updated,0.3.2,0.3.1,49123686170
 2026-12-13T14:55:08Z,neovim-nightly-bin,updated,0.14.0+dev+19+gadd9e7ef4c,0.14.0+dev+16+gd7178fb493,49123686170
 2026-12-13T14:55:08Z,wakapi-bin,updated,2.19.1,2.19.0,49123686170
+2026-12-13T17:49:49Z,ryl,updated,0.30.1,0.30.0,49142282053
+2026-12-13T17:49:49Z,ryl-bin,updated,0.30.1,0.30.0,49142282053
