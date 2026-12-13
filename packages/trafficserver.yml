@@ -3,3 +3,5 @@ strategy: webpage-scrape
 upstream:
   url: "https://downloads.apache.org/trafficserver/"
   pattern: "trafficserver-([0-9]+\\.[0-9]+\\.[0-9]+)\\.tar\\.bz2\""
+last_updated: "2026-12-13"
+current: 10.2.1
