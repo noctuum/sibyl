@@ -2,8 +2,8 @@ name: wakapi-bin
 strategy: github-release
 upstream:
   project: muety/wakapi
-current: 2.19.0
+current: 2.19.1
 current_source:
-  commit: 3466e6d1c2aebfbb26d2ccedf18a38cdb024ba08
-  assets: 3daa3aa25f6fa5bce013a16b2c6637c463c372c52093ee9628dce4aa4a546eed
-last_updated: "2026-12-06"
+  commit: d7437571287ef0e54f4bd77ef876cf14192f8146
+  assets: 82a2245543c05afe20c66591cadac1ff666651cb11f58b8e889f8ba1d48ba268
+last_updated: "2026-12-13"

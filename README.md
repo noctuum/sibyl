@@ -40,7 +40,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/deja-vu-bin">deja-vu-bin</a></td><td>0.25.6</td><td nowrap>github-release</td><td nowrap>2026-12-12</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/deja-vu">deja-vu</a></td><td>0.25.6</td><td nowrap>github-release</td><td nowrap>2026-12-12</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/disc-image-studio-bin">disc-image-studio-bin</a></td><td>1.8.0</td><td nowrap>github-release</td><td nowrap>2026-12-02</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/disc-image-studio-git">disc-image-studio-git</a></td><td>r168.8c29ae9</td><td nowrap>git-latest</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/disc-image-studio-git">disc-image-studio-git</a></td><td>r168.8c29ae9</td><td nowrap>git-latest</td><td nowrap>2026-12-11</td><td nowrap>💤 next update 2026-12-18</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/disc-image-studio">disc-image-studio</a></td><td>1.8.0</td><td nowrap>github-release</td><td nowrap>2026-12-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/dockerhub-mcp">dockerhub-mcp</a></td><td>0.19.0</td><td nowrap>github-tag</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/doltlite-bin">doltlite-bin</a></td><td>0.51.19</td><td nowrap>github-release</td><td nowrap>2026-12-10</td><td nowrap>✅ up to date</td></tr>
@@ -60,9 +60,9 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/ghostunnel-bin">ghostunnel-bin</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/ghostunnel">ghostunnel</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/graphviz2drawio">graphviz2drawio</a></td><td>1.2.0</td><td nowrap>pypi</td><td nowrap>2026-11-16</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask-bin">greenmask-bin</a></td><td>0.3.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask-bin">greenmask-bin</a></td><td>0.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.3.2</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask-git">greenmask-git</a></td><td>r655.df3ca73</td><td nowrap>git-latest</td><td nowrap>2026-12-11</td><td nowrap>💤 next update 2026-12-18</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask">greenmask</a></td><td>0.3.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask">greenmask</a></td><td>0.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.3.2</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/helix-db-bin">helix-db-bin</a></td><td>3.10.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/helix-db">helix-db</a></td><td>3.10.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/hindsight-cli-bin">hindsight-cli-bin</a></td><td>1.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
@@ -120,7 +120,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mtp-mount">mtp-mount</a></td><td>0.6.0</td><td nowrap>github-tag</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/neo4j-mcp-bin">neo4j-mcp-bin</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/neo4j-mcp">neo4j-mcp</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/neovim-nightly-bin">neovim-nightly-bin</a></td><td>0.14.0+dev+16+gd7178fb493</td><td nowrap>github-nightly</td><td nowrap>2026-12-12</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/neovim-nightly-bin">neovim-nightly-bin</a></td><td>0.14.0+dev+19+gadd9e7ef4c</td><td nowrap>github-nightly</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 0.14.0+dev+19+gadd9e7ef4c</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/nomm-git">nomm-git</a></td><td>r1284.03009a8</td><td nowrap>git-latest</td><td nowrap>2026-11-30</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/nomm">nomm</a></td><td>0.16.0</td><td nowrap>github-release</td><td nowrap>2026-12-03</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/npq">npq</a></td><td>3.27.9</td><td nowrap>github-release</td><td nowrap>2026-12-10</td><td nowrap>✅ up to date</td></tr>
@@ -169,14 +169,14 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/terratag">terratag</a></td><td>0.8.3</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/tinyice-bin">tinyice-bin</a></td><td>2.12.3</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/tinyice">tinyice</a></td><td>2.12.3</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/trafficserver">trafficserver</a></td><td>10.2.1</td><td nowrap>webpage-scrape</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 10.2.1</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/trafficserver">trafficserver</a></td><td>10.2.1</td><td nowrap>webpage-scrape</td><td nowrap>2026-12-13</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/transfuse">transfuse</a></td><td>0.6.0</td><td nowrap>gitlab-tag</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw-bin">versitygw-bin</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-07</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw">versitygw</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-07</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/vitess">vitess</a></td><td>24.0.6</td><td nowrap>github-release</td><td nowrap>2026-12-03</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/voyager-bin">voyager-bin</a></td><td>2.49.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/voyager">voyager</a></td><td>2.49.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/wakapi-bin">wakapi-bin</a></td><td>2.19.0</td><td nowrap>github-release</td><td nowrap>2026-12-06</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/wakapi-bin">wakapi-bin</a></td><td>2.19.1</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>📦 updated to 2.19.1</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/wal2json">wal2json</a></td><td>2.7</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav-bin">webdav-bin</a></td><td>6.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav-git">webdav-git</a></td><td>r371.5d3fccf</td><td nowrap>git-latest</td><td nowrap>2026-12-09</td><td nowrap>💤 next update 2026-12-16</td></tr>

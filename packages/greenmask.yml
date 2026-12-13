@@ -2,7 +2,7 @@ name: greenmask
 strategy: github-release
 upstream:
   project: GreenmaskIO/greenmask
-current: 0.3.1
-last_updated: "2026-12-08"
+current: 0.3.2
+last_updated: "2026-12-13"
 current_source:
-  commit: df3ca73477b4c79d0e00c9e02aefc265ef1e93ef
+  commit: 592c2795b12cc6c71f63837aee0a8186d0044aa9
