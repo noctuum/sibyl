@@ -1,0 +1,7 @@
+name: zensical-bin
+strategy: pypi
+upstream:
+  registry: zensical
+alerts:
+  - requires: changed
+    hold: true
