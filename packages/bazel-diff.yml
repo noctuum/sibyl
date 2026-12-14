@@ -1,0 +1,4 @@
+name: bazel-diff
+strategy: github-release
+upstream:
+  project: Tinder/bazel-diff

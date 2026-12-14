@@ -1,0 +1,5 @@
+name: bazel-diff-git
+strategy: git-latest
+upstream:
+  type: github
+  project: Tinder/bazel-diff
