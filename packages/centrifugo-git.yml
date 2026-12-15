@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: centrifugal/centrifugo
-current: r2050.64a9a1a
-last_updated: "2026-12-08"
+current: r2055.bbfd88b
+last_updated: "2026-12-15"

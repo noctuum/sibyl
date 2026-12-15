@@ -2,7 +2,7 @@ name: rutorrent-theme-dracula
 strategy: github-release
 upstream:
   project: dracula/rutorrent
-last_updated: "2026-12-04"
-current: 0.4.2
+last_updated: "2026-12-15"
+current: 0.4.3
 current_source:
-  commit: 494ed0fb913518cf30bac72a1f37580c247da87b
+  commit: c1aff96554d0ecb7406e1b432010dc16f615fe59
