@@ -2,7 +2,7 @@ name: pixtuoid
 strategy: github-release
 upstream:
   project: pixtuoid/pixtuoid
-current: 0.23.0
-last_updated: "2026-11-13"
+current: 0.24.0
+last_updated: "2026-12-16"
 current_source:
-  commit: a89eebac5e4078847f64046d3697b5d74381e47d
+  commit: ccaa950790989d11db170d06e826c3990f8501dd
