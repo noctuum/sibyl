@@ -7,6 +7,7 @@ alerts:
   - from: '2.17'
     hold: true
     note: Raise depends lttng-ust to the minor of the new version, and this rule to the next minor
-current: 2.16.0
+current: 2.16.1
 current_source:
-  commit: 211e3ec5035ea62fe06c437693585d7844580f00
+  commit: c776ffa9c8d5c90e7a3f6b88714e3e597db87ad0
+last_updated: "2026-12-16"
