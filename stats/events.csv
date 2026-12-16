@@ -817,3 +817,9 @@ time,package,event,version,previous,run
 2026-12-16T01:20:26Z,trafficserver,updated,10.2.2,10.2.1,49690515063
 2026-12-16T01:20:26Z,webdav-git,updated,r372.c986f72,r371.5d3fccf,49690515063
 2026-12-16T02:15:49Z,lttng-tools,updated,2.16.1,2.16.0,49699041938
+2026-12-16T12:32:26Z,chainloop-cli,updated,1.142.1,1.142.0,49795975797
+2026-12-16T12:32:26Z,chainloop-cli-bin,updated,1.142.1,1.142.0,49795975797
+2026-12-16T12:32:26Z,neovim-nightly-bin,updated,0.14.0+dev+37+g4c64232b53,0.14.0+dev+29+g43e4047e8d,49795975797
+2026-12-16T12:32:26Z,rbitcoin,updated,0.10.3,0.10.2,49795975797
+2026-12-16T12:32:26Z,rbitcoin-bin,updated,0.10.3,0.10.2,49795975797
+2026-12-16T12:32:26Z,sngrep-bin,updated,1.10.1,1.10.0,49795975797

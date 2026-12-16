@@ -5,5 +5,5 @@ upstream:
   nightly_tag: nightly
   version_source: release_body
   version_pattern: 'NVIM v\K\S+'
-current: 0.14.0+dev+29+g43e4047e8d
+current: 0.14.0+dev+37+g4c64232b53
 last_updated: "2026-12-16"
