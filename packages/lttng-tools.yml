@@ -3,6 +3,10 @@ strategy: github-tag
 upstream:
   project: lttng/lttng-tools
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
+alerts:
+  - from: '2.17'
+    hold: true
+    note: Raise depends lttng-ust to the minor of the new version, and this rule to the next minor
 current: 2.16.0
 current_source:
   commit: 211e3ec5035ea62fe06c437693585d7844580f00
