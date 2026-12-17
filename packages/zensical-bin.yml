@@ -5,5 +5,5 @@ upstream:
 alerts:
   - requires: changed
     hold: true
-last_updated: "2026-12-13"
-current: 0.1.6
+last_updated: "2026-12-17"
+current: 0.1.7

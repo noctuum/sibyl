@@ -3,7 +3,7 @@ strategy: github-release
 upstream:
   project: lovablelabs/oj
 last_updated: "2026-12-17"
-current: 0.5.18
+current: 0.5.19
 current_source:
-  commit: 2741cf347ccc926d3803f30ba6447aaf2511dcd5
-  assets: 90e0ba24de4f7e0ea54a4ff7a6c46bfd6eb8a4c87b9ee790b25562f53d978e1b
+  commit: 2bd31fb150a4e767a2c3b95075ff5ff5f931c935
+  assets: de8436385eb8a16242affae04fcf258eb1f54618425684da70721f2c413e456d
