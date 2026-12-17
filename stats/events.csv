@@ -837,3 +837,5 @@ time,package,event,version,previous,run
 2026-12-17T02:34:33Z,oasdiff-bin,updated,1.46.0,1.45.0,49959196486
 2026-12-17T02:34:33Z,pocket-tts-git,updated,r244.046e5cb,r236.e6d97d4,49959196486
 2026-12-17T02:34:33Z,sherpa-onnx-bin,check_failed,2.0.4,,49959196486
+2026-12-17T09:57:11Z,neovim-nightly-bin,updated,0.14.0+dev+50+g851212006c,0.14.0+dev+37+g4c64232b53,50024771745
+2026-12-17T09:57:11Z,sherpa-onnx-bin,up_to_date,2.0.4,,50024771745
