@@ -2,8 +2,8 @@ name: oasdiff-bin
 strategy: github-release
 upstream:
   project: oasdiff/oasdiff
-current: 1.45.0
-last_updated: "2026-12-15"
+current: 1.46.0
+last_updated: "2026-12-17"
 current_source:
-  commit: 82e1cf0b8b93a4c8a2c8465cbd925b1f841feb32
-  assets: f3aa54d74d32709ae5d51aa11d44334f73bb3f83a1785232a7ac4477d29ad78b
+  commit: b2472076c1c99085d3e84afe87a712ff448150f3
+  assets: fb2ae3488a8203d6fa788aa0206384ebca51450e3083f7e3dee839716c94a152

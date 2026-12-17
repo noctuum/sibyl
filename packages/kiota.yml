@@ -2,7 +2,7 @@ name: kiota
 strategy: github-release
 upstream:
   project: microsoft/kiota
-current: 1.39.0
-last_updated: "2026-11-20"
+current: 1.40.0
+last_updated: "2026-12-17"
 current_source:
-  commit: ba380a30ec1388a4f48111a7dff36a05d821de5e
+  commit: baf6a48ac357dd890745fd6fba110510a4f13a41
