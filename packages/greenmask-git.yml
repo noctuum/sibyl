@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: GreenmaskIO/greenmask
-current: r655.df3ca73
-last_updated: "2026-12-11"
+current: r668.f061252
+last_updated: "2026-12-18"
