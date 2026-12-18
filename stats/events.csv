@@ -857,3 +857,9 @@ time,package,event,version,previous,run
 2026-12-18T06:44:03Z,mcp-toolbox,updated,1.21.0,1.20.0,50241236604
 2026-12-18T06:44:03Z,mcp-toolbox-bin,updated,1.21.0,1.20.0,50241236604
 2026-12-18T06:44:03Z,neovim-nightly-bin,updated,0.14.0+dev+63+g692c6f8ffc,0.14.0+dev+50+g851212006c,50241236604
+2026-12-18T14:00:50Z,arcane-cli,updated,3.4.0,3.3.1,50309297964
+2026-12-18T14:00:50Z,arcane-cli-bin,updated,3.4.0,3.3.1,50309297964
+2026-12-18T14:00:50Z,dbhub-mcp-server,updated,2.3.0,2.2.0,50309297964
+2026-12-18T14:00:50Z,mcp-grafana,updated,2.10.0,2.7.0,50309297964
+2026-12-18T14:00:50Z,mcp-grafana-bin,updated,2.10.0,2.7.0,50309297964
+2026-12-18T14:00:50Z,mcp-inspector,updated,2.20.0,2.19.0,50309297964
