@@ -851,3 +851,9 @@ time,package,event,version,previous,run
 2026-12-18T00:46:54Z,kio-s3-git,updated,r540.bc5a35b,r539.a44db67,50194123218
 2026-12-18T00:46:54Z,mcp-toolbox-git,updated,r2609.eb68327,r2556.9ad3987,50194123218
 2026-12-18T00:46:54Z,mdbook-git,updated,0.5.4.r212.gbc6be19,0.5.4.r204.gc14af2e,50194123218
+2026-12-18T06:44:03Z,chainloop-cli,updated,1.142.2,1.142.1,50241236604
+2026-12-18T06:44:03Z,chainloop-cli-bin,updated,1.142.2,1.142.1,50241236604
+2026-12-18T06:44:03Z,kirocrew-bin,updated,0.16.0,0.15.0,50241236604
+2026-12-18T06:44:03Z,mcp-toolbox,updated,1.21.0,1.20.0,50241236604
+2026-12-18T06:44:03Z,mcp-toolbox-bin,updated,1.21.0,1.20.0,50241236604
+2026-12-18T06:44:03Z,neovim-nightly-bin,updated,0.14.0+dev+63+g692c6f8ffc,0.14.0+dev+50+g851212006c,50241236604
