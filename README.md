@@ -105,15 +105,15 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox-bin">mcp-toolbox-bin</a></td><td>1.21.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox-git">mcp-toolbox-git</a></td><td>r2609.eb68327</td><td nowrap>git-latest</td><td nowrap>2026-12-18</td><td nowrap>💤 next update 2026-12-25</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox">mcp-toolbox</a></td><td>1.21.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-git">mdbook-git</a></td><td>0.5.4.r212.gbc6be19</td><td nowrap>git-latest</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-git">mdbook-git</a></td><td>0.5.4.r212.gbc6be19</td><td nowrap>git-latest</td><td nowrap>2026-12-18</td><td nowrap>💤 next update 2026-12-25</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-toc">mdbook-toc</a></td><td>0.15.4</td><td nowrap>crates</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs-bin">mediafire_rs-bin</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs">mediafire_rs</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/memos-bin">memos-bin</a></td><td>26.11.3</td><td nowrap>github-release</td><td nowrap>2026-11-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/memos-git">memos-git</a></td><td>r5117.20bd5ea</td><td nowrap>git-latest</td><td nowrap>2026-12-19</td><td nowrap>💤 next update 2026-12-26</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/memos">memos</a></td><td>26.11.3</td><td nowrap>github-release</td><td nowrap>2026-11-28</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/merman-bin">merman-bin</a></td><td>0.13.1</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>📦 updated to 0.13.1</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/merman">merman</a></td><td>0.13.1</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>📦 updated to 0.13.1</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/merman-bin">merman-bin</a></td><td>0.13.1</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/merman">merman</a></td><td>0.13.1</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mesheryctl-bin">mesheryctl-bin</a></td><td>1.0.88</td><td nowrap>github-release</td><td nowrap>2026-12-15</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/miniflux-bin">miniflux-bin</a></td><td>2.3.6</td><td nowrap>github-release</td><td nowrap>2026-11-30</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mp4ff-bin">mp4ff-bin</a></td><td>0.65.0</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
@@ -179,7 +179,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/vitess">vitess</a></td><td>24.0.6</td><td nowrap>github-release</td><td nowrap>2026-12-03</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/voyager-bin">voyager-bin</a></td><td>2.49.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/voyager">voyager</a></td><td>2.49.1</td><td nowrap>github-release</td><td nowrap>2026-12-08</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/wakapi-bin">wakapi-bin</a></td><td>2.20.0</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>📦 updated to 2.20.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/wakapi-bin">wakapi-bin</a></td><td>2.20.0</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/wal2json">wal2json</a></td><td>2.7</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav-bin">webdav-bin</a></td><td>6.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav-git">webdav-git</a></td><td>r372.c986f72</td><td nowrap>git-latest</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
@@ -197,5 +197,5 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/zero">zero</a></td><td>0.14.0</td><td nowrap>github-release</td><td nowrap>2026-11-17</td><td nowrap>✅ up to date</td></tr>
 </table>
 
-aurtomator 0.22.0
+aurtomator 0.23.0
 <!-- PACKAGES:END -->

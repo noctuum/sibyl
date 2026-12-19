@@ -7,3 +7,5 @@ upstream:
   version_pattern: 'NVIM v\K\S+'
 current: 0.14.0+dev+76+g0c941b0332
 last_updated: "2026-12-19"
+current_source:
+  assets: 63a535cf61822cdc9ea56bcfec31fb080d1b7200943f37c9aeeb0106ad615c72

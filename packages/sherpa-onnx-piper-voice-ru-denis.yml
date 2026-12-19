@@ -6,3 +6,5 @@ upstream:
   assets:
     - vits-piper-ru_RU-denis-medium.tar.bz2
 current: "20251202"
+current_source:
+  assets: eff84740506e8e6ccc884a6bfebf0601e4127cc24e1c1b1fce04cead69f06af0

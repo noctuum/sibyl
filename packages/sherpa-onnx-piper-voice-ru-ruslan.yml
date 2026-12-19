@@ -6,3 +6,5 @@ upstream:
   assets:
     - vits-piper-ru_RU-ruslan-medium.tar.bz2
 current: "20251202"
+current_source:
+  assets: 33a707064bc4c34b2078866c1ecb202ba6a9b7666676be3609d401bd5e88b531

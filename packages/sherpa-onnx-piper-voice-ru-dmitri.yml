@@ -6,3 +6,5 @@ upstream:
   assets:
     - vits-piper-ru_RU-dmitri-medium.tar.bz2
 current: "20251202"
+current_source:
+  assets: 054018dc8bbbaec0ca076542080fdc9d2db924e0d16c3c0e01a40d7bddaed771
