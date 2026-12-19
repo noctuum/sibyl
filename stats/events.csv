@@ -880,3 +880,5 @@ time,package,event,version,previous,run
 2026-12-19T08:02:53Z,merman,updated,0.13.0,0.12.5,50462285854
 2026-12-19T08:02:53Z,merman-bin,updated,0.13.0,0.12.5,50462285854
 2026-12-19T08:02:53Z,neovim-nightly-bin,updated,0.14.0+dev+76+g0c941b0332,0.14.0+dev+63+g692c6f8ffc,50462285854
+2026-12-19T14:18:04Z,arcane-cli,updated,3.4.1,3.4.0,50497207879
+2026-12-19T14:18:04Z,arcane-cli-bin,updated,3.4.1,3.4.0,50497207879
