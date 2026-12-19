@@ -3,8 +3,8 @@ strategy: github-release
 upstream:
   project: Latias94/merman
   tag_version_regex: '^v([0-9.]+)$'
-current: 0.12.5
-last_updated: "2026-12-16"
+current: 0.13.0
+last_updated: "2026-12-19"
 current_source:
-  commit: dad9215ab74fde887056c500975865d46d39bc6a
-  assets: 0a34eecf9d7ff58cf958ea019c51144f9c9c072fbfdb05b7bd16c5c148a40b4e
+  commit: 52bc8e1501f2b4fe39ff871ba68153c4a32c8c5f
+  assets: 3a6a8f8cac3b4e48b845a2cf995c801301d5c51fb1d7773bfd9d509243d324f7
