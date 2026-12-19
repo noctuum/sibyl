@@ -26,9 +26,9 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/arcane-cli">arcane-cli</a></td><td>3.4.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/bashcov">bashcov</a></td><td>4.0.3</td><td nowrap>rubygems</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/batman-alfred">batman-alfred</a></td><td>2026.4</td><td nowrap>github-tag</td><td nowrap>2026-11-22</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/bazel-diff-bin">bazel-diff-bin</a></td><td>86.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>📦 updated to 86.0.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/bazel-diff-bin">bazel-diff-bin</a></td><td>86.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/bazel-diff-git">bazel-diff-git</a></td><td>r769.e27d771</td><td nowrap>git-latest</td><td nowrap>2026-12-15</td><td nowrap>💤 next update 2026-12-22</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/bazel-diff">bazel-diff</a></td><td>86.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>📦 updated to 86.0.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/bazel-diff">bazel-diff</a></td><td>86.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/c2patool-bin">c2patool-bin</a></td><td>0.29.1</td><td nowrap>github-release</td><td nowrap>2026-12-12</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/c2patool">c2patool</a></td><td>0.29.1</td><td nowrap>github-release</td><td nowrap>2026-12-12</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/c7n">c7n</a></td><td>0.9.53.0</td><td nowrap>github-release</td><td nowrap>2026-12-01</td><td nowrap>✅ up to date</td></tr>
@@ -79,7 +79,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kio-s3">kio-s3</a></td><td>1.0.2</td><td nowrap>kde-tarball</td><td nowrap>2026-04-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kiota-bin">kiota-bin</a></td><td>1.40.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kiota">kiota</a></td><td>1.40.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/kirocrew-bin">kirocrew-bin</a></td><td>0.16.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/kirocrew-bin">kirocrew-bin</a></td><td>0.16.1</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>📦 updated to 0.16.1</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kqalc-bin">kqalc-bin</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/krakend-bin">krakend-bin</a></td><td>3.0.7</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/krakend">krakend</a></td><td>3.0.7</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
@@ -110,7 +110,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs-bin">mediafire_rs-bin</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs">mediafire_rs</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/memos-bin">memos-bin</a></td><td>26.11.3</td><td nowrap>github-release</td><td nowrap>2026-11-28</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/memos-git">memos-git</a></td><td>r5067.400303c</td><td nowrap>git-latest</td><td nowrap>2026-12-12</td><td nowrap>💤 next update 2026-12-19</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/memos-git">memos-git</a></td><td>r5117.20bd5ea</td><td nowrap>git-latest</td><td nowrap>2026-12-19</td><td nowrap>📦 updated to r5117.20bd5ea</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/memos">memos</a></td><td>26.11.3</td><td nowrap>github-release</td><td nowrap>2026-11-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/merman-bin">merman-bin</a></td><td>0.12.5</td><td nowrap>github-release</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/merman">merman</a></td><td>0.12.5</td><td nowrap>github-release</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
@@ -185,8 +185,8 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav-git">webdav-git</a></td><td>r372.c986f72</td><td nowrap>git-latest</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webdav">webdav</a></td><td>6.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/webtorrent-mpv-hook">webtorrent-mpv-hook</a></td><td>1.4.7</td><td nowrap>npm</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/whodb-bin">whodb-bin</a></td><td>0.144.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>📦 updated to 0.144.0</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/whodb-cli-bin">whodb-cli-bin</a></td><td>0.144.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>📦 updated to 0.144.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/whodb-bin">whodb-bin</a></td><td>0.144.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/whodb-cli-bin">whodb-cli-bin</a></td><td>0.144.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/wireguard-gui-bin">wireguard-gui-bin</a></td><td>0.1.13</td><td nowrap>github-release</td><td nowrap>2026-10-26</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/ydiskarc">ydiskarc</a></td><td>1.1.0</td><td nowrap>pypi</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/yutu-bin">yutu-bin</a></td><td>0.11.2</td><td nowrap>github-release</td><td nowrap>2026-12-07</td><td nowrap>✅ up to date</td></tr>
