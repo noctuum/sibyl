@@ -2,8 +2,8 @@ name: helix-db-bin
 strategy: github-release
 upstream:
   project: HelixDB/helix-db
-current: 3.10.0
-last_updated: "2026-12-09"
+current: 3.10.1
+last_updated: "2026-12-20"
 current_source:
-  commit: 7c9874a0092ffa65fd84241334cddbce06aa24f9
-  assets: 05139937b62f38369e893c1f36c10c0123dec2311d931a1dbd21a2d5ce1a316e
+  commit: 22dc2051c6432e9177b86f06078a6a42da5c68f6
+  assets: 34d598a7581602ec30774267a53e36fc15fcc11e65d3ad047b5dc2f09c4f78cc
