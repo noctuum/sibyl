@@ -890,3 +890,8 @@ time,package,event,version,previous,run
 2026-12-20T13:27:17Z,helix-db-bin,updated,3.10.1,3.10.0,50630379807
 2026-12-20T13:27:17Z,pgconsole,updated,2.0.0,1.3.0,50630379807
 2026-12-20T13:27:17Z,plasma-drop,updated,1.18.6,1.18.5,50630379807
+2026-12-20T18:31:18Z,arcane-cli,updated,3.4.2,3.4.1,50662614816
+2026-12-20T18:31:18Z,arcane-cli-bin,updated,3.4.2,3.4.1,50662614816
+2026-12-20T18:31:18Z,chainloop-cli,updated,1.142.3,1.142.2,50662614816
+2026-12-20T18:31:18Z,chainloop-cli-bin,updated,1.142.3,1.142.2,50662614816
+2026-12-20T18:31:18Z,pgconsole,updated,2.0.1,2.0.0,50662614816

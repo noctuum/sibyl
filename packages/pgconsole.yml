@@ -2,5 +2,5 @@ name: pgconsole
 strategy: npm
 upstream:
   registry: "@pgplex/pgconsole"
-current: 2.0.0
+current: 2.0.1
 last_updated: "2026-12-20"
