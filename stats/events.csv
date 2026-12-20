@@ -885,3 +885,4 @@ time,package,event,version,previous,run
 2026-12-19T22:16:18Z,merman,updated,0.13.1,0.13.0,50545998071
 2026-12-19T22:16:18Z,merman-bin,updated,0.13.1,0.13.0,50545998071
 2026-12-19T22:16:18Z,wakapi-bin,updated,2.20.0,2.19.1,50545998071
+2026-12-20T06:26:51Z,neovim-nightly-bin,updated,0.14.0+dev+81+gbd1947bf2d,0.14.0+dev+76+g0c941b0332,50590527800
