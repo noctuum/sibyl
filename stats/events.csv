@@ -895,3 +895,5 @@ time,package,event,version,previous,run
 2026-12-20T18:31:18Z,chainloop-cli,updated,1.142.3,1.142.2,50662614816
 2026-12-20T18:31:18Z,chainloop-cli-bin,updated,1.142.3,1.142.2,50662614816
 2026-12-20T18:31:18Z,pgconsole,updated,2.0.1,2.0.0,50662614816
+2026-12-20T22:31:42Z,keep-sorted,updated,0.12.0,0.11.1,50688162649
+2026-12-20T22:31:42Z,keep-sorted-bin,updated,0.12.0,0.11.1,50688162649
