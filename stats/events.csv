@@ -902,3 +902,6 @@ time,package,event,version,previous,run
 2026-12-21T00:34:34Z,openkermit-git,updated,r865.d1fa28c,r862.3c93281,50700684514
 2026-12-21T00:34:34Z,paranoia-bin,updated,0.10.0,0.9.0,50700684514
 2026-12-21T00:34:34Z,yutu-git,updated,r894.f9c85b4,r874.bd55c29,50700684514
+2026-12-21T09:02:25Z,bazel-diff,updated,87.0.0,86.0.0,50764424114
+2026-12-21T09:02:25Z,bazel-diff-bin,updated,87.0.0,86.0.0,50764424114
+2026-12-21T09:02:25Z,neovim-nightly-bin,updated,0.14.0+dev+87+g5f9ac12fc2,0.14.0+dev+81+gbd1947bf2d,50764424114

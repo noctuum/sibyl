@@ -2,7 +2,7 @@ name: bazel-diff
 strategy: github-release
 upstream:
   project: Tinder/bazel-diff
-last_updated: "2026-12-18"
-current: 86.0.0
+last_updated: "2026-12-21"
+current: 87.0.0
 current_source:
-  commit: bc73eb64227d27d88b14b8fead05d51b7ae4c962
+  commit: a3655a5e1f71d2721f6040b0500c8c0112c233ea
