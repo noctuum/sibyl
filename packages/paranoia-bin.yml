@@ -2,8 +2,8 @@ name: paranoia-bin
 strategy: github-release
 upstream:
   project: Altumptic/paranoia
-last_updated: "2026-11-16"
-current: 0.9.0
+last_updated: "2026-12-21"
+current: 0.10.0
 current_source:
-  commit: b382a370cbf4004d8573fc9ecb32334eb80dc771
-  assets: 33396b290a59b46609a5b23fd15cf8c4da2eed4cb4df531b15d2ec0e7adf0de2
+  commit: 2b73812c95743769f4736dba0d112d4988f2fc35
+  assets: 7b7ba5fa6ea91a4c48e68186af349a8b54360978d98705400a98557732031e8f

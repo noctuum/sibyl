@@ -897,3 +897,8 @@ time,package,event,version,previous,run
 2026-12-20T18:31:18Z,pgconsole,updated,2.0.1,2.0.0,50662614816
 2026-12-20T22:31:42Z,keep-sorted,updated,0.12.0,0.11.1,50688162649
 2026-12-20T22:31:42Z,keep-sorted-bin,updated,0.12.0,0.11.1,50688162649
+2026-12-21T00:34:34Z,fleet-cli-git,updated,r4903.05f3a20,r4896.c55febb,50700684514
+2026-12-21T00:34:34Z,jdk-temurin-ea-bin,updated,28+29,28+27,50700684514
+2026-12-21T00:34:34Z,openkermit-git,updated,r865.d1fa28c,r862.3c93281,50700684514
+2026-12-21T00:34:34Z,paranoia-bin,updated,0.10.0,0.9.0,50700684514
+2026-12-21T00:34:34Z,yutu-git,updated,r894.f9c85b4,r874.bd55c29,50700684514

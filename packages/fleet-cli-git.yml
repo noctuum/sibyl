@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: rancher/fleet
-last_updated: "2026-12-14"
-current: r4896.c55febb
+last_updated: "2026-12-21"
+current: r4903.05f3a20
