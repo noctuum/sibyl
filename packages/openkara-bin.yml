@@ -1,0 +1,4 @@
+name: openkara-bin
+strategy: github-release
+upstream:
+  project: thedavidweng/openkara
