@@ -2,5 +2,5 @@ name: dbhub-mcp-server
 strategy: npm
 upstream:
   registry: "@bytebase/dbhub"
-current: 2.3.0
-last_updated: "2026-12-18"
+current: 2.4.0
+last_updated: "2026-12-22"
