@@ -1,0 +1,4 @@
+name: dockerfmt-bin
+strategy: github-release
+upstream:
+  project: reteps/dockerfmt
