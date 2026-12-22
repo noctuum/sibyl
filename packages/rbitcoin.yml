@@ -2,6 +2,10 @@ name: rbitcoin
 strategy: github-release
 upstream:
   project: rbitcoin-org/rbitcoin
+alerts:
+  - from: '0.11'
+    hold: true
+    note: Add cmake to makedepends, libmimalloc-sys2 builds with it; then remove this rule
 last_updated: "2026-12-16"
 current: 0.10.3
 current_source:
