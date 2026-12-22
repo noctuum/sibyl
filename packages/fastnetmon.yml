@@ -1,0 +1,4 @@
+name: fastnetmon
+strategy: github-release
+upstream:
+  project: pavel-odintsov/fastnetmon
