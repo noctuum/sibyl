@@ -1,0 +1,4 @@
+name: rewindvm-bin
+strategy: github-release
+upstream:
+  project: fzakaria/rewindvm
