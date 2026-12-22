@@ -1,0 +1,9 @@
+name: nvx-bin
+strategy: github-nightly
+upstream:
+  project: microsoft/nvx
+  nightly_tag_regex: '^v[0-9.]+-dev\.[0-9a-f]{12}$'
+  tag_version_regex: '^v([0-9.]+)-dev\.([0-9a-f]{12})$'
+  tag_version_replace: '\1dev\p+\2'
+  date_format: '%Y%m%d%H%M%S'
+cooldown_days: 1
