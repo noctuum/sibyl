@@ -1,0 +1,4 @@
+name: droast-bin
+strategy: github-release
+upstream:
+  project: immanuwell/dockerfile-roast
