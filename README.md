@@ -73,14 +73,14 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/greenmask">greenmask</a></td><td>0.3.2</td><td nowrap>github-release</td><td nowrap>2026-12-13</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/helix-db-bin">helix-db-bin</a></td><td>3.10.1</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/helix-db">helix-db</a></td><td>3.10.1</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/hindsight-cli-bin">hindsight-cli-bin</a></td><td>1.4.0</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/hindsight-cli">hindsight-cli</a></td><td>1.4.0</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/hindsight-cli-bin">hindsight-cli-bin</a></td><td>1.4.0</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/hindsight-cli">hindsight-cli</a></td><td>1.4.0</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>❌ failed</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/iottack">iottack</a></td><td>0.4.0</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/jdk-openjdk-ea">jdk-openjdk-ea</a></td><td>29+3</td><td nowrap>github-tag</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/jdk-temurin-ea-bin">jdk-temurin-ea-bin</a></td><td>28+29</td><td nowrap>webpage-scrape</td><td nowrap>2026-12-21</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/keep-sorted-bin">keep-sorted-bin</a></td><td>0.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/keep-sorted">keep-sorted</a></td><td>0.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/kio-s3-git">kio-s3-git</a></td><td>r540.bc5a35b</td><td nowrap>git-latest</td><td nowrap>2026-12-18</td><td nowrap>💤 next update 2026-12-25</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/kio-s3-git">kio-s3-git</a></td><td>r540.bc5a35b</td><td nowrap>git-latest</td><td nowrap>2026-12-18</td><td nowrap>❌ failed</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kio-s3">kio-s3</a></td><td>1.0.2</td><td nowrap>kde-tarball</td><td nowrap>2026-04-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kiota-bin">kiota-bin</a></td><td>1.40.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kiota">kiota</a></td><td>1.40.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
@@ -88,7 +88,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kqalc-bin">kqalc-bin</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/krakend-bin">krakend-bin</a></td><td>3.0.7</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/krakend">krakend</a></td><td>3.0.7</td><td nowrap>github-release</td><td nowrap>2026-12-09</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/kube-diagrams-git">kube-diagrams-git</a></td><td>r675.70e1dda</td><td nowrap>git-latest</td><td nowrap>2026-11-16</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/kube-diagrams-git">kube-diagrams-git</a></td><td>r675.70e1dda</td><td nowrap>git-latest</td><td nowrap>2026-11-16</td><td nowrap>❌ failed</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kube-diagrams">kube-diagrams</a></td><td>0.9.0</td><td nowrap>github-release</td><td nowrap>2026-11-16</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kubecm-bin">kubecm-bin</a></td><td>0.36.0</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kubecm">kubecm</a></td><td>0.36.0</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
@@ -134,7 +134,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/nomm-git">nomm-git</a></td><td>r1284.03009a8</td><td nowrap>git-latest</td><td nowrap>2026-11-30</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/nomm">nomm</a></td><td>0.16.0</td><td nowrap>github-release</td><td nowrap>2026-12-03</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/npq">npq</a></td><td>3.27.9</td><td nowrap>github-release</td><td nowrap>2026-12-10</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/nvx-bin">nvx-bin</a></td><td>0.1.0dev20261222071326+7cc75ff7579a</td><td nowrap>github-nightly</td><td nowrap>2026-12-22</td><td nowrap>📦 updated to 0.1.0dev20261222071326+7cc75ff7579a</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/nvx-bin">nvx-bin</a></td><td>0.1.0dev20261222071326+7cc75ff7579a</td><td nowrap>github-nightly</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/oasdiff-bin">oasdiff-bin</a></td><td>1.46.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/oasdiff">oasdiff</a></td><td>1.46.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/openapi-bin">openapi-bin</a></td><td>1.28.1</td><td nowrap>github-release</td><td nowrap>2026-11-27</td><td nowrap>✅ up to date</td></tr>
@@ -160,7 +160,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/python-zensical-ui">python-zensical-ui</a></td><td>0.0.46</td><td nowrap>pypi</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rbitcoin-bin">rbitcoin-bin</a></td><td>0.10.3</td><td nowrap>github-release</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rbitcoin">rbitcoin</a></td><td>0.10.3</td><td nowrap>github-release</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/rewindvm-bin">rewindvm-bin</a></td><td>0.20.0</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>📦 updated to 0.20.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/rewindvm-bin">rewindvm-bin</a></td><td>0.20.0</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/roughenough-bin">roughenough-bin</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/roughenough">roughenough</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rsql-bin">rsql-bin</a></td><td>0.21.0</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>

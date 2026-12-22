@@ -946,3 +946,7 @@ time,package,event,version,previous,run
 2026-12-22T10:52:42Z,nvx-bin,updated,0.1.0dev20261222071326+7cc75ff7579a,,51037203879
 2026-12-22T10:52:42Z,rewindvm-bin,added,,,51037203879
 2026-12-22T10:52:42Z,rewindvm-bin,updated,0.20.0,,51037203879
+2026-12-22T16:55:08Z,hindsight-cli,update_failed,1.4.0,,51113832917
+2026-12-22T16:55:08Z,hindsight-cli-bin,update_failed,1.4.0,,51113832917
+2026-12-22T16:55:08Z,kio-s3-git,check_failed,r540.bc5a35b,,51113832917
+2026-12-22T16:55:08Z,kube-diagrams-git,update_failed,r675.70e1dda,,51113832917
