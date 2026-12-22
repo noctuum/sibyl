@@ -1,0 +1,5 @@
+name: rbitcoin-git
+strategy: git-latest
+upstream:
+  type: github
+  project: rbitcoin-org/rbitcoin
