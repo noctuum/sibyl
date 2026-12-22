@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: immanuwell/dockerfile-roast
+last_updated: "2026-12-22"
+current: r284.3d23728

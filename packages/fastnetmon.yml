@@ -2,3 +2,7 @@ name: fastnetmon
 strategy: github-release
 upstream:
   project: pavel-odintsov/fastnetmon
+last_updated: "2026-12-22"
+current: 1.2.10
+current_source:
+  commit: 00ae2cf4e164b08c5de070bcb7e141d5fa9f252b
