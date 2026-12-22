@@ -1,0 +1,4 @@
+name: docmd
+strategy: github-release
+upstream:
+  project: docmd-io/docmd
