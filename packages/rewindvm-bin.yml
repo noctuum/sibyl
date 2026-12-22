@@ -2,3 +2,8 @@ name: rewindvm-bin
 strategy: github-release
 upstream:
   project: fzakaria/rewindvm
+last_updated: "2026-12-22"
+current: 0.20.0
+current_source:
+  commit: 1ddd93bbd0f72d86642cc84df3c51b8ffff38fa8
+  assets: 7990c31e50a6188604846f299d8167585d1d30eda5206d1b9e8246876f9c87cf

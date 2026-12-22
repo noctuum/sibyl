@@ -3,3 +3,8 @@ strategy: github-release
 upstream:
   project: ivov/lisette
   tag_version_regex: '^lisette-v([0-9]+\.[0-9]+\.[0-9]+)$'
+last_updated: "2026-12-22"
+current: 0.13.2
+current_source:
+  commit: c902fdff72b7277b4d255108143ebf185780bd5c
+  assets: 8f50ee7b40b9ab66527bed9abb225e948000ef44014edc31c7891c73884ed7b1
