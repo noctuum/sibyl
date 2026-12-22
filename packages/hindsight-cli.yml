@@ -3,6 +3,6 @@ strategy: github-release
 upstream:
   project: vectorize-io/hindsight
 last_updated: "2026-12-22"
-current: 1.4.0
+current: 1.4.1
 current_source:
-  commit: cdeaebc53b7fbdc609f885ae00a013625675b684
+  commit: 7dcd90ed76fe565b22fbc47a520b71963196f09f
