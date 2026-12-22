@@ -1,0 +1,5 @@
+name: lisette
+strategy: github-release
+upstream:
+  project: ivov/lisette
+  tag_version_regex: '^lisette-v([0-9]+\.[0-9]+\.[0-9]+)$'
