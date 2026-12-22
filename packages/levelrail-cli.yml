@@ -1,0 +1,5 @@
+name: levelrail-cli
+strategy: github-release
+upstream:
+  project: glincker/levelrail
+  tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
