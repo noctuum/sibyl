@@ -3,3 +3,7 @@ strategy: github-release
 upstream:
   project: NVIDIA/NOCA
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
+last_updated: "2026-12-23"
+current: 0.0.2
+current_source:
+  commit: 0807956d52a0da2664259973ceb5d1e9122dd00f

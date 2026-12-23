@@ -2,7 +2,7 @@ name: docmd
 strategy: github-release
 upstream:
   project: docmd-io/docmd
-last_updated: "2026-12-22"
-current: 0.10.3
+last_updated: "2026-12-23"
+current: 0.11.0
 current_source:
-  commit: 78bce2ecdc4e2628a20e38d1c76b046e95455fbc
+  commit: 97869c63f35aedad8570166fc144506c8b2308cc

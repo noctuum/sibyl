@@ -2,8 +2,8 @@ name: krakend-bin
 strategy: github-release
 upstream:
   project: krakend/krakend-ce
-current: 3.0.7
-last_updated: "2026-12-09"
+current: 3.0.8
+last_updated: "2026-12-23"
 current_source:
-  commit: d70c763fc9b722348fe943b88ccff94ddb0c42d2
-  assets: 8ae996c6f3eb124d3fccfd379f67aa7c3b1e70c8459ff028c9491d0d96695a1b
+  commit: 1f5e09546a6d1bc3c0aef2151cd454f333ebb8fe
+  assets: a7e59de1a97e562d6363278fda1b321923080764358cf4f24655b3ce307528de

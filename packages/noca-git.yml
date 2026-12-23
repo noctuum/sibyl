@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: NVIDIA/NOCA
+last_updated: "2026-12-23"
+current: r139.0807956
