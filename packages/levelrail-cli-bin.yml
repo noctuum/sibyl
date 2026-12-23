@@ -3,8 +3,8 @@ strategy: github-release
 upstream:
   project: glincker/levelrail
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
-last_updated: "2026-12-22"
-current: 1.8.2
+last_updated: "2026-12-23"
+current: 2.0.0
 current_source:
-  commit: 909e3df3791d18be50969c4a7ba36e9aa3878fa2
-  assets: a78fd2c69caa6861a16df5455e3269e432bda47b1e6e28fcd44f2317084d81f9
+  commit: 644ff0ef0a3810b286aed8b7dbf290f3e3a9890b
+  assets: db0823db701a388a6c945e89625c5c1ab8a52bc0eb00b1cfc87c548550f47509

@@ -2,7 +2,7 @@ name: zero
 strategy: github-release
 upstream:
   project: Twigpine/zero
-current: 0.14.0
-last_updated: "2026-11-17"
+current: 0.15.0
+last_updated: "2026-12-23"
 current_source:
-  commit: 8d23195faae77e3caf925965a68c5d5b962c81a9
+  commit: 7a6fe61e6418e45546f68b817159a04577d42613
