@@ -1,0 +1,5 @@
+name: neo4j-mcp-git
+strategy: git-latest
+upstream:
+  type: github
+  project: neo4j/mcp
