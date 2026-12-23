@@ -2,6 +2,10 @@ name: roughenough
 strategy: github-release
 upstream:
   project: int08h/roughenough
+alerts:
+  - from: '2.3.0'
+    hold: true
+    note: Replace --all-features with -p for the three programs and --features reporting,release, as in roughenough-git
 current: 2.2.0
 current_source:
   commit: 16012fc1fd3d70ccdffeb8f00794bc124ca9e3d1
