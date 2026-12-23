@@ -1,0 +1,5 @@
+name: tinyice-git
+strategy: git-latest
+upstream:
+  type: github
+  project: DatanoiseTV/tinyice

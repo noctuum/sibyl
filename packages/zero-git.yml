@@ -1,0 +1,5 @@
+name: zero-git
+strategy: git-latest
+upstream:
+  type: github
+  project: Twigpine/zero
