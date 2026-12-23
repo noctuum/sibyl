@@ -1,5 +1,5 @@
 name: tinyice
-strategy: github-release
+strategy: github-tag
 upstream:
   project: DatanoiseTV/tinyice
 current: 2.12.3
