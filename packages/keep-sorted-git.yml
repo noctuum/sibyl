@@ -1,0 +1,5 @@
+name: keep-sorted-git
+strategy: git-latest
+upstream:
+  type: github
+  project: google/keep-sorted

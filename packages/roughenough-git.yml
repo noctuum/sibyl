@@ -1,0 +1,5 @@
+name: roughenough-git
+strategy: git-latest
+upstream:
+  type: github
+  project: int08h/roughenough
