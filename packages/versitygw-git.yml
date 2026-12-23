@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: versity/versitygw
+last_updated: "2026-12-22"
+current: r3357.2571bb0

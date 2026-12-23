@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: Eyevinn/mp4ff
-current: r1390.884c87d
-last_updated: "2026-12-16"
+current: r1401.5d6ee75
+last_updated: "2026-12-23"

@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: rbitcoin-org/rbitcoin
+current: r9941.6dff665
+last_updated: "2026-12-23"

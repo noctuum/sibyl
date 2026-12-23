@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: containers/kubernetes-mcp-server
+last_updated: "2026-12-23"
+current: r1422.7a6cf41
