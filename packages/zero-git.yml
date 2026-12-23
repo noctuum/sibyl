@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: Twigpine/zero
+last_updated: "2026-12-23"
+current: r873.cda89f2

@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: DatanoiseTV/tinyice
+last_updated: "2026-12-23"
+current: r729.75a64a9

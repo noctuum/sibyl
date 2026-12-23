@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: int08h/roughenough
+last_updated: "2026-12-23"
+current: r659.0e7ee82
