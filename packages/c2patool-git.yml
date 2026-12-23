@@ -1,0 +1,5 @@
+name: c2patool-git
+strategy: git-latest
+upstream:
+  type: github
+  project: contentauth/c2patool
