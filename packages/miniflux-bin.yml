@@ -2,8 +2,8 @@ name: miniflux-bin
 strategy: github-release
 upstream:
   project: miniflux/v2
-current: 2.3.6
-last_updated: "2026-11-30"
+current: 2.3.7
+last_updated: "2026-12-24"
 current_source:
-  commit: a5ff7e7430ac37b1586fc1497ce640cf74ac258c
-  assets: 8d860d126e430b17bd5fa8520562c2e526ef27dcd7c45cf384fe0f3c164b35d1
+  commit: 61f750bf457f20be6b70cf63183a68f6ebbf97b7
+  assets: 3385ee46e9b4a0603f426a89f1879c45c05c315a476ba2ac5e62e3320f79b02f

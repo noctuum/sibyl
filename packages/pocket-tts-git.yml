@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: kyutai-labs/pocket-tts
-current: r244.046e5cb
-last_updated: "2026-12-17"
+current: r246.796abfa
+last_updated: "2026-12-24"

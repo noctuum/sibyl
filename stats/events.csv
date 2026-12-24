@@ -1011,3 +1011,7 @@ time,package,event,version,previous,run
 2026-12-23T23:06:40Z,chainloop-cli,updated,1.143.0,1.142.4,51458242100
 2026-12-23T23:06:40Z,chainloop-cli-bin,updated,1.143.0,1.142.4,51458242100
 2026-12-23T23:06:40Z,plasma-drop,updated,1.19.0,1.18.6,51458242100
+2026-12-24T03:23:49Z,all-smi,updated,0.31.1,0.30.0,51498636859
+2026-12-24T03:23:49Z,all-smi-bin,updated,0.31.1,0.30.0,51498636859
+2026-12-24T03:23:49Z,miniflux-bin,updated,2.3.7,2.3.6,51498636859
+2026-12-24T03:23:49Z,pocket-tts-git,updated,r246.796abfa,r244.046e5cb,51498636859
