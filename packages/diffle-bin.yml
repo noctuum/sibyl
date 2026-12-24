@@ -1,0 +1,4 @@
+name: diffle-bin
+strategy: github-release
+upstream:
+  project: moritzwilksch/diffle
