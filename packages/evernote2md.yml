@@ -2,7 +2,7 @@ name: evernote2md
 strategy: github-release
 upstream:
   project: wormi4ok/evernote2md
-current: 0.23.1
-last_updated: "2026-12-02"
+current: 0.23.2
+last_updated: "2026-12-24"
 current_source:
-  commit: cbe60569697680683a4eabcb78a511b29a93f6c1
+  commit: 189ed2139a5a5af3afabcfe5468df9950cffff36
