@@ -1,0 +1,5 @@
+name: jsign-git
+strategy: git-latest
+upstream:
+  type: github
+  project: ebourg/jsign

@@ -1,0 +1,4 @@
+name: jsign-bin
+strategy: github-release
+upstream:
+  project: ebourg/jsign
