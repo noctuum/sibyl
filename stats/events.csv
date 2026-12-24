@@ -1051,3 +1051,14 @@ time,package,event,version,previous,run
 2026-12-24T23:07:18Z,magnitude-bin,update_failed,,,51682011854
 2026-12-24T23:07:18Z,usb-rea,added,,,51682011854
 2026-12-24T23:07:18Z,usb-rea,update_failed,,,51682011854
+2026-12-24T23:21:49Z,arcane-cli,updated,3.5.0,3.4.2,51683988162
+2026-12-24T23:21:49Z,arcane-cli-bin,updated,3.5.0,3.4.2,51683988162
+2026-12-24T23:21:49Z,diffle,up_to_date,0.5.7,,51683988162
+2026-12-24T23:21:49Z,diffle-bin,up_to_date,0.5.7,,51683988162
+2026-12-24T23:21:49Z,fallow,updated,4.0.1,4.0.0,51683988162
+2026-12-24T23:21:49Z,fallow-bin,updated,4.0.1,4.0.0,51683988162
+2026-12-24T23:21:49Z,jsign,up_to_date,7.7,,51683988162
+2026-12-24T23:21:49Z,jsign-bin,up_to_date,7.7,,51683988162
+2026-12-24T23:21:49Z,jsign-git,up_to_date,r1162.da6e998,,51683988162
+2026-12-24T23:21:49Z,kirocrew-bin,updated,0.17.0,0.16.1,51683988162
+2026-12-24T23:21:49Z,usb-rea,updated,0.7.28,,51683988162

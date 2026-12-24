@@ -2,3 +2,7 @@ name: jsign
 strategy: github-release
 upstream:
   project: ebourg/jsign
+last_updated: "2026-12-24"
+current: "7.7"
+current_source:
+  commit: 582a1558d83fd7fa8d6e921f446947ea24060e28

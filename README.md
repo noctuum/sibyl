@@ -23,8 +23,8 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/all-smi-bin">all-smi-bin</a></td><td>0.31.2</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/all-smi-git">all-smi-git</a></td><td>r685.688cf15</td><td nowrap>git-latest</td><td nowrap>2026-12-23</td><td nowrap>💤 next update 2026-12-30</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/all-smi">all-smi</a></td><td>0.31.2</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/arcane-cli-bin">arcane-cli-bin</a></td><td>3.4.2</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>❌ failed</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/arcane-cli">arcane-cli</a></td><td>3.4.2</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/arcane-cli-bin">arcane-cli-bin</a></td><td>3.5.0</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>📦 updated to 3.5.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/arcane-cli">arcane-cli</a></td><td>3.5.0</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>📦 updated to 3.5.0</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/bashcov">bashcov</a></td><td>4.0.3</td><td nowrap>rubygems</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/batman-alfred">batman-alfred</a></td><td>2026.4</td><td nowrap>github-tag</td><td nowrap>2026-11-22</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/bazel-diff-bin">bazel-diff-bin</a></td><td>87.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-21</td><td nowrap>✅ up to date</td></tr>
@@ -44,8 +44,8 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/dbhub-mcp-server">dbhub-mcp-server</a></td><td>2.6.0</td><td nowrap>npm</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/deja-vu-bin">deja-vu-bin</a></td><td>0.26.3</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/deja-vu">deja-vu</a></td><td>0.26.3</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/diffle-bin">diffle-bin</a></td><td>-</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>❌ failed</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/diffle">diffle</a></td><td>-</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/diffle-bin">diffle-bin</a></td><td>0.5.7</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/diffle">diffle</a></td><td>0.5.7</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/disc-image-studio-bin">disc-image-studio-bin</a></td><td>1.8.0</td><td nowrap>github-release</td><td nowrap>2026-12-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/disc-image-studio-git">disc-image-studio-git</a></td><td>r192.eb94ec3</td><td nowrap>git-latest</td><td nowrap>2026-12-18</td><td nowrap>💤 next update 2026-12-25</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/disc-image-studio">disc-image-studio</a></td><td>1.8.0</td><td nowrap>github-release</td><td nowrap>2026-12-02</td><td nowrap>✅ up to date</td></tr>
@@ -61,8 +61,8 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/elp-bin">elp-bin</a></td><td>2026.12.14</td><td nowrap>github-release</td><td nowrap>2026-12-15</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/evernote2md-bin">evernote2md-bin</a></td><td>0.23.2</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/evernote2md">evernote2md</a></td><td>0.23.2</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow-bin">fallow-bin</a></td><td>4.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow">fallow</a></td><td>4.0.0</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow-bin">fallow-bin</a></td><td>4.0.1</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>📦 updated to 4.0.1</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow">fallow</a></td><td>4.0.1</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>📦 updated to 4.0.1</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/fastnetmon">fastnetmon</a></td><td>1.2.10</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/fleet-cli-bin">fleet-cli-bin</a></td><td>0.17.1</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/fleet-cli-git">fleet-cli-git</a></td><td>r4903.05f3a20</td><td nowrap>git-latest</td><td nowrap>2026-12-21</td><td nowrap>💤 next update 2026-12-28</td></tr>
@@ -85,9 +85,9 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/iottack">iottack</a></td><td>0.4.0</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/jdk-openjdk-ea">jdk-openjdk-ea</a></td><td>29+3</td><td nowrap>github-tag</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/jdk-temurin-ea-bin">jdk-temurin-ea-bin</a></td><td>28+29</td><td nowrap>webpage-scrape</td><td nowrap>2026-12-21</td><td nowrap>❌ failed</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/jsign-bin">jsign-bin</a></td><td>-</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>❌ failed</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/jsign-git">jsign-git</a></td><td>-</td><td nowrap>git-latest</td><td nowrap>-</td><td nowrap>❌ failed</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/jsign">jsign</a></td><td>-</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/jsign-bin">jsign-bin</a></td><td>7.7</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/jsign-git">jsign-git</a></td><td>r1162.da6e998</td><td nowrap>git-latest</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/jsign">jsign</a></td><td>7.7</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/keep-sorted-bin">keep-sorted-bin</a></td><td>0.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/keep-sorted-git">keep-sorted-git</a></td><td>r112.2073fa4</td><td nowrap>git-latest</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/keep-sorted">keep-sorted</a></td><td>0.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-20</td><td nowrap>✅ up to date</td></tr>
@@ -95,7 +95,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kio-s3">kio-s3</a></td><td>1.0.2</td><td nowrap>kde-tarball</td><td nowrap>2026-04-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kiota-bin">kiota-bin</a></td><td>1.40.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kiota">kiota</a></td><td>1.40.0</td><td nowrap>github-release</td><td nowrap>2026-12-17</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/kirocrew-bin">kirocrew-bin</a></td><td>0.16.1</td><td nowrap>github-release</td><td nowrap>2026-12-19</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/kirocrew-bin">kirocrew-bin</a></td><td>0.17.0</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>📦 updated to 0.17.0</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/kqalc-bin">kqalc-bin</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/krakend-bin">krakend-bin</a></td><td>3.0.8</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/krakend">krakend</a></td><td>3.0.8</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
@@ -206,7 +206,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/tinyice">tinyice</a></td><td>2.14.0</td><td nowrap>github-tag</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/trafficserver">trafficserver</a></td><td>10.2.2</td><td nowrap>webpage-scrape</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/transfuse">transfuse</a></td><td>0.6.0</td><td nowrap>gitlab-tag</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/usb-rea">usb-rea</a></td><td>-</td><td nowrap>pypi</td><td nowrap>-</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/usb-rea">usb-rea</a></td><td>0.7.28</td><td nowrap>pypi</td><td nowrap>2026-12-24</td><td nowrap>📦 updated to 0.7.28</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw-bin">versitygw-bin</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-07</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw-git">versitygw-git</a></td><td>r3357.2571bb0</td><td nowrap>git-latest</td><td nowrap>2026-12-22</td><td nowrap>💤 next update 2026-12-29</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw">versitygw</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-07</td><td nowrap>✅ up to date</td></tr>

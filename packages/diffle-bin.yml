@@ -2,3 +2,8 @@ name: diffle-bin
 strategy: github-release
 upstream:
   project: moritzwilksch/diffle
+last_updated: "2026-12-24"
+current: 0.5.7
+current_source:
+  commit: 824ab7d1b1ad5407310c4e2536aef2d1dfd70837
+  assets: e9f84380b782e2a6f3e1beb215dcd9088a1d5caafb8e201780fd7e871bc742bb

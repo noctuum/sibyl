@@ -2,3 +2,8 @@ name: jsign-bin
 strategy: github-release
 upstream:
   project: ebourg/jsign
+last_updated: "2026-12-24"
+current: "7.7"
+current_source:
+  commit: 582a1558d83fd7fa8d6e921f446947ea24060e28
+  assets: 1beaabdd251b5db1c72c5d031b5e852faf28f69dd0d450d5a0d5281a682c6a23

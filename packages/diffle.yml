@@ -2,3 +2,7 @@ name: diffle
 strategy: github-release
 upstream:
   project: moritzwilksch/diffle
+last_updated: "2026-12-24"
+current: 0.5.7
+current_source:
+  commit: 824ab7d1b1ad5407310c4e2536aef2d1dfd70837

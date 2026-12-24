@@ -2,3 +2,5 @@ name: usb-rea
 strategy: pypi
 upstream:
   registry: usb-rea
+current: 0.7.28
+last_updated: "2026-12-24"

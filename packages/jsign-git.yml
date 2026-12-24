@@ -3,3 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: ebourg/jsign
+last_updated: "2026-12-24"
+current: r1162.da6e998
