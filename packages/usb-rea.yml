@@ -1,0 +1,4 @@
+name: usb-rea
+strategy: pypi
+upstream:
+  registry: usb-rea
