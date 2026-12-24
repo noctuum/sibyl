@@ -2,8 +2,8 @@ name: rbitcoin-bin
 strategy: github-release
 upstream:
   project: rbitcoin-org/rbitcoin
-last_updated: "2026-12-16"
-current: 0.10.3
+last_updated: "2026-12-24"
+current: 0.10.4
 current_source:
-  commit: 9de2ab1509bf7dd53b3833e6b7c4becbe8f671ba
-  assets: 38d4cb94f14c035694c9225caa3a0b604349025a66e90cd16869a13a9f3830cf
+  commit: 3f49b1c609ed71226e6a82b5ec5fc0ff9526d9bd
+  assets: 54769b84abb461fc672e75a91ab2a6dea6a45a0956bcba947d3d33005b1ec991

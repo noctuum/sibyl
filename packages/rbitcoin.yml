@@ -6,7 +6,7 @@ alerts:
   - from: '0.11'
     hold: true
     note: Add cmake to makedepends, libmimalloc-sys2 builds with it; then remove this rule
-last_updated: "2026-12-16"
-current: 0.10.3
+last_updated: "2026-12-24"
+current: 0.10.4
 current_source:
-  commit: 9de2ab1509bf7dd53b3833e6b7c4becbe8f671ba
+  commit: 3f49b1c609ed71226e6a82b5ec5fc0ff9526d9bd
