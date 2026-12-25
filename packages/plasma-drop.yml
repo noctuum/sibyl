@@ -2,7 +2,7 @@ name: plasma-drop
 strategy: github-release
 upstream:
   project: SkeLLLa/plasma-drop
-current: 1.19.0
-last_updated: "2026-12-23"
+current: 1.19.1
+last_updated: "2026-12-25"
 current_source:
-  commit: 22399a9054d30882263ea79a935b0f91b757cd5a
+  commit: 2b94b9a9e4ab40e20360e4e3f39a211cc318141c

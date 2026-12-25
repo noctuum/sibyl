@@ -1075,3 +1075,6 @@ time,package,event,version,previous,run
 2026-12-25T10:42:34Z,opencrabs,updated,0.7.0,0.6.2,51771109189
 2026-12-25T10:42:34Z,opencrabs-bin,updated,0.7.0,0.6.2,51771109189
 2026-12-25T11:23:29Z,magnitude-bin,updated,0.3.52,,51776149535
+2026-12-25T17:54:09Z,kio-s3-git,updated,r544.a865405,r540.bc5a35b,51824096408
+2026-12-25T17:54:09Z,openkara-bin,updated,0.29.1,0.29.0,51824096408
+2026-12-25T17:54:09Z,plasma-drop,updated,1.19.1,1.19.0,51824096408
