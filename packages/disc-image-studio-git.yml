@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: JiaFeiMiao-K-Cat/DiscImageStudio
-current: r192.eb94ec3
-last_updated: "2026-12-18"
+current: r197.37c7ec8
+last_updated: "2026-12-25"
