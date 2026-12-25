@@ -3,8 +3,8 @@ strategy: github-release
 upstream:
   project: opencrabs/opencrabs
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
-current: 0.6.2
-last_updated: "2026-12-07"
+current: 0.7.0
+last_updated: "2026-12-25"
 current_source:
-  commit: 87f84a3546c32efdbd2cdec0d76f41ed5e69e2f1
-  assets: c6c0a32f68003b87daea4e67a43bb51a2e235f253d2a183f416f3be3cb17f568
+  commit: 477022df8185bcd871c611c1fddfa240b5f36173
+  assets: 9476768179092faffb41b3a304d15365d00eef199c7a9aaa9f7299d959ebfb1c
