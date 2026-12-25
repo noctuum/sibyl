@@ -1078,3 +1078,9 @@ time,package,event,version,previous,run
 2026-12-25T17:54:09Z,kio-s3-git,updated,r544.a865405,r540.bc5a35b,51824096408
 2026-12-25T17:54:09Z,openkara-bin,updated,0.29.1,0.29.0,51824096408
 2026-12-25T17:54:09Z,plasma-drop,updated,1.19.1,1.19.0,51824096408
+2026-12-25T23:02:23Z,levelrail-cli,update_failed,2.0.0,,51860551223
+2026-12-25T23:02:23Z,levelrail-cli-bin,update_failed,2.0.0,,51860551223
+2026-12-25T23:02:23Z,magnitude-bin,update_failed,0.3.52,,51860551223
+2026-12-25T23:02:23Z,merman,update_failed,0.13.1,,51860551223
+2026-12-25T23:02:23Z,merman-bin,update_failed,0.13.1,,51860551223
+2026-12-25T23:02:23Z,openkara-bin,update_failed,0.29.1,,51860551223
