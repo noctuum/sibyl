@@ -3,8 +3,8 @@ strategy: github-release
 upstream:
   project: magnitudedev/magnitude
   tag_version_regex: '^@magnitudedev/cli@([0-9]+\.[0-9]+\.[0-9]+)$'
-current: 0.3.54
+current: 0.3.55
 current_source:
-  commit: ca1c1d1ef9172a93983874cf508f54f064b391d8
-  assets: d948937348adea0cd5781c82f73ce88a1626a615404a6173539b2d4dfbdaa0cc
+  commit: 35bf5b1f9285a40eb30e3eb9dca1a5f730d60dda
+  assets: 53b787e08607adb8c15b5f90441754b1c29dfa6978e66a02eee466e906bb829c
 last_updated: "2026-12-26"
