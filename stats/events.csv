@@ -1094,3 +1094,6 @@ time,package,event,version,previous,run
 2026-12-26T10:07:25Z,dbhub-mcp-server,updated,2.7.1,2.7.0,51931491524
 2026-12-26T10:07:25Z,mcp-inspector,updated,2.21.0,2.20.0,51931491524
 2026-12-26T10:07:25Z,neovim-nightly-bin,updated,0.14.0+dev+119+gfccbf6028b,0.14.0+dev+111+geb2e20ec92,51931491524
+2026-12-26T16:33:26Z,dbhub-mcp-server,updated,2.7.2,2.7.1,51975009175
+2026-12-26T16:33:26Z,magnitude-bin,updated,0.3.54,0.3.53,51975009175
+2026-12-26T16:33:26Z,openkara-bin,updated,0.32.0,0.31.0,51975009175
