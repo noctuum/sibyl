@@ -1111,3 +1111,10 @@ time,package,event,version,previous,run
 2026-12-27T14:48:25Z,levelrail-cli,updated,2.1.1,2.1.0,52124026909
 2026-12-27T14:48:25Z,levelrail-cli-bin,updated,2.1.1,2.1.0,52124026909
 2026-12-27T14:48:25Z,openkara-bin,updated,0.32.1,0.32.0,52124026909
+2026-12-27T19:57:18Z,dbhub-mcp-server,updated,2.9.0,2.8.0,52162006928
+2026-12-27T19:57:18Z,fallow,updated,4.1.0,4.0.1,52162006928
+2026-12-27T19:57:18Z,fallow-bin,update_failed,4.0.1,,52162006928
+2026-12-27T19:57:18Z,levelrail-cli,updated,2.1.2,2.1.1,52162006928
+2026-12-27T19:57:18Z,levelrail-cli-bin,update_failed,2.1.1,,52162006928
+2026-12-27T19:57:18Z,openkara-bin,update_failed,0.32.1,,52162006928
+2026-12-27T19:57:18Z,usb-rea,updated,0.7.29,0.7.28,52162006928
