@@ -1102,3 +1102,5 @@ time,package,event,version,previous,run
 2026-12-26T21:03:49Z,rbitcoin-bin,updated,0.10.5,0.10.4,52007208890
 2026-12-26T21:03:49Z,webdav,updated,6.0.2,6.0.0,52007208890
 2026-12-26T21:03:49Z,webdav-bin,updated,6.0.2,6.0.0,52007208890
+2026-12-27T07:24:39Z,levelrail-cli,update_failed,2.1.0,,52073786385
+2026-12-27T07:24:39Z,levelrail-cli-bin,update_failed,2.1.0,,52073786385
