@@ -1104,3 +1104,10 @@ time,package,event,version,previous,run
 2026-12-26T21:03:49Z,webdav-bin,updated,6.0.2,6.0.0,52007208890
 2026-12-27T07:24:39Z,levelrail-cli,update_failed,2.1.0,,52073786385
 2026-12-27T07:24:39Z,levelrail-cli-bin,update_failed,2.1.0,,52073786385
+2026-12-27T14:48:25Z,all-smi,updated,0.31.3,0.31.2,52124026909
+2026-12-27T14:48:25Z,all-smi-bin,updated,0.31.3,0.31.2,52124026909
+2026-12-27T14:48:25Z,dbhub-mcp-server,updated,2.8.0,2.7.2,52124026909
+2026-12-27T14:48:25Z,docmd,updated,0.11.2,0.11.0,52124026909
+2026-12-27T14:48:25Z,levelrail-cli,updated,2.1.1,2.1.0,52124026909
+2026-12-27T14:48:25Z,levelrail-cli-bin,updated,2.1.1,2.1.0,52124026909
+2026-12-27T14:48:25Z,openkara-bin,updated,0.32.1,0.32.0,52124026909

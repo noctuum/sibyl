@@ -2,8 +2,8 @@ name: openkara-bin
 strategy: github-release
 upstream:
   project: thedavidweng/openkara
-last_updated: "2026-12-26"
-current: 0.32.0
+last_updated: "2026-12-27"
+current: 0.32.1
 current_source:
-  commit: c47abcfd2a8f48be6eeb46688c718ef4709e80c1
-  assets: 5f1bdddbc9c0f9fca0f6147272c9e033fa2d281f25338c958fde7c8c06f506ee
+  commit: 1210087ed2b238c5e60de091507769541442e4a6
+  assets: fbb83d8cc5323067f39db87c1cc523888b45fe9704c4cdbec58babff67543c45
