@@ -1,0 +1,5 @@
+name: rscue
+strategy: github-release
+upstream:
+  project: cuenv/cuenv
+  tag_version_regex: '^rscue/([0-9]+\.[0-9]+\.[0-9]+)$'
