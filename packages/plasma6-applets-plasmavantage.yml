@@ -3,3 +3,5 @@ strategy: gitlab-tag
 upstream:
   host: gitlab.com
   project: Scias/plasmavantage
+last_updated: "2026-12-28"
+current: "0.31"

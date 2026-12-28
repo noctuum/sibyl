@@ -4,8 +4,9 @@ upstream:
   project: kyutai-labs/pocket-tts
   asset_regex: '^(pocket-tts-[0-9.]+)-x86_64-unknown-linux-gnu\.tar\.gz$'
   asset_var: _bin
-current: 4.0.1
-current_asset: pocket-tts-3.3.0
+current: 4.0.2
+current_asset: pocket-tts-4.0.1
 current_source:
-  commit: a922b912dfa366975294afb568d815b305acde5d
-  assets: c88f360361075fa55c7c5e7a7ba2ef8333e3443a65d5dcd8ea91e70475941fae
+  commit: 5d508edee5daec438dbbed2c5714b55aaa49f751
+  assets: 416cbe9075dbdd2508344f40e02bdcba9f44360e78b21965ce84ac91b37f9fb2
+last_updated: "2026-12-28"

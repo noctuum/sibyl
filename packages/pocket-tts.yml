@@ -2,6 +2,7 @@ name: pocket-tts
 strategy: github-release
 upstream:
   project: kyutai-labs/pocket-tts
-current: 4.0.1
+current: 4.0.2
 current_source:
-  commit: a922b912dfa366975294afb568d815b305acde5d
+  commit: 5d508edee5daec438dbbed2c5714b55aaa49f751
+last_updated: "2026-12-28"

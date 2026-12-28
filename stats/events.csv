@@ -1132,3 +1132,10 @@ time,package,event,version,previous,run
 2026-12-28T06:44:03Z,magnitude-bin,updated,0.3.56,0.3.55,52240433540
 2026-12-28T06:44:03Z,openkermit-git,updated,r873.aedf5c2,r865.d1fa28c,52240433540
 2026-12-28T06:44:03Z,yutu-git,updated,r902.7f979f5,r894.f9c85b4,52240433540
+2026-12-28T17:58:15Z,ibis-office-bin,added,,,52351358275
+2026-12-28T17:58:15Z,ibis-office-bin,updated,0.8.14,,52351358275
+2026-12-28T17:58:15Z,plasma6-applets-plasmavantage,added,,,52351358275
+2026-12-28T17:58:15Z,plasma6-applets-plasmavantage,updated,0.31,,52351358275
+2026-12-28T17:58:15Z,pocket-tts,updated,4.0.2,4.0.1,52351358275
+2026-12-28T17:58:15Z,pocket-tts-bin,updated,4.0.2,4.0.1,52351358275
+2026-12-28T17:58:15Z,wakapi-bin,updated,2.20.1,2.20.0,52351358275

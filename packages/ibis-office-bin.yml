@@ -2,3 +2,8 @@ name: ibis-office-bin
 strategy: github-release
 upstream:
   project: ibisjp/ibis-office
+last_updated: "2026-12-28"
+current: 0.8.14
+current_source:
+  commit: e4200e86946b4f7761ab8ce99ddf44a5c8807832
+  assets: 31ae31d8481371d8d46f38ef1f7e50215d28c424edfd2d5fa21f8e3feae87321
