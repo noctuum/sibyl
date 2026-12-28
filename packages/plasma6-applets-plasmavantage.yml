@@ -1,0 +1,5 @@
+name: plasma6-applets-plasmavantage
+strategy: gitlab-tag
+upstream:
+  host: gitlab.com
+  project: Scias/plasmavantage
