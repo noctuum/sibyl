@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: eat-pray-ai/yutu
-last_updated: "2026-12-21"
-current: r894.f9c85b4
+last_updated: "2026-12-28"
+current: r902.7f979f5
