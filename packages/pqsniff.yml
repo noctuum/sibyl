@@ -1,0 +1,4 @@
+name: pqsniff
+strategy: github-release
+upstream:
+  project: xydac/pqsniff
