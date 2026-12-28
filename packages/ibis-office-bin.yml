@@ -1,0 +1,4 @@
+name: ibis-office-bin
+strategy: github-release
+upstream:
+  project: ibisjp/ibis-office
