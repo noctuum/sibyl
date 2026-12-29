@@ -3,3 +3,7 @@ strategy: github-release
 upstream:
   project: cledouarec/sara
   tag_version_regex: '^sara-cli-v([0-9]+\.[0-9]+\.[0-9]+)$'
+current: 0.13.0
+current_source:
+  commit: 21e756119c86a7ff1bc75e2fc39bb7da690b2543
+last_updated: "2026-12-29"

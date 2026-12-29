@@ -2,3 +2,8 @@ name: pqsniff-bin
 strategy: github-release
 upstream:
   project: xydac/pqsniff
+last_updated: "2026-12-28"
+current: 0.3.0
+current_source:
+  commit: 3fe30d0ab826aff7e6cd626c04734ea5f8224d24
+  assets: 6c43dab1f711357e591797f1178d642a2c4cf841345310e4b3a2e6f2b299b5a7

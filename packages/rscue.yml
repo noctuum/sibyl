@@ -3,3 +3,7 @@ strategy: github-release
 upstream:
   project: cuenv/cuenv
   tag_version_regex: '^rscue/([0-9]+\.[0-9]+\.[0-9]+)$'
+last_updated: "2026-12-28"
+current: 0.18.0
+current_source:
+  commit: 2ab8bd9bd3c5a0743d85a9259d0a0e9d529b48cd
