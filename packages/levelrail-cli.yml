@@ -4,6 +4,6 @@ upstream:
   project: glincker/levelrail
   tag_version_regex: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
 last_updated: "2026-12-29"
-current: 2.1.4
+current: 2.1.5
 current_source:
-  commit: bfb0498166c71fdea0a8b09e5c8cb680761cd71a
+  commit: 553f25654e8ac251bc1f46af78a09ae027a6c62f
