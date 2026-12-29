@@ -2,8 +2,8 @@ name: doltlite-bin
 strategy: github-release
 upstream:
   project: dolthub/doltlite
-current: 0.51.20
-last_updated: "2026-12-15"
+current: 0.51.21
+last_updated: "2026-12-29"
 current_source:
-  commit: 926e7b7dda154de4937334893c31ee105dd6e4a7
-  assets: 2d0aa78a0597563ab3531a5b4db7bd2ebf1bdd69c09a4e1818fb12074abe169f
+  commit: 3ececdd6ea4a5df0e7d98c353ad633238ebc94ad
+  assets: 133ee70d1ec52ce1c7a3b143dab96380b45ee8c0ed42810d367f1485bf282278

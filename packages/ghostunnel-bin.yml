@@ -2,8 +2,8 @@ name: ghostunnel-bin
 strategy: github-release
 upstream:
   project: ghostunnel/ghostunnel
-current: 1.12.0
+current: 1.12.1
 current_source:
-  commit: 2527f96f2697c9f38f4c029560324f0c8e63adef
-  assets: e99a160c5b11529bb9255236dd7ce30a8f8dac4e8168f25ce1b13270dd184c14
-last_updated: "2026-12-09"
+  commit: 3bc0f875383477e5c9b463aedd1942235ce78b1d
+  assets: 845eb011eadafe1a6ad0b60ac5758ceb4ac405ce5edf925731e7ecc2b17f09b5
+last_updated: "2026-12-29"

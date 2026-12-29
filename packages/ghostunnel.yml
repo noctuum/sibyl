@@ -2,7 +2,7 @@ name: ghostunnel
 strategy: github-release
 upstream:
   project: ghostunnel/ghostunnel
-current: 1.12.0
+current: 1.12.1
 current_source:
-  commit: 2527f96f2697c9f38f4c029560324f0c8e63adef
-last_updated: "2026-12-09"
+  commit: 3bc0f875383477e5c9b463aedd1942235ce78b1d
+last_updated: "2026-12-29"
