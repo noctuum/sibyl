@@ -2,7 +2,7 @@ name: droast
 strategy: github-release
 upstream:
   project: immanuwell/dockerfile-roast
-last_updated: "2026-12-29"
-current: 1.11.0
+last_updated: "2026-12-30"
+current: 1.12.0
 current_source:
-  commit: c4908ef53406e9e5e72710dba5627d5e2cb283de
+  commit: daba90b6bec643fa7eaeb33553ccf9c130cef1e9

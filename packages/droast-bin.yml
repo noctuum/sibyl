@@ -2,8 +2,8 @@ name: droast-bin
 strategy: github-release
 upstream:
   project: immanuwell/dockerfile-roast
-last_updated: "2026-12-29"
-current: 1.11.0
+last_updated: "2026-12-30"
+current: 1.12.0
 current_source:
-  commit: c4908ef53406e9e5e72710dba5627d5e2cb283de
-  assets: d40020fe2f361caed075db72fdff4eff35052fca5f779fa84b58a8e4b20e0e8d
+  commit: daba90b6bec643fa7eaeb33553ccf9c130cef1e9
+  assets: 0e342127516725fbd12f8bab99f8e4fd0dc04aae03dcf186c3094c086a1cf410

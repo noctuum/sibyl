@@ -3,7 +3,7 @@ strategy: github-release
 upstream:
   project: thedavidweng/openkara
 last_updated: "2026-12-30"
-current: 0.34.2
+current: 0.35.0
 current_source:
-  commit: 5a33a516c461dca8511af586f3d344eff1dfbc07
-  assets: a4ffa64a0e9a390d7e5d4222216e6ec846867247bb17f06917fbee291237829f
+  commit: 23f319603da61e70dfaa197c70f091732151f038
+  assets: bda77025c071cff028080a932305f70337a434db3f5f43450b7d61c599f591fa
