@@ -1200,3 +1200,6 @@ time,package,event,version,previous,run
 2026-12-30T06:40:02Z,zero,updated,0.16.0,0.15.1,52694753293
 2026-12-30T06:40:02Z,zero-bin,updated,0.16.0,0.15.1,52694753293
 2026-12-30T06:40:02Z,zero-git,updated,r991.3f42260,r873.cda89f2,52694753293
+2026-12-30T15:19:59Z,droast,update_failed,1.11.0,,52777635975
+2026-12-30T15:19:59Z,droast-bin,update_failed,1.11.0,,52777635975
+2026-12-30T15:19:59Z,usb-rea,update_failed,0.7.30,,52777635975
