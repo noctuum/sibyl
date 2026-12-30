@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: lablup/all-smi
-last_updated: "2026-12-23"
-current: r685.688cf15
+last_updated: "2026-12-30"
+current: r721.c4659a5

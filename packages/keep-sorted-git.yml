@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: google/keep-sorted
-last_updated: "2026-12-23"
-current: r112.2073fa4
+last_updated: "2026-12-30"
+current: r117.340f1f9

@@ -2,8 +2,8 @@ name: kubecm-bin
 strategy: github-release
 upstream:
   project: sunny0826/kubecm
-current: 0.36.2
+current: 0.36.3
 current_source:
-  commit: 6d8d32ca2695d6b2b2dc1a220d929f72575fe4fc
-  assets: 0406ebabb33fc62e431ef6e3bcffe4a41fa31147d44df6cb27cf90d73ca8254f
-last_updated: "2026-12-29"
+  commit: d81747410132a77dce11671df8a6bffc06d5d61a
+  assets: fe1b0628067db14a7e632b93f01c87541115b865142dc3197d5cafeba99e889d
+last_updated: "2026-12-30"

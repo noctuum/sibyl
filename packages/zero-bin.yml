@@ -2,8 +2,8 @@ name: zero-bin
 strategy: github-release
 upstream:
   project: Twigpine/zero
-current: 0.15.1
-last_updated: "2026-12-23"
+current: 0.16.0
+last_updated: "2026-12-30"
 current_source:
-  commit: 8c0e56945916cdfa0cfd06caadbe7e6e715f0334
-  assets: 273c024ac5164bded3ec9568f10c28044ceeeab4810098d393f879e18bd07f01
+  commit: 3f422604cfe4a0ebc76a7680df9463c8dcffd8c7
+  assets: 3c444cc3a2f6335cc029423a4e951016b73b6ae5133805b3b8935332ae648db8
