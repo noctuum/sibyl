@@ -2,7 +2,7 @@ name: webdav
 strategy: github-release
 upstream:
   project: hacdias/webdav
-current: 6.0.2
-last_updated: "2026-12-26"
+current: 6.0.3
+last_updated: "2026-12-31"
 current_source:
-  commit: d0c612eddc6ac767da4a9d4c7f9f6042431d46ec
+  commit: f955b7f08b7af0d1087e66f3a6b94c0471351bd5

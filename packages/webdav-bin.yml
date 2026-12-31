@@ -2,8 +2,8 @@ name: webdav-bin
 strategy: github-release
 upstream:
   project: hacdias/webdav
-current: 6.0.2
-last_updated: "2026-12-26"
+current: 6.0.3
+last_updated: "2026-12-31"
 current_source:
-  commit: d0c612eddc6ac767da4a9d4c7f9f6042431d46ec
-  assets: 28880dcaf54235ba57c9973820da022a3347ecfa69f516c8ef47a41e0040e931
+  commit: f955b7f08b7af0d1087e66f3a6b94c0471351bd5
+  assets: 3b32b8d64990a57963583919ebe17cbacaa895d33eac2d685d33fd7f9a8b6b33
