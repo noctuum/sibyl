@@ -2,7 +2,7 @@ name: kubecm
 strategy: github-release
 upstream:
   project: sunny0826/kubecm
-current: 0.36.3
+current: 0.36.5
 current_source:
-  commit: d81747410132a77dce11671df8a6bffc06d5d61a
-last_updated: "2026-12-30"
+  commit: 4315ea9105b360561f0c912cf1a4d0a1a8e6c077
+last_updated: "2026-12-31"
