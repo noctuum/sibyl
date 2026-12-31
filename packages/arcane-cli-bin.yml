@@ -2,8 +2,8 @@ name: arcane-cli-bin
 strategy: github-release
 upstream:
   project: getarcaneapp/arcane
-last_updated: "2026-12-28"
-current: 3.5.1
+last_updated: "2026-12-31"
+current: 3.6.0
 current_source:
-  commit: ace4bf68bd9f45a0ed74ac42b66199d40ca27c4c
-  assets: 7ac6f5a943cb008e41342b0f5454829c3630686f6b0144b418f6074734e78a01
+  commit: 124d55d9036b8105115aabb4b201258e04d6bfcb
+  assets: ae7d10abd10cf3f92677091537ac0eac7dadd1d8a5467dc89fbc1b7d7e383334

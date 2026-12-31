@@ -2,8 +2,8 @@ name: marp-cli-bin
 strategy: github-release
 upstream:
   project: marp-team/marp-cli
-current: 4.5.1
-last_updated: "2026-09-06"
+current: 4.5.2
+last_updated: "2026-12-31"
 current_source:
-  commit: 7c07e0584ba8a92bf55c869cef4dabfbac00197c
-  assets: 9d555df83a7d2fe45cf63c6d2198d34479f0d7937b1ede3a04349353eb9eae7b
+  commit: 95a1c51dd69d2c2d58624204cab27e981bd013d3
+  assets: 8b551005a2438f1855422f6159f7ddadf68f0bd53b1b21c2c6498d834e9fe498
