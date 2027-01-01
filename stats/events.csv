@@ -1244,3 +1244,6 @@ time,package,event,version,previous,run
 2027-01-01T08:27:57Z,rbitcoin,held,0.11.0,,53112283530
 2027-01-01T08:27:57Z,rbitcoin-bin,updated,0.11.0,0.10.5,53112283530
 2027-01-01T08:27:57Z,usb-rea,updated,0.11.0,0.10.4,53112283530
+2027-01-01T17:33:53Z,mdbook-git,update_failed,0.5.4.r221.gfa459cc,,53172892232
+2027-01-01T17:33:53Z,openkara-bin,update_failed,0.36.0,,53172892232
+2027-01-01T17:33:53Z,usb-rea,update_failed,0.11.0,,53172892232
