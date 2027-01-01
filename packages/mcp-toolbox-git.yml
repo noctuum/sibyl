@@ -3,5 +3,5 @@ strategy: git-latest
 upstream:
   type: github
   project: googleapis/mcp-toolbox
-current: r2635.5ac28f0
-last_updated: "2026-12-25"
+current: r2688.83db5e3
+last_updated: "2027-01-01"

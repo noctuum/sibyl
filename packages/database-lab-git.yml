@@ -4,5 +4,5 @@ upstream:
   type: gitlab
   host: gitlab.com
   project: postgres-ai/database-lab
-last_updated: "2026-12-25"
-current: r2003.ed096fc
+last_updated: "2027-01-01"
+current: r2013.07835b0
