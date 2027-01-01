@@ -128,7 +128,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox-bin">mcp-toolbox-bin</a></td><td>1.21.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox-git">mcp-toolbox-git</a></td><td>r2688.83db5e3</td><td nowrap>git-latest</td><td nowrap>2027-01-01</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox">mcp-toolbox</a></td><td>1.21.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-git">mdbook-git</a></td><td>0.5.4.r221.gfa459cc</td><td nowrap>git-latest</td><td nowrap>2026-12-25</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-git">mdbook-git</a></td><td>0.5.4.r229.g01649e3</td><td nowrap>git-latest</td><td nowrap>2027-01-01</td><td nowrap>📦 updated to 0.5.4.r229.g01649e3</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-toc">mdbook-toc</a></td><td>0.15.4</td><td nowrap>crates</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs-bin">mediafire_rs-bin</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs">mediafire_rs</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
@@ -161,7 +161,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/openapi">openapi</a></td><td>1.28.1</td><td nowrap>github-release</td><td nowrap>2026-11-27</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/opencrabs-bin">opencrabs-bin</a></td><td>0.7.0</td><td nowrap>github-release</td><td nowrap>2026-12-25</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/opencrabs">opencrabs</a></td><td>0.7.0</td><td nowrap>github-release</td><td nowrap>2026-12-25</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/openkara-bin">openkara-bin</a></td><td>0.36.0</td><td nowrap>github-release</td><td nowrap>2026-12-31</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/openkara-bin">openkara-bin</a></td><td>0.37.1</td><td nowrap>github-release</td><td nowrap>2027-01-01</td><td nowrap>📦 updated to 0.37.1</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/openkermit-git">openkermit-git</a></td><td>r873.aedf5c2</td><td nowrap>git-latest</td><td nowrap>2026-12-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/openkermit">openkermit</a></td><td>11.1.525</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/paranoia-bin">paranoia-bin</a></td><td>0.11.0</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
@@ -212,7 +212,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/tinyice">tinyice</a></td><td>2.14.0</td><td nowrap>github-tag</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/trafficserver">trafficserver</a></td><td>10.2.2</td><td nowrap>webpage-scrape</td><td nowrap>2026-12-16</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/transfuse">transfuse</a></td><td>0.6.0</td><td nowrap>gitlab-tag</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/usb-rea">usb-rea</a></td><td>0.11.0</td><td nowrap>pypi</td><td nowrap>2027-01-01</td><td nowrap>❌ failed</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/usb-rea">usb-rea</a></td><td>0.11.1</td><td nowrap>pypi</td><td nowrap>2027-01-01</td><td nowrap>📦 updated to 0.11.1</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw-bin">versitygw-bin</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-07</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw-git">versitygw-git</a></td><td>r3360.2543e02</td><td nowrap>git-latest</td><td nowrap>2026-12-29</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/versitygw">versitygw</a></td><td>1.12.0</td><td nowrap>github-release</td><td nowrap>2026-12-07</td><td nowrap>✅ up to date</td></tr>
