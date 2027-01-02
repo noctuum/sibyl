@@ -1258,3 +1258,5 @@ time,package,event,version,previous,run
 2027-01-02T06:26:24Z,ryl,updated,0.32.0,0.31.0,53258925211
 2027-01-02T06:26:24Z,ryl-bin,updated,0.32.0,0.31.0,53258925211
 2027-01-02T06:26:24Z,zensical-bin,updated,0.1.9,0.1.8,53258925211
+2027-01-02T14:00:22Z,fallow,updated,4.3.0,4.2.0,53306442379
+2027-01-02T14:00:22Z,fallow-bin,updated,4.3.0,4.2.0,53306442379

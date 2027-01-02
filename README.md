@@ -61,8 +61,8 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/elp-bin">elp-bin</a></td><td>2026.12.14</td><td nowrap>github-release</td><td nowrap>2026-12-15</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/evernote2md-bin">evernote2md-bin</a></td><td>0.23.2</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/evernote2md">evernote2md</a></td><td>0.23.2</td><td nowrap>github-release</td><td nowrap>2026-12-24</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow-bin">fallow-bin</a></td><td>4.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-31</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow">fallow</a></td><td>4.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-31</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow-bin">fallow-bin</a></td><td>4.3.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 4.3.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/fallow">fallow</a></td><td>4.3.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 4.3.0</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/fastnetmon">fastnetmon</a></td><td>1.2.10</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/fleet-cli-bin">fleet-cli-bin</a></td><td>0.17.1</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/fleet-cli-git">fleet-cli-git</a></td><td>r4915.634cf9a</td><td nowrap>git-latest</td><td nowrap>2026-12-28</td><td nowrap>💤 next update 2027-01-04</td></tr>
@@ -124,16 +124,16 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/marp-cli-bin">marp-cli-bin</a></td><td>4.5.2</td><td nowrap>github-release</td><td nowrap>2026-12-31</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-grafana-bin">mcp-grafana-bin</a></td><td>2.10.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-grafana">mcp-grafana</a></td><td>2.10.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-inspector">mcp-inspector</a></td><td>2.22.0</td><td nowrap>npm</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 2.22.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-inspector">mcp-inspector</a></td><td>2.22.0</td><td nowrap>npm</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox-bin">mcp-toolbox-bin</a></td><td>1.21.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox-git">mcp-toolbox-git</a></td><td>r2688.83db5e3</td><td nowrap>git-latest</td><td nowrap>2027-01-01</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mcp-toolbox">mcp-toolbox</a></td><td>1.21.0</td><td nowrap>github-release</td><td nowrap>2026-12-18</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-git">mdbook-git</a></td><td>0.5.4.r229.g01649e3</td><td nowrap>git-latest</td><td nowrap>2027-01-01</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-git">mdbook-git</a></td><td>0.5.4.r229.g01649e3</td><td nowrap>git-latest</td><td nowrap>2027-01-01</td><td nowrap>💤 next update 2027-01-08</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mdbook-toc">mdbook-toc</a></td><td>0.15.4</td><td nowrap>crates</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs-bin">mediafire_rs-bin</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/mediafire_rs">mediafire_rs</a></td><td>0.2.3</td><td nowrap>github-release</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/memos-bin">memos-bin</a></td><td>26.11.3</td><td nowrap>github-release</td><td nowrap>2026-11-28</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/memos-git">memos-git</a></td><td>r5292.f0345a0</td><td nowrap>git-latest</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to r5292.f0345a0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/memos-git">memos-git</a></td><td>r5292.f0345a0</td><td nowrap>git-latest</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/memos">memos</a></td><td>26.11.3</td><td nowrap>github-release</td><td nowrap>2026-11-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/merman-bin">merman-bin</a></td><td>0.14.0</td><td nowrap>github-release</td><td nowrap>2026-12-26</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/merman">merman</a></td><td>0.14.0</td><td nowrap>github-release</td><td nowrap>2026-12-26</td><td nowrap>✅ up to date</td></tr>
@@ -147,7 +147,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/neo4j-mcp-bin">neo4j-mcp-bin</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/neo4j-mcp-git">neo4j-mcp-git</a></td><td>r1444.75785c5</td><td nowrap>git-latest</td><td nowrap>2026-12-30</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/neo4j-mcp">neo4j-mcp</a></td><td>2.2.0</td><td nowrap>github-release</td><td nowrap>2026-12-11</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/neovim-nightly-bin">neovim-nightly-bin</a></td><td>0.14.0+dev+227+g022726f128</td><td nowrap>github-nightly</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 0.14.0+dev+227+g022726f128</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/neovim-nightly-bin">neovim-nightly-bin</a></td><td>0.14.0+dev+227+g022726f128</td><td nowrap>github-nightly</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/noca-bin">noca-bin</a></td><td>0.0.2</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/noca-git">noca-git</a></td><td>r173.647b9ba</td><td nowrap>git-latest</td><td nowrap>2026-12-30</td><td nowrap>💤 next update 2027-01-06</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/noca">noca</a></td><td>0.0.2</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
@@ -161,7 +161,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/openapi">openapi</a></td><td>1.28.1</td><td nowrap>github-release</td><td nowrap>2026-11-27</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/opencrabs-bin">opencrabs-bin</a></td><td>0.7.0</td><td nowrap>github-release</td><td nowrap>2026-12-25</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/opencrabs">opencrabs</a></td><td>0.7.0</td><td nowrap>github-release</td><td nowrap>2026-12-25</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/openkara-bin">openkara-bin</a></td><td>0.38.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 0.38.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/openkara-bin">openkara-bin</a></td><td>0.38.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/openkermit-git">openkermit-git</a></td><td>r873.aedf5c2</td><td nowrap>git-latest</td><td nowrap>2026-12-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/openkermit">openkermit</a></td><td>11.1.525</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/paranoia-bin">paranoia-bin</a></td><td>0.11.0</td><td nowrap>github-release</td><td nowrap>2026-12-23</td><td nowrap>✅ up to date</td></tr>
@@ -180,7 +180,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/pocket-tts">pocket-tts</a></td><td>4.0.2</td><td nowrap>github-release</td><td nowrap>2026-12-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/pqsniff-bin">pqsniff-bin</a></td><td>0.3.0</td><td nowrap>github-release</td><td nowrap>2026-12-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/pqsniff">pqsniff</a></td><td>0.3.0</td><td nowrap>github-release</td><td nowrap>2026-12-28</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/python-zensical-ui">python-zensical-ui</a></td><td>0.0.48</td><td nowrap>pypi</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 0.0.48</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/python-zensical-ui">python-zensical-ui</a></td><td>0.0.48</td><td nowrap>pypi</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rbitcoin-bin">rbitcoin-bin</a></td><td>0.11.0</td><td nowrap>github-release</td><td nowrap>2027-01-01</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rbitcoin-git">rbitcoin-git</a></td><td>r10707.47154a3</td><td nowrap>git-latest</td><td nowrap>2026-12-30</td><td nowrap>💤 next update 2027-01-06</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rbitcoin">rbitcoin</a></td><td>0.10.5</td><td nowrap>github-release</td><td nowrap>2026-12-26</td><td nowrap>✋ 0.11.0 held</td></tr>
@@ -193,8 +193,8 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rsql">rsql</a></td><td>0.21.0</td><td nowrap>github-release</td><td nowrap>-</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/ruby-simplecov-cobertura">ruby-simplecov-cobertura</a></td><td>4.0.0</td><td nowrap>rubygems</td><td nowrap>2026-11-24</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/rutorrent-theme-dracula">rutorrent-theme-dracula</a></td><td>0.4.3</td><td nowrap>github-release</td><td nowrap>2026-12-15</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl-bin">ryl-bin</a></td><td>0.32.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 0.32.0</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl">ryl</a></td><td>0.32.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 0.32.0</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl-bin">ryl-bin</a></td><td>0.32.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/ryl">ryl</a></td><td>0.32.0</td><td nowrap>github-release</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/safe-chain-bin">safe-chain-bin</a></td><td>1.5.32</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/safe-chain-git">safe-chain-git</a></td><td>r1672.e668b8b</td><td nowrap>git-latest</td><td nowrap>2026-12-29</td><td nowrap>💤 next update 2027-01-05</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/safe-chain">safe-chain</a></td><td>1.5.32</td><td nowrap>github-release</td><td nowrap>2026-12-22</td><td nowrap>✅ up to date</td></tr>
@@ -232,7 +232,7 @@
 <tr><td><a href="https://aur.archlinux.org/pkgbase/yutu-bin">yutu-bin</a></td><td>0.11.3</td><td nowrap>github-release</td><td nowrap>2026-12-31</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/yutu-git">yutu-git</a></td><td>r902.7f979f5</td><td nowrap>git-latest</td><td nowrap>2026-12-28</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/yutu">yutu</a></td><td>0.11.3</td><td nowrap>github-release</td><td nowrap>2026-12-31</td><td nowrap>✅ up to date</td></tr>
-<tr><td><a href="https://aur.archlinux.org/pkgbase/zensical-bin">zensical-bin</a></td><td>0.1.9</td><td nowrap>pypi</td><td nowrap>2027-01-02</td><td nowrap>📦 updated to 0.1.9</td></tr>
+<tr><td><a href="https://aur.archlinux.org/pkgbase/zensical-bin">zensical-bin</a></td><td>0.1.9</td><td nowrap>pypi</td><td nowrap>2027-01-02</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/zero-bin">zero-bin</a></td><td>0.16.0</td><td nowrap>github-release</td><td nowrap>2026-12-30</td><td nowrap>✅ up to date</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/zero-git">zero-git</a></td><td>r991.3f42260</td><td nowrap>git-latest</td><td nowrap>2026-12-30</td><td nowrap>💤 next update 2027-01-06</td></tr>
 <tr><td><a href="https://aur.archlinux.org/pkgbase/zero">zero</a></td><td>0.16.0</td><td nowrap>github-release</td><td nowrap>2026-12-30</td><td nowrap>✅ up to date</td></tr>
