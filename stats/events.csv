@@ -1260,3 +1260,9 @@ time,package,event,version,previous,run
 2027-01-02T06:26:24Z,zensical-bin,updated,0.1.9,0.1.8,53258925211
 2027-01-02T14:00:22Z,fallow,updated,4.3.0,4.2.0,53306442379
 2027-01-02T14:00:22Z,fallow-bin,updated,4.3.0,4.2.0,53306442379
+2027-01-02T19:36:45Z,all-smi,check_failed,0.31.3,,53346462711
+2027-01-02T19:36:45Z,all-smi-bin,check_failed,0.31.3,,53346462711
+2027-01-02T19:36:45Z,kio-s3-git,check_failed,r546.490c04d,,53346462711
+2027-01-02T19:36:45Z,levelrail-cli,updated,2.2.0,2.1.6,53346462711
+2027-01-02T19:36:45Z,levelrail-cli-bin,updated,2.2.0,2.1.6,53346462711
+2027-01-02T19:36:45Z,magnitude-bin,updated,0.3.61,0.3.60,53346462711
