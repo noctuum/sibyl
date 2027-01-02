@@ -2,7 +2,7 @@ name: ryl
 strategy: github-release
 upstream:
   project: owenlamont/ryl
-current: 0.31.0
-last_updated: "2026-12-24"
+current: 0.32.0
+last_updated: "2027-01-02"
 current_source:
-  commit: 633c957f8e78c237802900d1b66ac9fc8288386e
+  commit: 328745885979afe9d56d306a9ab8b9079fc65ff4
